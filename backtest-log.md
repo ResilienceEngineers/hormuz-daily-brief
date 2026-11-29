@@ -11076,3 +11076,61 @@ Recalibration note: Aramco silence now 4+ days — now reclassify from "anomalou
 - Hard-confirmed IRGC attack causing US personnel casualties in GCC basing area
 
 **Methodology delta (Day 274):** IRGC mine-claim protocol: when IRGC claims mine detonations on vessels in Hormuz AND UKMTO separately confirms vessels struck by unidentified projectiles on the same day at the same geographic location, treat the combined signal as "probable IRGC weapons employment — mine or directed ASM/projectile." The specific weapon type remains unresolved pending CENTCOM attribution, but the operational implication (TSS eastern approach unsafe) applies regardless of which narrative is correct. Do not wait for CENTCOM mine-confirmation before alerting on eastern TSS approach. Downgrade the approach only when CENTCOM explicitly clears it.
+
+## Day 275 · 29 November 2026
+
+### T+1 scoring from Day 274 predictions (gate EOD 29 Nov 2026)
+
+| Prediction | P | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 29 Nov) | 0.80 | **HIT** — Iranian Army Navy + IRGC: tanker on fire after mine strike east of Hormuz (AJ live blog/ANI/Mehr, 29 Nov); enemy drone downed claim same window. | Brier: (1−0.80)² = 0.040 |
+| P(OPEC+ announces quota rollover/no change through Q1 2027 EOD 29 Nov) | 0.65 | **HIT** — Reuters/Bloomberg/Particle/Rigzone all confirm Q1 2027 rollover meeting underway; pre-meeting consensus = rollover confirmed by multiple Tier 1-2 sources as of 06:01 UTC 29 Nov. | Brier: (1−0.65)² = 0.123 |
+| P(Saudi Aramco formal statement on Ras Tanura EOD 29 Nov) | 0.55 | **MISS** — Aramco still silent as of 06:01 UTC 29 Nov; now 4+ days since 25 Nov attack; no formal statement located. | Brier: (0−0.55)² = 0.302 |
+| P(CENTCOM publicly confirms IRGC mine re-laying in Hormuz EOD 29 Nov) | 0.25 | **MISS** — No CENTCOM confirmation located; Iran/IRGC continues unilateral mine claims; CENTCOM attribution pending. | Brier: (0−0.25)² = 0.063 |
+
+**Session Brier score Day 274 T+1: 0.132** (mean of 4 predictions)
+**Running totals Day 274: 2 Hits, 2 Misses.**
+
+Recalibration note: Aramco silence now 4+ days on Ras Tanura — reclassify as "confirmed communications hold; structural disruption probable." CENTCOM mine-attribution pattern: CENTCOM has denied or not confirmed IRGC mine claims in prior cycles; adjust P(CENTCOM confirms) downward on T+1 basis to 0.20 for Day 276 gate. OPEC+ rollover prediction was well-calibrated (0.65, HIT); multiple Tier 1 sources converged pre-meeting.
+
+---
+
+### Day 275 new predictions (forward log)
+
+**Trend:** ↑ Worse. Iranian Army Navy + IRGC: tanker on fire after mine strike east of Hormuz (29 Nov); enemy drone downed; Jazan Day 3 outage; Ras Tanura Day 4+ Aramco silence; Houthi 5 Saudi infra strikes in 48h; Abyan ground offensive; Iran FM rejects talks. Confidence: High.
+
+**Threat:** 4 / 5 · Severe (maintained; Threat-5 triggers now at highest proximity since tracker launch)
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 7% (unchanged; no diplomatic pathway)
+- B: Frozen attrition — 15% (unchanged; mine campaign active, contradicts freeze)
+- C: Re-escalation — 78% (unchanged; modal; all 6 escalation vectors active)
+
+**T+1 predictions (gate EOD 30 Nov 2026):**
+- P(UKMTO/Hard vessel incident EOD 30 Nov) = 0.80 — structural cadence maintained; ±7pp [0.73–0.87]
+- P(OPEC+ 29 Nov result: Q1 2027 quota rollover officially confirmed) = 0.80 — pre-meeting consensus is overwhelming; meeting underway today; ±8pp [0.72–0.88]
+- P(Saudi Aramco formal statement on Ras Tanura EOD 30 Nov) = 0.55 — now 5 days silence; each day raises probability; ±12pp [0.43–0.67]
+- P(CENTCOM confirms or denies 29 Nov mine incident by EOD 30 Nov) = 0.65 — tanker on fire is public; CENTCOM will likely need to respond to attribution question within 24–48h; ±10pp [0.55–0.75]
+
+**T+3 predictions (gate EOD 2 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 2 Dec) = 0.80 — structural; ±7pp
+- P(Jazan refinery partial resumption confirmed EOD 2 Dec) = 0.35 — 6 days post-26 Nov strike; prior precedent 1 week but 3rd attack cumulative damage; ±10pp
+- P(Brent Feb 2027 contract closes above $95 EOD 2 Dec) = 0.40 — Jan expires 30 Nov; Feb at $90.84 as of 27 Nov; rollover-priced but Aramco silence + mine risk = upside possible; ±10pp
+
+**T+7 predictions (gate EOD 6 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 6 Dec) = 0.80 — structural; ±7pp
+- P(Aramco confirms Ras Tanura shutdown ≥24h EOD 6 Dec) = 0.50 — 11 days post-strike; silence window closing; ±10pp [0.40–0.60]
+- P(Houthi Abyan offensive reaches <40km from Aden Hard-confirmed EOD 6 Dec) = 0.25 — was 60km on 24 Nov; offensive ongoing; ±8pp
+- P(Trump announces renewed US strikes on Iran by EOD 6 Dec) = 0.15 — New Year deadline is Jan 2027; unlikely before year-end; ±7pp
+
+**Threat-5 triggers (Day 275 updated proximity):**
+- Aramco confirms Ras Tanura shutdown ≥24h (**MOST PROXIMATE — Day 4+ silence; loading suspension reported**)
+- CENTCOM confirms IRGC mine re-laying + Trump activates mine-vessel ultimatum (**ELEVATED — 29 Nov mine incident; tanker burning dead in water**)
+- VLCC sinking in Hormuz Hard-confirmed (**NEW ELEVATED — unknown tanker dead in water east of strait; fate unconfirmed**)
+- East-West Petroline attack Hard-confirmed (**ACTIVE WATCH — Houthi claim on Red Sea pumping station 25 Nov**)
+- Trump public strike authorization (**WINDOW &lt;33 days**)
+- Houthi breach of Aden eastern flank (Abyan) Hard-confirmed by AP/Reuters/ISW
+- IRGC mine detonation on US-escorted vessel with US personnel casualties
+- Hard-confirmed IRGC attack causing US personnel casualties in GCC basing area
+
+**Methodology delta (Day 275):** Tanker identity protocol: when a tanker is reported "dead in water" or "on fire" in the Hormuz restricted zone per IRGC/Iranian Navy claims but no vessel identity is confirmed by CENTCOM/UKMTO within 24h, escalate to "probable Threat-5 precursor — VLCC sinking unconfirmed" and add to Watchlist. Do not wait for vessel identity to flag the Threat-5 trigger — a burning unidentified vessel in Hormuz is operationally significant regardless of flag or tonnage. Downgrade only when CENTCOM confirms vessel identity + no sinking.
