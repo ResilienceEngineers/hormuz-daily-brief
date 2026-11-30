@@ -11134,3 +11134,61 @@ Recalibration note: Aramco silence now 4+ days on Ras Tanura — reclassify as "
 - Hard-confirmed IRGC attack causing US personnel casualties in GCC basing area
 
 **Methodology delta (Day 275):** Tanker identity protocol: when a tanker is reported "dead in water" or "on fire" in the Hormuz restricted zone per IRGC/Iranian Navy claims but no vessel identity is confirmed by CENTCOM/UKMTO within 24h, escalate to "probable Threat-5 precursor — VLCC sinking unconfirmed" and add to Watchlist. Do not wait for vessel identity to flag the Threat-5 trigger — a burning unidentified vessel in Hormuz is operationally significant regardless of flag or tonnage. Downgrade only when CENTCOM confirms vessel identity + no sinking.
+
+## Day 276 · 30 November 2026
+
+### T+1 scoring from Day 275 predictions (gate EOD 30 Nov 2026)
+
+| Prediction | P | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 30 Nov) | 0.80 | **HIT** — CENTCOM confirmed destroying IRGC unmanned surface vessel attempting to lay mines in Hormuz on 29 Nov (Hard source: CENTCOM press release, 30 Nov 02:53 GMT); IRGC claimed 2 tankers hit mines. Combined = Hard vessel/military incident in Hormuz window. | Brier: (1−0.80)² = 0.040 |
+| P(OPEC+ Q1 2027 rollover officially confirmed) | 0.80 | **HIT** — Bloomberg/Reuters/Nacionale confirm Q1 2027 targets held unchanged; 2027 quota decision deferred to June 2027 ministerial. | Brier: (1−0.80)² = 0.040 |
+| P(Saudi Aramco formal statement on Ras Tanura EOD 30 Nov) | 0.55 | **MISS** — Aramco still silent as of 06:01 UTC 30 Nov; now Day 5+ silence; no formal damage statement located. | Brier: (0−0.55)² = 0.302 |
+| P(CENTCOM confirms or denies 29 Nov mine incident by EOD 30 Nov) | 0.65 | **HIT** — CENTCOM publicly confirmed destroying IRGC mine-laying drone on 29 Nov and stated main Hormuz shipping routes remain clear of mines. Full Hard-source confirmation within 24h window. | Brier: (1−0.65)² = 0.123 |
+
+**Session Brier score Day 275 T+1: 0.126** (mean of 4 predictions)
+**Running totals Day 275: 3 Hits, 1 Miss.**
+
+Recalibration note: Aramco silence now Day 5+ — per Day 273 protocol this is a confirmed strategic communications hold. Structural disruption probability rising. CENTCOM confirmed mine-laying attempt AND denied that routes are mined — this introduces a new framing split: Iran actively attempting to lay mines, CENTCOM actively interdicting. The metric to watch is whether IRGC succeeds in laying mines that CENTCOM cannot intercept. OPEC+ outcome was more complex than simple rollover — 2027 quotas deferred entirely to June (not just held); Iraq capacity dispute + UAE exit create structural uncertainty. Adjust P(OPEC+ 2027 clarity before June) to <0.20.
+
+---
+
+### Day 276 new predictions (forward log)
+
+**Trend:** ↑ Worse. CENTCOM confirmed IRGC USV mine-laying attempt destroyed 29 Nov (first such kinetic US action against mine-laying); Houthi strikes on Jeddah port + Eastern Province gas plants + Riyadh National Guard 30 Nov; Aramco Ras Tanura Day 5+ silence; Jazan Day 4 outage; Brent Feb 2027 at $90.46; Iran security chief threatens "greatest economic crisis of century." Confidence: High.
+
+**Threat:** 4 / 5 · Severe (maintained; Threat-5 triggers remain at highest proximity since tracker launch)
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 7% (unchanged; no diplomatic pathway; Iran FM rejection + mine-laying active)
+- B: Frozen attrition — 13% (↓−2pp; IRGC mine-laying attempts + US kinetic interdiction = escalation dynamic, not freeze)
+- C: Re-escalation — 80% (↑+2pp; modal; mine-laying + Jeddah strike + Aramco silence = all escalation vectors firing)
+
+**T+1 predictions (gate EOD 1 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 1 Dec) = 0.80 — structural cadence maintained; ±7pp
+- P(Saudi Aramco formal statement on Ras Tanura EOD 1 Dec) = 0.60 — Day 6 silence; probability rising each day; ±12pp
+- P(Saudi coalition confirms Jeddah port damage from Houthi 30 Nov claim EOD 1 Dec) = 0.35 — Houthi claim unconfirmed; Saudi silence pattern; ±10pp
+- P(Iran SNSC economic-threat statement triggers new US financial sanction announcement EOD 1 Dec) = 0.30 — Rezaei CNN interview 30 Nov is a provocation; US Treasury already signaled (Bessent); ±10pp
+
+**T+3 predictions (gate EOD 3 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 3 Dec) = 0.80 — structural; ±7pp
+- P(Jazan refinery partial resumption confirmed EOD 3 Dec) = 0.35 — Day 7 post-strike; prior precedent 1 week; ±10pp
+- P(Brent Feb 2027 contract closes above $95 EOD 3 Dec) = 0.35 — currently $90.46; Jeddah port strike + mine-laying attempt = upside; ±10pp
+
+**T+7 predictions (gate EOD 7 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 7 Dec) = 0.80 — structural; ±7pp
+- P(Aramco confirms Ras Tanura shutdown ≥24h EOD 7 Dec) = 0.55 — Day 12 post-strike; ±10pp
+- P(Houthi Abyan offensive reaches <40km from Aden Hard-confirmed EOD 7 Dec) = 0.25 — was 60km on 24 Nov; offensive ongoing; ±8pp
+- P(Trump announces renewed US strikes on Iran by EOD 7 Dec) = 0.12 — ±6pp; "highly unlikely" Trump quote 30 Nov
+
+**Threat-5 triggers (Day 276 updated proximity):**
+- Aramco confirms Ras Tanura shutdown ≥24h (**MOST PROXIMATE — Day 5+ silence; loading suspension reported**)
+- CENTCOM confirms IRGC mine successfully laid + vessel struck on US-escorted route (**ELEVATED — CENTCOM intercepted USV 29 Nov but mine-laying attempts continue**)
+- VLCC sinking in Hormuz Hard-confirmed (**ACTIVE — 2 tankers IRGC-claimed hit; identities unconfirmed**)
+- Jeddah port confirmed operationally disrupted (**NEW 30 NOV — Houthi claim unconfirmed by Saudi; if confirmed, Red Sea export artery at risk**)
+- East-West Petroline attack Hard-confirmed (**ACTIVE WATCH**)
+- Trump public strike authorization (**WINDOW <32 days**)
+- Houthi breach of Aden eastern flank (Abyan) Hard-confirmed
+- IRGC mine detonation on US-escorted vessel with US personnel casualties
+
+**Methodology delta (Day 276):** Jeddah port monitoring protocol: when Houthis claim strikes on Saudi Red Sea ports (Jeddah, Jizan) AND Saudi coalition neither confirms nor denies within 6h, apply "probable strike, damage unconfirmed" to Watchlist at Threat-5-precursor level. Jeddah port handles ~25% of Saudi Red Sea commercial throughput and is a key alternative export route after Hormuz disruption. A confirmed operational disruption at Jeddah elevates Bab al-Mandeb threat classification immediately. Do not wait for Saudi confirmation — silence following a Houthi port claim is itself a signal.
