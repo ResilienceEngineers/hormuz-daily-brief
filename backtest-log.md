@@ -11192,3 +11192,59 @@ Recalibration note: Aramco silence now Day 5+ — per Day 273 protocol this is a
 - IRGC mine detonation on US-escorted vessel with US personnel casualties
 
 **Methodology delta (Day 276):** Jeddah port monitoring protocol: when Houthis claim strikes on Saudi Red Sea ports (Jeddah, Jizan) AND Saudi coalition neither confirms nor denies within 6h, apply "probable strike, damage unconfirmed" to Watchlist at Threat-5-precursor level. Jeddah port handles ~25% of Saudi Red Sea commercial throughput and is a key alternative export route after Hormuz disruption. A confirmed operational disruption at Jeddah elevates Bab al-Mandeb threat classification immediately. Do not wait for Saudi confirmation — silence following a Houthi port claim is itself a signal.
+
+## Day 277 · 1 December 2026
+
+### T+1 scoring from Day 276 predictions (gate EOD 1 Dec 2026)
+
+| Prediction | P | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 1 Dec) | 0.80 | **HIT** — UKMTO confirmed tanker and tug struck by unidentified projectiles 30 Nov (reported 1 Dec); IRGC claimed 3rd tanker mine strike near Ghanam Island; CENTCOM confirmed destruction of IRGC mine-laying USV. Multiple Hard-source vessel/military incidents. | Brier: (1−0.80)² = 0.040 |
+| P(Saudi Aramco formal statement on Ras Tanura EOD 1 Dec) | 0.60 | **MISS** — Aramco still silent as of 06:01 UTC 1 Dec; Day 6+ communications hold continues. No formal damage statement located. | Brier: (0−0.60)² = 0.360 |
+| P(Saudi coalition confirms Jeddah port damage EOD 1 Dec) | 0.35 | **MISS** — Saudi coalition confirmed intercepting drones near Jeddah and destroying 5 Houthi "operational capabilities" at port but did not confirm damage to Saudi port infrastructure. Saudi authorities issued no damage confirmation. | Brier: (0−0.35)² = 0.123 |
+| P(Iran SNSC economic-threat statement triggers new US financial sanction EOD 1 Dec) | 0.30 | **MISS** — Bessent escalatory rhetoric ongoing; Iran FM called Bessent remarks "moral bankruptcy" but no new discrete Treasury sanction designation found by EOD 1 Dec. | Brier: (0−0.30)² = 0.090 |
+
+**Session Brier score Day 276 T+1: 0.153** (mean of 4 predictions)
+**Running totals Day 276: 1 Hit, 3 Misses.**
+
+Recalibration note: Aramco silence now Day 6+ — per standing protocol this remains a confirmed strategic communications hold. The pattern of Saudi silence following Houthi claims remains persistent and structurally significant. Jeddah port claim scoring: coalition statement acknowledging Houthi "operational capabilities" at port destroyed without confirming damage to Saudi infrastructure = ambiguous; consider reducing future P(Saudi coalition confirms damage) baseline by ~5pp given demonstrated silence pattern. Mine-laying interdiction cadence is now a confirmed CENTCOM operational routine — but IRGC 3rd tanker claim suggests interdiction is not catching all mine-layers. Attacks at "record high since war began" per NZ City/King's College London commentary (1 Dec 2026).
+
+### Day 277 new predictions (forward log)
+
+**Trend:** ↑ Worse. UKMTO confirmed tanker+tug struck 30 Nov; IRGC 3rd tanker mine claim (Ghanam Island); attacks at record high per Day 277 reporting; Houthi Aden offensive holds at ~60km; Aramco Ras Tanura Day 6+ silence; Iran SNSC blockade-break declaration; Rezaei CNN interview + senior US official dismissal = escalatory rhetoric exchange. Confidence: High.
+
+**Threat:** 4 / 5 · Severe (maintained; Threat-5 triggers remain at highest proximity since tracker launch)
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 7% (unchanged; Iran seven-condition demand unmet; diplomacy stalled)
+- B: Frozen attrition — 12% (↓−1pp; mine-laying + blockade-break threat + record attack rate = not frozen)
+- C: Re-escalation — 81% (↑+1pp; modal; attacks at record high, Iran signals blockade-break attempt)
+
+**T+1 predictions (gate EOD 2 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 2 Dec) = 0.80 — structural cadence maintained; attacks at record high per 1 Dec reporting; ±7pp
+- P(Saudi Aramco formal statement on Ras Tanura EOD 2 Dec) = 0.65 — Day 7 silence; probability rising; market pressure building; ±12pp
+- P(Iran IRGC mine-laying attempt results in Hard-confirmed mine detonation on transit vessel EOD 2 Dec) = 0.35 — 3 IRGC tanker claims; CENTCOM interdicting but not all; ±10pp
+- P(Houthi advance reaches <50km from Aden Hard-confirmed EOD 2 Dec) = 0.30 — was 60km on 25 Nov; offensive continuing; ±10pp
+
+**T+3 predictions (gate EOD 4 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 4 Dec) = 0.80 — structural; ±7pp
+- P(Jazan refinery partial resumption confirmed EOD 4 Dec) = 0.35 — Day 8 post-strike; prior precedent 1 week; ±10pp
+- P(Brent Feb 2027 contract closes above $95 EOD 4 Dec) = 0.35 — currently ~$92; mine-strike + blockade-break threat = upside; ±10pp
+
+**T+7 predictions (gate EOD 8 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 8 Dec) = 0.80 — structural; ±7pp
+- P(Aramco confirms Ras Tanura shutdown ≥24h EOD 8 Dec) = 0.60 — Day 13 post-strike; ±10pp
+- P(Houthi Abyan offensive reaches <40km from Aden Hard-confirmed EOD 8 Dec) = 0.30 — was 60km on 25 Nov; offensive ongoing; ±8pp
+- P(Iran IRGC attempts formal blockade-break with surface vessels EOD 8 Dec) = 0.20 — Rezaei declared "prepared to break blockade"; ±8pp
+
+**Threat-5 triggers (Day 277 updated proximity):**
+- Aramco confirms Ras Tanura shutdown ≥24h (**MOST PROXIMATE — Day 6+ silence; loading suspension reported**)
+- CENTCOM confirms IRGC mine successfully laid + vessel struck on US-escorted route (**ELEVATED — CENTCOM intercepting but IRGC 3rd tanker mine claim = possible success**)
+- VLCC sinking in Hormuz Hard-confirmed (**ACTIVE — 3 IRGC tanker mine claims; identities unconfirmed**)
+- Iran IRGC surface fleet attempts formal blockade-break with US fire response (**NEW 1 DEC — Rezaei CNN declaration**)
+- East-West Petroline attack Hard-confirmed (**ACTIVE WATCH**)
+- Trump public strike authorization (**WINDOW <31 days**)
+- Houthi breach of Aden eastern flank (Abyan) Hard-confirmed
+- Jeddah port confirmed operationally disrupted (**ACTIVE — coalition-acknowledged Houthi activity at port 30 Nov**)
+
+**Methodology delta (Day 277):** Record-attack-rate protocol: when independent analysis (King's College London / NZ City 1 Dec) confirms Hormuz attack rate is at "record high since war began," this is treated as a structural escalation signal independent of CENTCOM interdiction success. The existence of a record attack rate does not require a new tactical event to move the trend — it is itself the event. Apply to Trend assessment until CENTCOM reports consecutive 7-day decline in incident reports.
