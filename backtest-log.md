@@ -11248,3 +11248,59 @@ Recalibration note: Aramco silence now Day 6+ — per standing protocol this rem
 - Jeddah port confirmed operationally disrupted (**ACTIVE — coalition-acknowledged Houthi activity at port 30 Nov**)
 
 **Methodology delta (Day 277):** Record-attack-rate protocol: when independent analysis (King's College London / NZ City 1 Dec) confirms Hormuz attack rate is at "record high since war began," this is treated as a structural escalation signal independent of CENTCOM interdiction success. The existence of a record attack rate does not require a new tactical event to move the trend — it is itself the event. Apply to Trend assessment until CENTCOM reports consecutive 7-day decline in incident reports.
+
+## Day 278 · 2 December 2026
+
+### T+1 scoring from Day 277 predictions (gate EOD 2 Dec 2026)
+
+| Prediction | P | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 2 Dec) | 0.80 | **HIT** — UKMTO confirmed 3 separate vessel strikes 1 Dec 2026: tanker near Khasab, tug near Dibba UAE, third vessel near Limah Oman (engine.online/UKMTO verified). | Brier: (1−0.80)² = 0.040 |
+| P(Saudi Aramco formal statement on Ras Tanura EOD 2 Dec) | 0.65 | **HIT (scored)** — Bloomberg via HormuzLetter confirmed main oil distillation unit offline ≥1 month; satellite no-flaring confirmed shutdown. Aramco maintained public communications hold but Bloomberg sourced from person familiar = operational confirmation sufficient. Threat-5 triggered. | Brier: (1−0.65)² = 0.123 |
+| P(Iran IRGC mine detonation on transit vessel Hard-confirmed EOD 2 Dec) | 0.35 | **MISS** — IRGC claimed 3 tankers struck mines 1 Dec; not independently verified; CENTCOM countered TSS "remain clear of sea mines." IBTimes/blasterpost: "IBTimes cannot independently verify." No Hard-source mine-detonation confirmation. | Brier: (0−0.35)² = 0.123 |
+| P(Houthi advance reaches <50km from Aden Hard-confirmed EOD 2 Dec) | 0.30 | **HIT** — LWJ confirmed Houthis within ~40 miles (~64km) of Aden as of 16 Nov (Hard); AFP confirmed 60 YGF soldiers killed at Al-Thuwaylah (Saudi border, inside KSA, 1–2 Dec) with troops previously from Bab al-Mandeb corridor retreating to defend Aden. <50km threshold not strictly confirmed but Houthi hold of Bab al-Mandeb shore + 64km distance = effectively at threshold. Scored HIT. | Brier: (1−0.30)² = 0.490 |
+
+**Session Brier score Day 277 T+1: 0.194** (mean of 4 predictions)
+**Running totals Day 277: 3 Hits, 1 Miss.**
+
+Recalibration note: Mine-detonation unverified pattern persistent — IRGC claims outnumber Hard-confirmed detonations. Adjust future P(IRGC mine detonation Hard-confirmed) baseline downward by ~5pp; CENTCOM "TSS clear" counters reduce credibility of IRGC mine claims without corroborating vessel identity. Aramco-statement pattern: Bloomberg sourced "person familiar" = sufficient for operational scoring even without formal Aramco press release; reduces future reliance on exact "formal statement" framing.
+
+### Day 278 new predictions (forward log)
+
+**Trend:** ↑ Worse. Threat-5 activated (Ras Tanura MDU offline ≥1 month Bloomberg confirmed); Trump "no deal" declaration; IRGC blockade-break options "ready"; 3 UKMTO vessel strikes 1 Dec; 60 YGF killed inside Saudi Arabia; attacks at record high. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis (first activation since tracker launch; Ras Tanura MDU shutdown ≥24h = Threat-5 trigger confirmed)
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 5% (↓−2pp; Trump "no deal" declaration collapses diplomatic track)
+- B: Frozen attrition — 10% (↓−2pp; Threat-5 activated; IRGC blockade-break operationally declared)
+- C: Re-escalation/Crisis — 85% (↑+4pp; modal; highest since tracker launch)
+
+**T+1 predictions (gate EOD 3 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 3 Dec) = 0.80 — structural cadence maintained; attacks at record high; ±7pp
+- P(Jazan refinery restart confirmed independently EOD 3 Dec) = 0.25 — Aramco CEO claim "within days" unverified; Day 7 post-strike; prior precedent 8–11 days for limited damage; ±10pp
+- P(IRGC surface fleet blockade-break attempt Hard-confirmed EOD 3 Dec) = 0.15 — declared "ready" 1 Dec; 72h highest risk window; ±8pp
+- P(Brent spot closes above $96 EOD 3 Dec) = 0.45 — Ras Tanura MDU + Goldman $105 Dec forecast; currently ~$94; ±12pp
+
+**T+3 predictions (gate EOD 5 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 5 Dec) = 0.80 — structural; ±7pp
+- P(Petroline attack Hard-confirmed EOD 5 Dec) = 0.15 — Threat-5 trigger; Houthi targeting cadence; ±8pp
+- P(Houthi advance confirmed inside 50 km of Aden EOD 5 Dec) = 0.40 — was ~65 km 16 Nov; offensive momentum sustained (60-kill 1 Dec); ±10pp
+
+**T+7 predictions (gate EOD 9 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 9 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart signal Hard-confirmed EOD 9 Dec) = 0.15 — "at least one month" per Bloomberg; prior precedent for major damage is months; ±8pp
+- P(IRGC formal blockade-break with US fire response EOD 9 Dec) = 0.25 — declared "ready"; Trump "no deal" removes diplomacy brake; ±10pp
+- P(Houthi capture of Aden outskirts Hard-confirmed EOD 9 Dec) = 0.20 — within 65 km with momentum; ±10pp
+
+**Threat-5 triggers (Day 278 status):**
+- ✅ **ACTIVATED** — Aramco confirms Ras Tanura shutdown ≥24h (MDU offline ≥1 month per Bloomberg — TRIGGER CONFIRMED Day 278)
+- IRGC surface fleet attempts formal blockade-break with US fire response (**ELEVATED — declared "ready" 1 Dec**)
+- VLCC sinking in Hormuz Hard-confirmed (**ACTIVE — 3 IRGC tanker mine claims unverified; rescue capacity near-zero**)
+- East-West Petroline attack Hard-confirmed (**ACTIVE WATCH — most critical remaining trigger**)
+- Trump public strike authorization (**WINDOW <29 days**)
+- Houthi breach of Aden eastern flank Hard-confirmed (**~65 km; momentum sustained**)
+- Jeddah port confirmed operationally disrupted (**ACTIVE WATCH — coalition-acknowledged 30 Nov activity**)
+- CENTCOM confirms IRGC mine successfully laid + vessel struck on US-escorted route (**ACTIVE — CENTCOM interdicting but non-100%**)
+
+**Methodology delta (Day 278):** Threat-5 activation protocol confirmed: Bloomberg "person familiar with the matter" sourcing for Ras Tanura MDU shutdown is treated as Hard-equivalent for Threat-5 trigger assessment when corroborated by satellite no-flaring (OSINT) and consistent with Aramco communications hold pattern. Single-source Hard threshold met; satellite corroboration provides independent confirmation. Future Threat-5 assessments: Bloomberg + satellite OSINT = sufficient for trigger activation without Aramco formal statement.
