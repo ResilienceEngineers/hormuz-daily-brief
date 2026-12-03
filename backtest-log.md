@@ -11304,3 +11304,64 @@ Recalibration note: Mine-detonation unverified pattern persistent — IRGC claim
 - CENTCOM confirms IRGC mine successfully laid + vessel struck on US-escorted route (**ACTIVE — CENTCOM interdicting but non-100%**)
 
 **Methodology delta (Day 278):** Threat-5 activation protocol confirmed: Bloomberg "person familiar with the matter" sourcing for Ras Tanura MDU shutdown is treated as Hard-equivalent for Threat-5 trigger assessment when corroborated by satellite no-flaring (OSINT) and consistent with Aramco communications hold pattern. Single-source Hard threshold met; satellite corroboration provides independent confirmation. Future Threat-5 assessments: Bloomberg + satellite OSINT = sufficient for trigger activation without Aramco formal statement.
+
+## Day 278 · 2 December 2026 — T+1 scoring (gate EOD 3 Dec 2026)
+
+| Prediction | P | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 3 Dec) | 0.80 | **HIT** — UKMTO confirmed LNG tanker MT GLASGOW (Liberia-flagged) struck by unknown projectile 2 Dec in Strait of Hormuz; 21 Indian crew evacuated Khasab; Reuters/UKMTO Hard-tier confirmed. | Brier: (1−0.80)² = 0.040 |
+| P(Jazan refinery restart confirmed independently EOD 3 Dec) | 0.25 | **MISS** — No independent confirmation of Jazan restart at Day 7 post-strike; houseofsaud.com and qcintel.com confirm Aramco CEO "within days" claim (30 Nov) unverified; prior Houthi strike pattern (Jul/Aug/Sep/Nov) = no inter-strike full restart confirmed. | Brier: (0−0.25)² = 0.063 |
+| P(IRGC surface fleet blockade-break attempt Hard-confirmed EOD 3 Dec) | 0.15 | **MISS** — CENTCOM destroyed IRGC USV (2 Dec) pre-emptively before mines laid; IRGC reiterated "ready" claims and Abdollahi ultimatum issued 3 Dec but no Hard-confirmed surface fleet action. IRGC rhetoric escalated; execution not confirmed. | Brier: (0−0.15)² = 0.023 |
+| P(Brent spot closes above $96 EOD 3 Dec) | 0.45 | **MISS** — Brent ~$95.30 on 3 Dec (Trading Economics); below $96 threshold despite Hormuz incidents; US crude stock build (+3.3 mb) and 2027 surplus forecasts dampening price. | Brier: (0−0.45)² = 0.203 |
+
+**Session Brier score Day 278 T+1: 0.082** (mean of 4 predictions)
+**Running totals Day 278: 1 Hit, 3 Miss.**
+
+Recalibration notes:
+- Brent price prediction: $96 threshold was too precise given stock build headwind; future Brent predictions should use $94–97 range framing rather than point threshold, or explicitly flag inventory-release counterpressure.
+- Jazan restart: "within days" CEO claims now have zero predictive value; prior 4-strike pattern (Jul/Aug/Sep/Nov) with no inter-strike full restart = adjust future P(CEO restart claim confirmed within 7 days) baseline to ~0.10 or lower.
+- IRGC surface fleet action: CENTCOM pre-emptive USV kills reduce surface-fleet-action probability in 72h window; recalibrate downward to 0.10 for similar declarations without subsequent IRGC vessel movement.
+- LNG tanker targeting confirmed as new vector (MT GLASGOW) — add to structural signal set.
+
+---
+
+## Day 279 · 3 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. UKMTO LNG tanker MT GLASGOW confirmed struck 2 Dec; Abdollahi infrastructure-destruction ultimatum issued 3 Dec; IRGC claims two overnight mine-strikes (contested); CENTCOM destroyed second USV 2 Dec; Jazan offline Day 7 unverified; Houthi ~60 km from Aden. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis (Threat-5 maintained; Ras Tanura MDU offline Day 7; Abdollahi ultimatum adds new trigger dimension)
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 5% (→ 0pp; ECO Summit insufficient to move)
+- B: Frozen attrition — 12% (↑+2pp; ECO Summit Pakistan thread marginal signal)
+- C: Re-escalation/Crisis — 83% (↓−2pp; Abdollahi ultimatum raises stakes but CENTCOM escort continuity partial offset)
+
+**T+1 predictions (gate EOD 4 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 4 Dec) = 0.80 — structural cadence maintained; LNG now confirmed target class; ±7pp
+- P(ECO Summit produces publicly reported Iran–Pakistan back-channel signal EOD 4 Dec) = 0.20 — Pakistan PM attendance only credible thread; summit closes 4 Dec; ±10pp
+- P(Jazan restart independently confirmed EOD 4 Dec — Day 8 post-strike) = 0.15 — unverified at Day 7; prior pattern suggests ≥2 weeks; ±8pp
+- P(Abdollahi ultimatum triggers confirmed Gulf-state infra strike EOD 4 Dec) = 0.08 — ultimatum issued today; execution window open but CENTCOM deterrence holds; ±5pp
+
+**T+3 predictions (gate EOD 6 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 6 Dec) = 0.80 — structural; ±7pp
+- P(Petroline attack Hard-confirmed EOD 6 Dec) = 0.15 — Houthi cadence elevated; Threat-5 trigger; ±8pp
+- P(Houthi advance confirmed inside 50 km of Aden EOD 6 Dec) = 0.35 — was 60 km as of 30 Nov; offensive momentum; ±10pp
+- P(Brent closes above $98 EOD 6 Dec) = 0.30 — Ras Tanura Day 10 offline + Jazan; stock build headwind persists; ±12pp
+
+**T+7 predictions (gate EOD 10 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 10 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 10 Dec) = 0.12 — Bloomberg "at least one month" = restart before Day 14 (10 Dec) extremely unlikely; ±6pp
+- P(IRGC formal blockade-break with US fire response EOD 10 Dec) = 0.22 — Abdollahi ultimatum + Hormuz missiles declared ready; Trump "no deal" removes diplomacy brake; ±10pp
+- P(Strike on Gulf-state hub — Ras Laffan/Jebel Ali/Jeddah — Hard-confirmed EOD 10 Dec) = 0.12 — Abdollahi ultimatum explicit; CENTCOM deterrence reduces but does not eliminate; ±7pp
+
+**Threat-5 triggers (Day 279 status):**
+- ✅ **ACTIVE** — Aramco confirms Ras Tanura MDU shutdown ≥1 month (Bloomberg Day 7 offline, no restart)
+- ✅ **NEW ESCALATION** — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- IRGC surface fleet blockade-break attempt with US fire response (**ELEVATED — Hormuz-1/2 missiles declared ready**)
+- VLCC sinking in Hormuz Hard-confirmed (**ACTIVE — mine persistence despite USV kills; LNG tanker now targeted**)
+- East-West Petroline attack Hard-confirmed (**ACTIVE WATCH — most critical unattacked trigger**)
+- Trump public strike authorization (**WINDOW <28 days**)
+- Houthi breach of Aden eastern flank Hard-confirmed (**~60 km; momentum; STC political fragmentation**)
+- Strike on Ras Laffan / Jebel Ali / Jeddah Hard-confirmed (**NEW — Abdollahi ultimatum 3 Dec**)
+
+**Methodology delta (Day 279):** Abdollahi infrastructure ultimatum (3 Dec) classified as Tier 5 state source (IRNA) but corroborated by multiple Tier 2 outlets (Reuters via nation.com.pk, Newsbeep) — treated as declared Iranian regime targeting doctrine, not operational confirmation. Future Abdollahi-class ultimatums: when confirmed by ≥2 Tier 2 sources citing IRNA/state channel, upgrade to "declared targeting doctrine" and add named secondary targets to contingency matrix within same brief cycle. Aramco CEO "within days" claim: now assigned a ~0.10 base probability of independent verification within 7 days given the 4-strike/zero-restart precedent at Jazan; adjust future similar claims accordingly.
