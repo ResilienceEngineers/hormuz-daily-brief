@@ -11365,3 +11365,66 @@ Recalibration notes:
 - Strike on Ras Laffan / Jebel Ali / Jeddah Hard-confirmed (**NEW — Abdollahi ultimatum 3 Dec**)
 
 **Methodology delta (Day 279):** Abdollahi infrastructure ultimatum (3 Dec) classified as Tier 5 state source (IRNA) but corroborated by multiple Tier 2 outlets (Reuters via nation.com.pk, Newsbeep) — treated as declared Iranian regime targeting doctrine, not operational confirmation. Future Abdollahi-class ultimatums: when confirmed by ≥2 Tier 2 sources citing IRNA/state channel, upgrade to "declared targeting doctrine" and add named secondary targets to contingency matrix within same brief cycle. Aramco CEO "within days" claim: now assigned a ~0.10 base probability of independent verification within 7 days given the 4-strike/zero-restart precedent at Jazan; adjust future similar claims accordingly.
+
+## Day 280 · 4 December 2026
+
+### Scoring: Day 279 T+1 predictions (gate EOD 4 Dec 2026)
+
+| Prediction | P | Outcome | Brier |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 4 Dec) | 0.80 | **HIT** — UKMTO Warning 229-26 confirmed LNG tanker MT Glasgow struck 3 Dec; IRGC additional mine claims 3–4 Dec; CBS/Al Jazeera confirmed. | (1−0.80)² = 0.040 |
+| P(ECO Summit produces publicly reported Iran–Pakistan back-channel signal EOD 4 Dec) | 0.20 | **HIT (narrow)** — Pakistan PM Sharif confirmed visiting Tehran 4 Dec; bilateral Sharif–Pezeshkian talks confirmed by Pakistan FO; multiple Tier 2 sources. No explicit ceasefire language yet but visit + bilateral fulfils the observable. | (1−0.20)² = 0.640 |
+| P(Jazan restart independently confirmed EOD 4 Dec — Day 8 post-strike) | 0.15 | **MISS** — No restart confirmed at Day 8; houseofsaud.com confirms pattern of zero inter-strike full restarts in 2026; prior July strike = 4+ weeks. | (0−0.15)² = 0.023 |
+| P(Abdollahi ultimatum triggers confirmed Gulf-state infra strike EOD 4 Dec) | 0.08 | **MISS** — No confirmed Gulf-state energy infrastructure strike attributed directly to Abdollahi ultimatum; Houthi naval base strike (Syrian officers killed) is adjacent but not classified as Gulf energy infrastructure attack. | (0−0.08)² = 0.006 |
+
+**Session Brier score Day 279 T+1: 0.177** (mean of 4 predictions)
+**Running totals Day 279: 2 Hit, 2 Miss.**
+
+Recalibration notes:
+- ECO Pakistan back-channel: P=0.20 was significantly under-calibrated; Sharif's visit to Tehran was essentially confirmed the same day as the Day 279 brief was written. Future rule: when a head-of-government visit is confirmed same-day by the foreign office of the visiting country, treat P(visit occurs) as ≥0.90 and P(bilateral meeting during visit) as ≥0.80. Adjust to separate P(visit) from P(public ceasefire language) — the latter remains at 0.20–0.30.
+- UKMTO vessel hit cadence: 0.80 prediction confirmed; cadence continues to hold at structural level. Maintain 0.80 as base for 24-hour window.
+- Jazan restart: Day 8 no restart; now matches zero-restart pattern. Adjust P(Jazan restart EOD 10 Dec) to 0.10 given July precedent of 4+ week restart.
+- Abdollahi ultimatum execution: 0.08 was well-calibrated; ultimatum declared but CENTCOM deterrence continues to hold on Gulf energy infrastructure specifically. Houthi naval base strike (Syrian officers) is a new vector not in the Abdollahi ultimatum framing.
+
+---
+
+### Day 280 · New predictions (forward log)
+
+**Trend:** ↑ Worse. UKMTO LNG Glasgow confirmed 3 Dec; IRGC 5+ mine claims 1–4 Dec (CENTCOM-contested); Houthi cruise missiles Riyadh 3 consecutive nights; Syrian officers killed at Saudi naval base 4 Dec; Jazan Day 8 offline; Ras Tanura MDU Day 38 offline; Pakistan PM Sharif–Pezeshkian ECO bilateral underway. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 5% (→ 0pp)
+- B: Frozen attrition — 15% (↑+3pp; Sharif–Pezeshkian bilateral ECO contact is first high-level direct signal)
+- C: Re-escalation/Crisis — 80% (↓−3pp; modal)
+
+**T+1 predictions (gate EOD 5 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 5 Dec) = 0.80 — structural cadence; LNG and crude both confirmed target classes; ±7pp
+- P(ECO summit produces public statement with Hormuz/blockade language EOD 5 Dec) = 0.25 — summit closes 4 Dec; communiqué typically released same-day or next morning; direct language on US-Iran conflict uncertain; ±12pp
+- P(Saudi counter-strike on Houthi command node confirmed EOD 5 Dec) = 0.20 — Syrian naval chief killed on Saudi soil 4 Dec; coalition vowed "firm response"; ±10pp
+- P(Jazan restart independently confirmed EOD 5 Dec — Day 9 post-strike) = 0.08 — Day 8 no restart; zero-restart pattern deepening; ±5pp
+
+**T+3 predictions (gate EOD 7 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 7 Dec) = 0.80 — structural; ±7pp
+- P(Petroline attack Hard-confirmed EOD 7 Dec) = 0.12 — Abdollahi ultimatum active; CENTCOM deterrence intact but Houthi cadence elevated; ±7pp
+- P(Saudi counter-strike on Houthi nodes Hard-confirmed EOD 7 Dec) = 0.35 — Syrian officers killed; consecutive Riyadh targeting; "firm response" declared; ±10pp
+- P(Brent closes above $98 EOD 7 Dec) = 0.20 — currently $92.94; oversupply/inventory headwind strong; requires new physical disruption event to move; ±12pp
+
+**T+7 predictions (gate EOD 11 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 11 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 11 Dec) = 0.10 — Day 38 offline; Energy Aspects "at least one month" = restart before Day 45 (11 Dec) unlikely; ±6pp
+- P(Jazan restart Hard-confirmed EOD 11 Dec) = 0.12 — Day 15 post-strike; prior July precedent = 4+ weeks; ±7pp
+- P(Strike on Gulf-state hub — Ras Laffan/Jebel Ali — Hard-confirmed EOD 11 Dec) = 0.10 — Abdollahi ultimatum explicit; CENTCOM deterrence reduces but Houthi cadence rising; ±7pp
+
+**Threat-5 triggers (Day 280 status):**
+- ✅ **ACTIVE** — Ras Tanura MDU offline Day 38 (27 Oct); no restart
+- ✅ **ACTIVE** — Jazan refinery (400 kb/d) offline Day 8 (26 Nov); no restart
+- ✅ **ACTIVE** — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- ✅ **NEW ESCALATION** — Houthi kills Syrian naval chief at Saudi base (4 Dec); Saudi "firm response" declared
+- IRGC formal blockade-break with US fire response (**ELEVATED — mine campaign active; claim cadence rising**)
+- VLCC sinking in Hormuz Hard-confirmed (**ACTIVE WATCH — mine persistence despite USV kills**)
+- East-West Petroline attack Hard-confirmed (**ACTIVE WATCH — most critical unattacked trigger**)
+- Strike on Ras Laffan / Jebel Ali / Jeddah Hard-confirmed (**Abdollahi ultimatum 3 Dec**)
+
+**Methodology delta (Day 280):** When a head-of-government visit is confirmed same-day by the visiting country's foreign office, decompose prediction into: (a) P(visit occurs) ≥0.90, (b) P(bilateral meeting during visit) ≥0.80, (c) P(public ceasefire/conflict-related language in communiqué) = 0.20–0.30. Do not collapse all three into a single P=0.20 as done in Day 279 — this produced an under-calibrated prediction. Revised framework: score ECO-type diplomatic events on observable output (communiqué language), not on the meeting itself occurring.
