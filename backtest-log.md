@@ -11428,3 +11428,65 @@ Recalibration notes:
 - Strike on Ras Laffan / Jebel Ali / Jeddah Hard-confirmed (**Abdollahi ultimatum 3 Dec**)
 
 **Methodology delta (Day 280):** When a head-of-government visit is confirmed same-day by the visiting country's foreign office, decompose prediction into: (a) P(visit occurs) ≥0.90, (b) P(bilateral meeting during visit) ≥0.80, (c) P(public ceasefire/conflict-related language in communiqué) = 0.20–0.30. Do not collapse all three into a single P=0.20 as done in Day 279 — this produced an under-calibrated prediction. Revised framework: score ECO-type diplomatic events on observable output (communiqué language), not on the meeting itself occurring.
+
+## Day 280 · 4 December 2026 — T+1 scoring (gate EOD 5 Dec 2026)
+
+| Prediction | P | Outcome | Brier |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 5 Dec) | 0.80 | **HIT** — UKMTO confirmed Fujairah tanker fire/projectile 4 Dec (3 crew injured, reclassified as projectile strike by MEE); structural cadence holds. | (1−0.80)² = 0.040 |
+| P(ECO summit produces public statement with Hormuz/blockade language EOD 5 Dec) | 0.25 | **HIT (narrow)** — ECO concluded 4 Dec; FM Araghchi stated final declaration "explicitly supported Iran's proposal to end the war" (WANA); Pezeshkian referenced Hormuz corridor. No ceasefire language. | (1−0.25)² = 0.563 |
+| P(Saudi counter-strike on Houthi command node confirmed EOD 5 Dec) | 0.20 | **MISS** — Saudi airstrikes on Houthi missile platforms in Hudaydah/Hajjah confirmed (Saudi coalition statement) but no specific retaliatory command-node strike confirmed as direct response to Syrian officers killing by EOD 5 Dec. | (0−0.20)² = 0.040 |
+| P(Jazan restart independently confirmed EOD 5 Dec — Day 9 post-strike) | 0.08 | **MISS** — No restart confirmed at Day 9; zero-restart pattern deepening. | (0−0.08)² = 0.006 |
+
+**Session Brier score Day 280 T+1: 0.162** (mean of 4 predictions)
+**Running totals Day 280: 2 Hit, 2 Miss.**
+
+Recalibration notes:
+- ECO Hormuz/blockade language: 0.25 was well-calibrated on the narrow definition; summit communiqué did reference Iran's peace proposal (Hormuz-adjacent) but stopped short of ceasefire terms. Revised: decompose into P(any Hormuz/conflict language) ~0.55 vs P(explicit ceasefire terms) ~0.15 for future ECO-type events.
+- Saudi counter-strike: 0.20 was reasonable; Syrian officers killing created strong motive but Trump's rejection of MBS request to strike Houthis (Wikipedia) constrains coalition response. Revise base for "Saudi unilateral command-node strike" to 0.15 without US support; "Saudi strike on missile platforms" (confirmed) scores as routine response, not command-node.
+- UKMTO vessel cadence: HIT again at 0.80. Maintain as structural base.
+- Jazan restart Day 9: MISS as expected. Adjust P(Jazan restart EOD 12 Dec) to 0.08.
+
+---
+
+## Day 281 · 5 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. UKMTO confirmed Fujairah tanker projectile strike 4 Dec; CENTCOM destroys third IRGC minelaying USV 4 Dec; IRGC second batch of 3 unconfirmed mine-strike claims; Houthi claim on East-West Petroline Pumping Station No. 10 (3 Dec, unconfirmed); Syrian Navy Chief killed at Saudi base 4 Dec; ECO closes with Pakistan–Islamabad talks offer renewed, no ceasefire; Jazan Day 9 offline; Ras Tanura MDU Day 39 offline; Hormuz transit 3 vessels/day (IMF PortWatch 29 Nov). Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 5% (→ 0pp)
+- B: Frozen attrition — 18% (↑+3pp; Pakistan Islamabad offer repeated at head-of-government level; Araghchi stated Iran reviewing proposals; ECO final declaration supports Iran's peace plan)
+- C: Re-escalation/Crisis — 77% (↓−3pp; modal; Saudi retaliation pressure building but Trump blocking escalation support)
+
+**T+1 predictions (gate EOD 6 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 6 Dec) = 0.80 — structural cadence; two confirmed incidents in four days; ±7pp
+- P(Saudi airstrike on Houthi command node/leadership confirmed EOD 6 Dec) = 0.25 — Syrian officers killed 4 Dec; Saudi "firm response" declared; Trump blocking US support but Saudi unilateral strikes ongoing; ±10pp
+- P(East-West Petroline operational disruption confirmed EOD 6 Dec) = 0.12 — Houthi claim 3 Dec unconfirmed; Saudi silence ambiguous; prior pattern: Saudi confirmed fire 9 Nov after Houthi claim; ±7pp
+- P(Jazan restart independently confirmed EOD 6 Dec — Day 10 post-strike) = 0.08 — Day 9 no restart; zero-restart pattern; ±5pp
+
+**T+3 predictions (gate EOD 8 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 8 Dec) = 0.80 — structural; ±7pp
+- P(East-West Petroline operational disruption Hard-confirmed EOD 8 Dec) = 0.18 — Houthi cadence elevated; Saudi silence on 3 Dec claim ambiguous; prior Houthi claims materialise within 48–72h; ±8pp
+- P(Saudi counter-strike on Houthi leadership Hard-confirmed EOD 8 Dec) = 0.35 — cumulative pressure from Syrian officers + consecutive Riyadh targeting; ±10pp
+- P(Brent closes above $95 EOD 8 Dec) = 0.30 — Brent ~$90 on 4 Dec; Jazan + Ras Tanura + escalating attacks; needs new physical event to cross $95; ±12pp
+
+**T+7 predictions (gate EOD 12 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 12 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 12 Dec) = 0.10 — Day 46 offline at gate; "at least one month" = Day 56 is minimum; ±6pp
+- P(Jazan restart Hard-confirmed EOD 12 Dec) = 0.10 — Day 16 post-strike; July precedent 4+ weeks; ±6pp
+- P(Strike on Gulf-state hub — Ras Laffan/Jebel Ali — Hard-confirmed EOD 12 Dec) = 0.12 — Abdollahi ultimatum active; CENTCOM deterrence holds but Houthi reach demonstrated at Fujairah (9 NM east); ±7pp
+
+**Threat-5 triggers (Day 281 status):**
+- ✅ ACTIVE — Ras Tanura MDU offline Day 39 (27 Oct); no restart
+- ✅ ACTIVE — Jazan refinery (400 kb/d) offline Day 9 (26 Nov); no restart
+- ✅ ACTIVE — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- ✅ ACTIVE — Syrian Navy Chief killed at Saudi base (4 Dec); Saudi "firm response" declared; Trump rejects US strike support
+- ✅ ACTIVE — CENTCOM destroys 3rd IRGC minelaying USV (4 Dec); mine campaign persistent
+- IRGC formal blockade-break with US fire response (ELEVATED — mine campaign active; USV attrition not halting laydown)
+- VLCC sinking in Hormuz Hard-confirmed (ACTIVE WATCH)
+- East-West Petroline attack Hard-confirmed (ACTIVE WATCH — Houthi claim 3 Dec unverified)
+- Strike on Ras Laffan / Jebel Ali / Jeddah Hard-confirmed (Abdollahi ultimatum 3 Dec)
+
+**Methodology delta (Day 281):** ECO summit language scoring: future ECO-type diplomatic events should be decomposed into (a) P(any conflict-adjacent language in communiqué) ~0.50–0.60, (b) P(explicit Hormuz ceasefire/reopening terms) ~0.10–0.15. The Day 280 prediction collapsed both; the HIT was narrow because "Iran's peace proposal" language appeared but no operational Hormuz terms did. Apply this decomposition to all multilateral summit predictions going forward.
