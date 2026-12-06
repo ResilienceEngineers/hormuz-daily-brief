@@ -11490,3 +11490,69 @@ Recalibration notes:
 - Strike on Ras Laffan / Jebel Ali / Jeddah Hard-confirmed (Abdollahi ultimatum 3 Dec)
 
 **Methodology delta (Day 281):** ECO summit language scoring: future ECO-type diplomatic events should be decomposed into (a) P(any conflict-adjacent language in communiqué) ~0.50–0.60, (b) P(explicit Hormuz ceasefire/reopening terms) ~0.10–0.15. The Day 280 prediction collapsed both; the HIT was narrow because "Iran's peace proposal" language appeared but no operational Hormuz terms did. Apply this decomposition to all multilateral summit predictions going forward.
+
+## Day 282 · 6 December 2026 — Backtest scoring & new predictions
+
+### T+1 scoring (Day 281 predictions, gate EOD 6 Dec 2026)
+
+| Prediction | P | Outcome | Brier |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 6 Dec) | 0.80 | **HIT** — UKMTO confirmed India-flagged tanker struck 18 NM east of Fujairah (6 Dec); IRGC claims 5 tankers; 3 UKMTO-confirmed vessels across 4–5 Dec. | (1−0.80)² = 0.040 |
+| P(Saudi airstrike on Houthi command node/leadership confirmed EOD 6 Dec) | 0.25 | **MISS** — Saudi coalition struck Sanaa (retaliatory) but no confirmed command-node/leadership-targeted strike confirmed by EOD. | (0−0.25)² = 0.063 |
+| P(East-West Petroline operational disruption confirmed EOD 6 Dec) | 0.12 | **MISS** — No new Hard-tier confirmation; Houthi 3 Dec claim remains unverified by Saudi Energy Ministry. | (0−0.12)² = 0.014 |
+| P(Jazan restart independently confirmed EOD 6 Dec — Day 10 post-strike) | 0.08 | **MISS** — No restart; pattern consistent; O&G Middle East unconfirmed restart as of 10 Nov; zero change. | (0−0.08)² = 0.006 |
+
+**Session Brier score Day 281 T+1: 0.031** (mean of 4)
+**Running totals Day 281: 1 Hit, 3 Miss.**
+
+### T+3 scoring (Day 279 T+3 predictions, gate EOD 6 Dec 2026)
+*(No Day 279 T+3 predictions logged in backtest — skipped; first full T+3 set available Day 280 → gate EOD 7 Dec.)*
+
+### Recalibration notes
+- Saudi command-node strike: 0.25 too high for 24h window; Saudi response has been Sanaa area strikes, not precision command-node. Revise P(Saudi command-node strike within 24h of trigger event) to 0.12; within 72h remains 0.30.
+- IRGC USV seizure confirms jamming-as-seizure tactic is now operationalised; add "P(IRGC seizes or jams additional US/coalition USV)" as standing T+3 prediction going forward at 0.30.
+- F-16 investigation outcome is highest-consequence near-term branch: confirmed Iranian SAM → US retaliation authorised. Add as standing T+3 prediction.
+
+---
+
+## Day 282 · 6 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. IRGC seizes US USV Saronic Corsair (5 Dec); IRGC claims 5 tankers + UKMTO confirms 3 vessels struck 4–5 Dec; US F-16 downed 4 Dec (investigation active); Houthi missile strikes Farasan Island port pier 5 Dec; Araghchi Doha Forum signals conditional diplomacy; Jazan Day 10 offline; Ras Tanura MDU Day 40 offline. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 5% (→ 0pp)
+- B: Frozen attrition — 18% (→ 0pp)
+- C: Re-escalation/Crisis — 77% (→ 0pp)
+
+**T+1 predictions (gate EOD 7 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 7 Dec) = 0.80 — structural cadence maintained; ±7pp
+- P(US formal attribution of F-16 loss to Iranian SAM EOD 7 Dec) = 0.25 — Pentagon investigation active; Iran claims friendly fire; competing narratives; ±10pp
+- P(IRGC seizes or jams additional US/coalition USV EOD 7 Dec) = 0.20 — Saronic Corsair seizure sets operational template; IRGC has demonstrated jamming capability; ±8pp
+- P(Jazan restart independently confirmed EOD 7 Dec — Day 11) = 0.06 — zero-restart pattern continues; ±4pp
+
+**T+3 predictions (gate EOD 9 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 9 Dec) = 0.80 — structural; ±7pp
+- P(US retaliatory strike on Iranian SAM battery/air-defence confirmed EOD 9 Dec) = 0.20 — conditional on F-16 attributed to Iranian SAM; Trump "won the war" framing constrains but doesn't prevent response; ±10pp
+- P(East-West Petroline Hard-confirmed operational disruption EOD 9 Dec) = 0.15 — Houthi claim 3 Dec; prior pattern: confirmation within 48–72h or claim ages out; ±7pp
+- P(Saudi Farasan follow-on strike on Houthi missile platform EOD 9 Dec) = 0.35 — coalition "will not go unpunished" statement; prior pattern: Saudi response within 48–72h of pier-level hits; ±10pp
+
+**T+7 predictions (gate EOD 13 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 13 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 13 Dec) = 0.10 — Day 47 offline; "at least one month" = Day 56 minimum; ±6pp
+- P(Jazan restart Hard-confirmed EOD 13 Dec) = 0.08 — Day 17; O&G Middle East unconfirmed at 10 Nov; July precedent 4+ weeks; ±6pp
+- P(Strike on Gulf-state hub — Ras Laffan/Jebel Ali — Hard-confirmed EOD 13 Dec) = 0.15 — Abdollahi ultimatum active; IRGC escalatory pattern; Houthi demonstrated Fujairah reach; ±7pp
+
+**Threat-5 triggers (Day 282 status):**
+- ✅ ACTIVE — Ras Tanura MDU offline Day 40 (27 Oct); no restart
+- ✅ ACTIVE — Jazan refinery (400 kb/d) offline Day 10 (26 Nov); no restart
+- ✅ ACTIVE — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- ✅ ACTIVE — IRGC seizure of US USV Saronic Corsair (5 Dec); no US recovery confirmed
+- ✅ ACTIVE — US F-16 downed near Hormuz (4 Dec); investigation active; Iranian SAM suspected
+- IRGC formal blockade-break with US fire response (ELEVATED)
+- VLCC sinking in Hormuz Hard-confirmed (ACTIVE WATCH)
+- East-West Petroline attack Hard-confirmed (ACTIVE WATCH — Houthi claim 3 Dec unverified)
+- Strike on Ras Laffan / Jebel Ali / Jeddah Hard-confirmed (Abdollahi ultimatum 3 Dec)
+
+**Methodology delta (Day 282):** USV-seizure via jamming is now a confirmed IRGC tactic (Saronic Corsair, 5 Dec). Add "P(IRGC seizes/jams US-coalition USV within 7 days)" as a standing T+7 watchlist item at base rate 0.25. The tactic exploits the rescue/ISR role of uncrewed vessels operating near Iranian-controlled waters; EMCON posture for USVs should be treated as a distinct risk category from armed vessel interdiction.
