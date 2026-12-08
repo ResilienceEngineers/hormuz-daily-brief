@@ -11622,3 +11622,72 @@ Recalibration notes:
 - Houthi Riyadh/landmark strike escalation pattern (Al-Faisaliah Tower 6 Dec, ACTIVE WATCH)
 
 **Methodology delta (Day 283):** F-16 "friendly fire" false alarm — the 24h window for Iranian SAM attribution was set too high at 0.25 given (a) the documented friendly-fire base rate in Hormuz (now 4 incidents), (b) IRGC's own self-contradicting claim pattern (initially claimed shootdown, retracted to "other US aircraft"), and (c) the absence of Hard-tier source naming a specific SAM battery within the first 12 hours. Apply a "IRGC reversal discount": when IRGC initially claims an action but reverses within 12 hours, apply a −0.10 adjustment to the original claim's probability and do not carry the initial claim forward as the base case. Log under friendly-fire tactic scoring: P(any US aircraft loss in Hormuz zone is attributable to Iranian SAM within 24h) = 0.12 (down from 0.25).
+
+## Day 284 · 8 December 2026
+
+### T+1 scoring from Day 283 predictions (gate EOD 8 Dec 2026)
+
+| Prediction | Forecast P | Outcome | Brier component |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 8 Dec) | 0.80 | **HIT** — UKMTO: two tankers struck Hormuz 8 Dec (one fire, LNG ~9nm NE Khasab); UKMTO Warning 236-26 (tanker struck 7 Dec 0915 UTC); LPG tanker boarded Balhaf 7 Dec. | (0.80−1)² = 0.040 |
+| P(Saudi coalition retaliatory strike Houthi confirmed EOD 8 Dec) | 0.45 | **HIT** — Coalition strikes 6 Yemen provinces 5 Dec confirmed; coalition intercepts Houthi ballistic missile Riyadh 8 Dec 00:31 local; AFP/Dawn confirms 9 killed in coalition strikes 8 Dec. | (0.45−1)² = 0.303 |
+| P(IRGC USV seizure/jamming EOD 8 Dec — additional) | 0.12 | **MISS** — No new USV seizure or confirmed IRGC jamming event in 24h window. Corsair Saronic remains prior period (5 Dec). | (0.12−0)² = 0.014 |
+| P(Jazan restart independently confirmed EOD 8 Dec — Day 12) | 0.06 | **MISS** — No independent restart confirmed. Aramco non-confirmation pattern continues. Farasan Island power plant strike (7 Dec) may add further delay. | (0.06−0)² = 0.004 |
+
+**Day 283 T+1 Brier score: 0.090** (mean of 4)
+**Running Day 283: 2 Hit, 2 Miss.**
+
+### Recalibration notes
+- Coalition retaliatory strike T+1: HIT at 0.45 but Brier penalty high (0.303) because probability was underweight relative to the event occurring. Coalition retaliated same-day (5 Dec) after Farasan pier strike. Retrospectively, given the "decisive response" language from coalition on 5 Dec and 48h lag from Farasan power plant strike on 6–7 Dec, 0.60–0.65 would have been better calibrated. Revise: P(Saudi coalition kinetic response within 24h of confirmed Houthi strike on Saudi territory) baseline to 0.65 (up from 0.45).
+- USV seizure MISS: 0.12 was well-calibrated for a 24h window post-Corsair. No adjustment needed.
+
+### T+3 scoring from Day 281 predictions (gate EOD 8 Dec 2026)
+*(No Day 281 T+3 predictions independently logged in backtest record — first full T+3 set available Day 282 → gate EOD 9 Dec per prior log.)*
+
+### T+7 scoring from Day 277 predictions (gate EOD 8 Dec 2026)
+*(No Day 277 T+7 predictions independently logged in backtest record.)*
+
+---
+
+## Day 284 · 8 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. Two tankers struck Hormuz 8 Dec (one LNG on fire ~9nm NE Khasab); Houthi drone hits Al-Faisaliah Tower Riyadh 7 Dec; coalition ballistic missile intercept Riyadh 8 Dec; Khamenei refuses to authorise nuclear talks (7 Dec, confirmed AFP); Araghchi halts direct US contacts; LPG tanker boarded 64nm SW Balhaf 7 Dec; Jazan offline Day 13; Ras Tanura MDU offline Day 42. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 5% (→ 0pp)
+- B: Frozen attrition — 20% (→ 0pp)
+- C: Re-escalation/Crisis — 75% (→ 0pp)
+
+**T+1 predictions (gate EOD 9 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 9 Dec) = 0.80 — structural cadence sustained; LNG fire may generate follow-on UKMTO advisory; ±7pp
+- P(LNG tanker fire near Khasab escalates to vessel loss Hard-confirmed EOD 9 Dec) = 0.15 — fire onboard at 06:00 UTC not fully extinguished; vessel loss is a tail event but structurally possible; ±7pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 9 Dec) = 0.70 — revised base rate 0.65 + post-9-killed-retaliation momentum; ±8pp
+- P(Jazan restart independently confirmed EOD 9 Dec — Day 13) = 0.05 — zero-restart pattern; Farasan power disruption adds constraint; ±4pp
+
+**T+3 predictions (gate EOD 11 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 11 Dec) = 0.80 — structural; ±7pp
+- P(Houthi strike on Gulf-state hub — Ras Laffan/Jebel Ali/Jeddah — Hard-confirmed EOD 11 Dec) = 0.18 — Abdollahi ultimatum active; Houthi consecutive-day Riyadh reach demonstrated; Farasan Island power plant escalation pattern; ±8pp
+- P(LPG tanker Balhaf boarding confirmed as Houthi-directed EOD 11 Dec) = 0.35 — UKMTO confirmed armed boarding 7 Dec; Houthi maritime expansion pattern; ±10pp
+- P(IRGC announce additional US unmanned system capture EOD 11 Dec) = 0.25 — 3rd capture in <3 months; structural tactic; ±8pp
+
+**T+7 predictions (gate EOD 15 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 15 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 15 Dec) = 0.10 — Day 49 offline; "at least one month" = Day 56+ minimum per Energy Aspects; ±6pp
+- P(Jazan restart Hard-confirmed EOD 15 Dec) = 0.07 — Day 19; Farasan power disruption adds constraint; ±5pp
+- P(Khamenei authorises nuclear talks Hard-confirmed EOD 15 Dec) = 0.05 — explicit refusal 7 Dec; no mechanism to reverse in 7 days; ±4pp
+- P(Strike on Gulf-state hub — Ras Laffan/Jebel Ali/Jeddah — Hard-confirmed EOD 15 Dec) = 0.20 — Abdollahi ultimatum; Houthi escalation ladder; ±8pp
+
+**Threat-5 triggers (Day 284 status):**
+- ✅ ACTIVE — Ras Tanura MDU offline Day 42 (27 Oct); no restart
+- ✅ ACTIVE — Jazan refinery (400 kb/d) offline Day 13 (26 Nov); no restart; Farasan power disruption adds constraint
+- ✅ ACTIVE — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- ✅ ACTIVE — IRGC seizure of US USV Saronic Corsair (5 Dec); no US recovery confirmed
+- ✅ ACTIVE — IRGC EW/jamming tactic operationalised (3rd USV in <3 months)
+- ✅ NEW — LNG tanker fire in Strait of Hormuz (8 Dec, ~9nm NE Khasab); fire unextinguished at 06:00 UTC; vessel loss possible
+- ✅ NEW — Khamenei Supreme Leader veto on nuclear talks (7 Dec); diplomatic resolution horizon pushed to 2027+
+- LPG tanker Balhaf boarding Hard-confirmed as Houthi-directed (ACTIVE WATCH — 7 Dec UKMTO, attribution pending)
+- Strike on Ras Laffan / Jebel Ali / Jeddah Hard-confirmed (Abdollahi ultimatum 3 Dec, ACTIVE WATCH)
+
+**Methodology delta (Day 284):** Coalition retaliation T+1 probability revised upward. Prior estimate (0.45) was derived from a general "within 24h response" base rate. The 5 Dec six-province strike demonstrated that the Saudi coalition responds same-day when Houthi strikes hit Saudi territory with kinetic effect. New base rate: P(Saudi coalition kinetic strike on Yemen within 24h of confirmed Houthi strike on Saudi territory) = 0.65 (up from 0.45). Apply this revised base rate from Day 284 forward.
