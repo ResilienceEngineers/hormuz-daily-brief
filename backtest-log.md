@@ -11766,3 +11766,75 @@ Recalibration notes:
 - Iran's Hormuz-for-ceasefire proposal: exploratory talks confirmation (ACTIVE WATCH — 8 Dec, via mediators)
 
 **Methodology delta (Day 285):** No new methodology delta today. Coalition retaliation T+1 revised base rate (0.65, Day 284) confirmed by continued near-daily strike pattern. Nuclear ambiguity events are now classified as a distinct escalation category — any public statement by Iranian leadership explicitly removing theological or political constraints on nuclear doctrine to be treated as a Tier 1 Hard-tier signal regardless of channel (Soft statements by state officials in this category to be corroborated by AEOI or Supreme Leader office confirmation).
+
+## Day 285 · 9 December 2026 — T+1 Backtest Scoring (gate EOD 10 Dec 2026)
+
+| Prediction | P | Outcome | Brier |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 10 Dec) | 0.80 | **HIT** — IRGC mines two tankers east of Hormuz overnight 8–9 Dec (mamul.am 00:12 10 Dec); 6 tankers Fujairah 48h (Marisks); 1 seafarer killed (Riviera 8 Dec); UKMTO SEVERE active | (0.80−1)² = 0.040 |
+| P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 10 Dec) | 0.72 | **HIT** — Al Jazeera confirmed coalition air strikes Houthi-controlled Yemen 9 Dec incl Al-Hafa power station Sanaa; 1,100+ attacks with air support per Yemeni military spokesman | (0.72−1)² = 0.078 |
+| P(Iran formally responds to Qatar Umm Salal condemnation — Hard-confirmed statement EOD 10 Dec) | 0.55 | **MISS** — Only response: Tasnim (IRGC-affiliated) unnamed source denial = Tier 5, not Hard-tier; no MFA formal statement confirmed | (0.55−0)² = 0.303 |
+| P(Jazan restart independently confirmed EOD 10 Dec — Day 15) | 0.04 | **MISS** — No restart; Farasan power plant attacked 8 Dec adds grid constraint; zero restart pattern holds | (0.04−0)² = 0.002 |
+
+**Day 285 T+1 Brier score: 0.106** (mean of 4)
+**Running Day 285: 2 Hit, 2 Miss.**
+
+### Recalibration notes
+- Iran formal response MISS at 0.55: Significant Brier penalty (0.303). Iran's diplomatic pattern under GCC pressure is systematic: deny via IRGC-affiliate channels, maintain MFA silence, continue back-channel proposals. This contradicts a >0.50 probability for a Hard-tier MFA formal response within 24h. Recalibrate: Iran formal MFA Hard-tier response to GCC criticism within 24h = baseline 0.15–0.20, rising to 0.30–0.35 only if US-Iran talks are imminent or the target state has recalled its ambassador. Qatar has NOT recalled its ambassador (kept channels open); ceiling should have been ~0.30 not 0.55.
+- Vessel incident HIT at 0.80: Well-calibrated. Structural interdiction cadence continues; Fujairah expansion confirms the probability should remain 0.80+ until a confirmed IRGC stand-down or ceasefire agreement.
+- Coalition strike HIT at 0.72: Well-calibrated. Near-daily operational tempo confirmed through Day 286. Raise base to 0.75 for T+1 going forward given confirmed Operation Dawn of Yemen cadence.
+
+### T+3 Scoring from Day 283 predictions (gate EOD 10 Dec 2026)
+*(No Day 283 T+3 predictions independently logged in backtest record — first full T+3 set available Day 285 → gate EOD 12 Dec per prior log.)*
+
+### T+7 Scoring from Day 279 predictions (gate EOD 10 Dec 2026)
+*(No Day 279 T+7 predictions independently logged in backtest record.)*
+
+---
+
+## Day 286 · 10 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. Kingdom Tower struck 9 Dec (13 injured); IRGC mines two tankers east of Hormuz overnight; Fujairah bypass hub now active attack zone (6 tankers 48h, 1 seafarer killed); IMO 155 incidents; Qatar UNSC letters filed; Iran no formal MFA response; Jazan Day 15 Farasan grid constraint; Ras Tanura MDU Day 44. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 5% (→ 0pp)
+- B: Frozen attrition — 18% (↓ 2pp)
+- C: Re-escalation/Crisis — 77% (↑ 2pp)
+
+**T+1 predictions (gate EOD 11 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 11 Dec) = 0.80 — structural interdiction cadence; Fujairah hub now active; ±7pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 11 Dec) = 0.75 — recalibrated base (up from 0.72); near-daily Operation Dawn of Yemen tempo confirmed; ±6pp
+- P(Iran issues formal MFA Hard-tier statement on Qatar/UNSC letters EOD 11 Dec) = 0.20 — recalibrated down from 0.55; Iran pattern = IRGC-affiliate denial only; Qatar has not recalled ambassador; ±8pp
+- P(Jazan restart independently confirmed EOD 11 Dec — Day 16) = 0.03 — Farasan grid constraint added; zero-restart pattern + multi-strike damage; ±3pp
+
+**T+3 predictions (gate EOD 13 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 13 Dec) = 0.80 — structural; ±7pp
+- P(Araghchi Vance channel produces Hard-confirmed exploratory talks announcement EOD 13 Dec) = 0.12 — no US reply to Hormuz proposal as of 9 Dec; Supreme Leader authorisation absent; ±7pp
+- P(Houthi strike on Aramco HQ or Ras Tanura/Jeddah port Hard-confirmed EOD 13 Dec) = 0.22 — Abdollahi ultimatum active; Houthi urban-strike doctrine escalating; ±8pp
+- P(Fujairah port/anchorage declared effectively closed by UKMTO/MARAD EOD 13 Dec) = 0.35 — 6 tankers attacked in 48h; systematic IRGC bypass-denial pattern; ±10pp
+
+**T+7 predictions (gate EOD 17 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 17 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 17 Dec) = 0.08 — Day 51; floor 21 Dec; ±5pp
+- P(Jazan restart Hard-confirmed EOD 17 Dec) = 0.05 — Day 22; Farasan grid constraint; ±4pp
+- P(Iran's Hormuz-for-ceasefire proposal advances to Hard-confirmed exploratory talks EOD 17 Dec) = 0.15 — no US reply as of 9 Dec; Supreme Leader authorisation gate closed; ±7pp
+- P(Houthi strike on Aramco HQ or Ras Tanura/Jeddah port Hard-confirmed EOD 17 Dec) = 0.28 — Abdollahi ultimatum active; Kingdom Tower pattern suggests escalation continuing; ±8pp
+- P(QatarEnergy Ras Laffan production restart Hard-confirmed EOD 17 Dec) = 0.04 — restart suspended; no ceasefire gate; ±3pp
+
+**Threat-5 triggers (Day 286 status):**
+- ✅ ACTIVE — Ras Tanura MDU offline Day 44 (25 Nov); no restart; floor 21 Dec
+- ✅ ACTIVE — Jazan refinery (400 kb/d) offline Day 15 (26 Nov); no restart; Farasan grid constraint added 8 Dec
+- ✅ ACTIVE — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- ✅ ACTIVE — IRGC seizure of US USV Saronic Corsair (5 Dec); no US recovery confirmed; Day 5
+- ✅ ACTIVE — IRGC EW/jamming tactic operationalised (661 vessels jammed 7 Dec)
+- ✅ ACTIVE — LNG tanker Umm Salal (Qatari Nakilat Q-Max) struck 7 Dec; Qatar formally blames Iran; QatarEnergy Ras Laffan restart suspended; Qatar filed UNSC letters 9 Dec
+- ✅ ACTIVE — Araghchi nuclear fatwa void declaration (8 Dec): nuclear doctrine explicitly unconstrained; new Supreme Leader has not re-issued fatwa
+- ✅ ACTIVE — Fujairah anchorage now active attack zone (8 Dec, 6 tankers 48h, 1 seafarer killed): bypass hub denial
+- ✅ ACTIVE — Kingdom Tower Riyadh struck 9 Dec (13 injured): third major Riyadh landmark in <7 days; Houthi urban-strike doctrine escalating
+- LPG tanker Balhaf boarding Hard-confirmed as Houthi-directed (ACTIVE WATCH — 7 Dec UKMTO, attribution pending)
+- Strike on Ras Laffan / Jebel Ali / Jeddah / Aramco HQ Hard-confirmed (ACTIVE WATCH — Abdollahi ultimatum 3 Dec)
+- Iran formal MFA response to Qatar UNSC letters (ACTIVE WATCH — filed 9 Dec; no MFA response as of 00:25 UTC 10 Dec)
+
+**Methodology delta (Day 286):** Iranian formal diplomatic response recalibration: Iran formal MFA Hard-tier response to GCC partner condemnation within 24h revised from baseline 0.55 to 0.15–0.20. Iran's pattern is systematic denial via IRGC-affiliated channels (Tasnim, unnamed sources) + MFA silence + back-channel proposal maintenance. This pattern has held across all GCC condemnation events in this conflict. The 0.55 prediction on Day 285 was overconfident by ~0.35 probability mass. Future Iran formal response predictions within 24h of GCC condemnation should anchor at 0.15–0.20 unless: (a) the target state has recalled its ambassador, (b) UNSC enforcement action is imminent, or (c) the new Supreme Leader has explicitly authorised MFA engagement on the specific topic. None of these conditions applied on 9 Dec.
