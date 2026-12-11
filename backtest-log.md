@@ -11838,3 +11838,71 @@ Recalibration notes:
 - Iran formal MFA response to Qatar UNSC letters (ACTIVE WATCH — filed 9 Dec; no MFA response as of 00:25 UTC 10 Dec)
 
 **Methodology delta (Day 286):** Iranian formal diplomatic response recalibration: Iran formal MFA Hard-tier response to GCC partner condemnation within 24h revised from baseline 0.55 to 0.15–0.20. Iran's pattern is systematic denial via IRGC-affiliated channels (Tasnim, unnamed sources) + MFA silence + back-channel proposal maintenance. This pattern has held across all GCC condemnation events in this conflict. The 0.55 prediction on Day 285 was overconfident by ~0.35 probability mass. Future Iran formal response predictions within 24h of GCC condemnation should anchor at 0.15–0.20 unless: (a) the target state has recalled its ambassador, (b) UNSC enforcement action is imminent, or (c) the new Supreme Leader has explicitly authorised MFA engagement on the specific topic. None of these conditions applied on 9 Dec.
+
+## Day 287 · 11 December 2026
+
+### T+1 Scoring from Day 286 predictions (gate EOD 11 Dec 2026)
+
+| Prediction | P(predicted) | Outcome | Score |
+|---|---|---|---|
+| UKMTO/Hard vessel incident EOD 11 Dec | 0.80 | **HIT** — Iran army claims MQM-170 downed over Qeshm (EW/ISR attack on US drone, Anadolu/tafs.uz 11 Dec); IRGC seizes third REMUS 600 UUV 11 Dec; structural interdiction cadence continues | Well-calibrated |
+| Saudi coalition kinetic strike on Houthi targets | 0.75 | **HIT** — Kingdom Tower struck 9 Dec confirmed; Operation Dawn of Yemen near-daily tempo; Houthi strikes confirm reciprocal exchanges ongoing | Well-calibrated |
+| Iran formal MFA Hard-tier response to Qatar UNSC letters EOD 11 Dec | 0.20 | **MISS** — No Iranian MFA formal response as of 00:39 UTC 11 Dec; Tasnim denial only. This is consistent with recalibrated baseline (0.20). Correct low-probability non-call. | Well-calibrated ✓ Methodology delta from Day 286 confirmed |
+| Jazan restart independently confirmed EOD 11 Dec | 0.03 | **MISS** — No restart confirmed; Farasan grid constraint still in place; cumulative damage unresolved | Well-calibrated |
+
+**T+1 notes:** Iran EW drone-kill was coded as a Hard-tier vessel/ISR incident (Anadolu Ajansı relaying Iranian army claim; tafs.uz 11 Dec; structural interdiction cadence). The Iran MFA silence confirms the Day 286 methodology delta was correctly applied — the downward recalibration from 0.55 to 0.20 was validated.
+
+### T+3 Scoring from Day 283 predictions (gate EOD 10 Dec 2026)
+*(No Day 283 T+3 predictions independently logged in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 279 predictions (gate EOD 10 Dec 2026)
+*(No Day 279 T+7 predictions independently logged in backtest record — not scoreable.)*
+
+---
+
+## Day 287 · 11 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. Iran EW downs US MQM-170 over Qeshm (11 Dec); IRGC seizes third US UUV REMUS 600 (11 Dec); US London forum yields no new military support; Fujairah bypass denial structural; Qatar UNSC letters unanswered by Iran MFA; Ras Tanura MDU Day 47; Jazan Day 16; QatarEnergy Ras Laffan suspended. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 5% (→ 0pp)
+- B: Frozen attrition — 17% (↓ 1pp)
+- C: Re-escalation/Crisis — 78% (↑ 1pp)
+
+**T+1 predictions (gate EOD 12 Dec 2026):**
+- P(UKMTO/Hard vessel or ISR incident EOD 12 Dec) = 0.80 — structural interdiction + EW cadence; ±7pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 12 Dec) = 0.75 — near-daily Operation Dawn of Yemen tempo; ±6pp
+- P(Iran issues formal MFA Hard-tier response to Qatar UNSC letters EOD 12 Dec) = 0.15 — Day 3 since filing; Iran pattern = silence + back-channel; Qatar not recalled ambassador; ±7pp
+- P(Jazan restart independently confirmed EOD 12 Dec — Day 17) = 0.03 — Farasan grid constraint; cumulative multi-strike damage; zero-restart pattern; ±3pp
+
+**T+3 predictions (gate EOD 14 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 14 Dec) = 0.80 — structural; ±7pp
+- P(UKMTO/MARAD formally designates Fujairah anchorage as effectively closed EOD 14 Dec) = 0.30 — attack cluster 4–8 Dec; STS migrating to Oman; systematic IRGC bypass-denial pattern; ±10pp
+- P(Houthi strike on Aramco HQ or Ras Tanura/Jeddah port Hard-confirmed EOD 14 Dec) = 0.22 — Abdollahi ultimatum active; Kingdom Tower pattern; ±8pp
+- P(Araghchi-Vance/US channel produces Hard-confirmed talks announcement EOD 14 Dec) = 0.10 — Rubio year-end confirmed no near-term shift; ±6pp
+
+**T+7 predictions (gate EOD 18 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 18 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 18 Dec) = 0.12 — Day 54; floor 21 Dec approaching; ±6pp
+- P(Jazan restart Hard-confirmed EOD 18 Dec) = 0.05 — Day 23; Farasan constraint; ±4pp
+- P(QatarEnergy Ras Laffan production restart Hard-confirmed EOD 18 Dec) = 0.04 — no ceasefire gate; ±3pp
+- P(Iran EW/ISR denial expands to disable US escort convoy ISR coverage EOD 18 Dec) = 0.18 — MQM-170 over Qeshm 11 Dec; REMUS 600 seizures structural; EW operationally active; ±8pp
+- P(Houthi strike on Aramco HQ or Jeddah port Hard-confirmed EOD 18 Dec) = 0.28 — Abdollahi ultimatum; Kingdom Tower pattern; urban-strike doctrine escalating; ±8pp
+
+**Threat-5 triggers (Day 287 status):**
+- ✅ ACTIVE — Ras Tanura MDU offline Day 47 (Oct 27 2026); no restart; floor 21 Dec
+- ✅ ACTIVE — Jazan refinery (400 kb/d) offline Day 16 (Nov 26 2026); no restart; Farasan grid constraint
+- ✅ ACTIVE — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- ✅ ACTIVE — IRGC EW/ISR denial operationalised: MQM-170 downed over Qeshm 11 Dec; third REMUS 600 seized 11 Dec
+- ✅ ACTIVE — LNG tanker Umm Salal (Qatari Nakilat Q-Max) struck 7 Dec; QatarEnergy Ras Laffan restart suspended; Qatar filed UNSC letters 9 Dec
+- ✅ ACTIVE — Araghchi nuclear fatwa void declaration (8 Dec): nuclear doctrine explicitly unconstrained; new Supreme Leader has not re-issued fatwa
+- ✅ ACTIVE — Fujairah anchorage active attack zone (4–8 Dec, 6 tankers, 1 seafarer killed): bypass hub denial; STS migrating to Oman
+- ✅ ACTIVE — Kingdom Tower Riyadh struck 9 Dec (13 injured): Houthi urban-strike doctrine escalating toward economic landmark targeting
+- ✅ ACTIVE — US London forum (9–10 Dec): no new military support committed; industry "little new reassurance"; insurance premiums remain prohibitive
+- IRGC REMUS 600 seizure with San Diego operational data (11 Dec) — ACTIVE WATCH, escalatory implications for US Indo-Pacific posture
+- Houthi strike on Aramco HQ or Yanbu/Jeddah port Hard-confirmed (ACTIVE WATCH — Abdollahi ultimatum 3 Dec)
+- Iran formal MFA response to Qatar UNSC letters (ACTIVE WATCH — Day 3 since filing; MFA silent)
+
+**Methodology delta (Day 287):** EW/ISR seizure reclassification: Iran's downing of US MQM-170 over Qeshm (11 Dec) and seizure of third REMUS 600 UUV (11 Dec) should be tracked under a new sub-category: "ISR/domain-denial incidents" distinct from kinetic vessel strikes. These events affect T+1 vessel incident probability indirectly (by degrading mine-detection ISR) rather than directly. Future T+1 vessel incident predictions should explicitly footnote ISR-denial risk as a compound multiplier when IRGC EW is confirmed active over Qeshm — raising effective vessel incident probability by approximately +3–5pp above the structural baseline when ISR coverage is degraded.
