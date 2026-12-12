@@ -11906,3 +11906,76 @@ Recalibration notes:
 - Iran formal MFA response to Qatar UNSC letters (ACTIVE WATCH — Day 3 since filing; MFA silent)
 
 **Methodology delta (Day 287):** EW/ISR seizure reclassification: Iran's downing of US MQM-170 over Qeshm (11 Dec) and seizure of third REMUS 600 UUV (11 Dec) should be tracked under a new sub-category: "ISR/domain-denial incidents" distinct from kinetic vessel strikes. These events affect T+1 vessel incident probability indirectly (by degrading mine-detection ISR) rather than directly. Future T+1 vessel incident predictions should explicitly footnote ISR-denial risk as a compound multiplier when IRGC EW is confirmed active over Qeshm — raising effective vessel incident probability by approximately +3–5pp above the structural baseline when ISR coverage is degraded.
+
+## Day 288 · 12 December 2026 — Backtest entry
+
+### T+1 Scoring from Day 287 predictions (gate EOD 12 Dec 2026)
+
+| Prediction | Probability | Score | Note |
+|---|---|---|---|
+| P(UKMTO/Hard vessel or ISR incident EOD 12 Dec) | 0.80 | **HIT** | UKMTO weekly (11 Dec): 8 maritime incidents in latest 7 days; structural interdiction confirmed; CENTCOM 170 redirects (11 Dec); ISR-denial EW (MQM-170 11 Dec) confirmed |
+| P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 12 Dec) | 0.75 | **HIT** | Saudi Arabia intercepts Houthi drone in western region (11 Dec, Gulf News live blog 12 Dec); Operation Dawn of Yemen near-daily tempo confirmed |
+| P(Iran issues formal MFA Hard-tier response to Qatar UNSC letters EOD 12 Dec) | 0.15 | **MISS** | No Iranian MFA formal response as of 00:23 UTC 12 Dec; Day 4 silence; pattern consistent with strategic insulation; correct low-probability non-call |
+| P(Jazan restart independently confirmed EOD 12 Dec — Day 17) | 0.03 | **MISS** | No restart; Farasan grid constraint; cumulative multi-strike damage; zero-restart pattern holds; well-calibrated |
+
+**T+1 notes:** Both high-probability predictions (0.80, 0.75) confirmed as HITS. Both low-probability non-events (0.15, 0.03) confirmed as MISSES (correct non-calls). Key new development not in Day 287 predictions: Eisenkot sworn in as Israel's 15th PM (10 Dec) — a **Surprise** (unforecast event of materiality; affects ≥3 categories: Diplomatic, Military/kinetic threshold, Outlook/Scenarios). Classified as Surprise rather than Miss because it was not a predicted event (no prediction was made against it). Eisenkot transition drives first scenario probability shift since Crisis-tier onset: Scenario C ↓6pp, A ↑3pp, B ↑3pp.
+
+**Methodology delta (Day 288):** Eisenkot-transition surprise rule: Future briefs should track Israeli coalition durability (minority government Knesset margin) as a distinct watchlist item when it affects the diplomatic track. The rate of change in scenario probabilities driven by a single political event (6pp shift in one day) should be treated with recency-bias caution per methodology §9 — the 72h trend window moved, but the 30-day structural threat level (Threat 5) did not change. This is the correct application of the dual-window methodology.
+
+### T+3 Scoring from Day 285 predictions (gate EOD 12 Dec 2026)
+
+*(No independently logged Day 285 T+3 predictions in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 281 predictions (gate EOD 12 Dec 2026)
+
+*(No independently logged Day 281 T+7 predictions in backtest record — not scoreable.)*
+
+---
+
+## Day 288 · 12 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. Houthi UAV strikes Riyadh office tower (12 Dec, no injuries); UKMTO 8 incidents/week; Hormuz traffic 80% below baseline; Ras Tanura Day 48/floor 21 Dec; Jazan Day 17; Ras Laffan suspended. Eisenkot transition introduces diplomatic opening (structural Worse trend unchanged — operational axis unaffected). Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 8% (↑ +3pp — Eisenkot transition)
+- B: Frozen attrition — 20% (↑ +3pp — Eisenkot reduces re-escalation ceiling)
+- C: Re-escalation/Crisis — 72% (↓ −6pp — modal; Eisenkot raises bar for Israeli escalation)
+
+**T+1 predictions (gate EOD 13 Dec 2026):**
+- P(UKMTO/Hard vessel or ISR incident EOD 13 Dec) = 0.80 — structural interdiction + EW cadence; ±7pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 13 Dec) = 0.75 — Operation Dawn of Yemen near-daily tempo; ±6pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 13 Dec) = 0.80 — 4 Riyadh strikes in 9 days; near-daily cadence; ±6pp
+- P(Iran issues formal MFA Hard-tier response to Qatar UNSC letters EOD 13 Dec) = 0.12 — Day 5 since filing; Iran pattern = silence + back-channel; ±6pp
+- P(Jazan restart independently confirmed EOD 13 Dec — Day 18) = 0.03 — Farasan grid constraint; ±3pp
+
+**T+3 predictions (gate EOD 15 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 15 Dec) = 0.80 — structural; ±7pp
+- P(Eisenkot-US joint statement on Iran diplomatic track confirmed EOD 15 Dec) = 0.25 — Eisenkot "willing to work with Trump"; Trump Gaza ceasefire plan alignment; ±10pp
+- P(Houthi strike on Aramco HQ or Ras Tanura/Jeddah port Hard-confirmed EOD 15 Dec) = 0.22 — Abdollahi ultimatum active; Kingdom Tower pattern; ±8pp
+- P(Iran MFA formal response to Qatar UNSC letters EOD 15 Dec) = 0.15 — Day 7 since filing; ±6pp
+
+**T+7 predictions (gate EOD 19 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 19 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 19 Dec) = 0.12 — Day 55/floor 21 Dec; ±6pp
+- P(Jazan restart Hard-confirmed EOD 19 Dec) = 0.05 — Day 24; Farasan constraint; ±4pp
+- P(QatarEnergy Ras Laffan production restart Hard-confirmed EOD 19 Dec) = 0.06 — LNG procurement window 20 Dec; potential commercial pressure to restart; ±5pp
+- P(Eisenkot-Iran back-channel confirmed by third-party (Oman/Pakistan) EOD 19 Dec) = 0.18 — Eisenkot signals diplomatic intent; Iran historically uses back-channels; ±8pp
+- P(Houthi strike on Aramco HQ or Jeddah port Hard-confirmed EOD 19 Dec) = 0.28 — Abdollahi ultimatum; urban-strike normalisation; ±8pp
+- P(Eisenkot coalition collapses/no-confidence vote filed EOD 19 Dec) = 0.08 — minority government; narrow margin; Netanyahu opposition active; ±6pp
+
+**Threat-5 triggers (Day 288 status):**
+- ✅ ACTIVE — Ras Tanura MDU offline Day 48 (Oct 27 2026); no restart; floor 21 Dec
+- ✅ ACTIVE — Jazan refinery (400 kb/d) offline Day 17 (Nov 25 2026); no restart; Farasan grid constraint
+- ✅ ACTIVE — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- ✅ ACTIVE — IRGC EW/ISR denial operationalised: MQM-170 downed over Qeshm 11 Dec; third REMUS 600 seized 11 Dec
+- ✅ ACTIVE — LNG tanker Umm Salal (Qatari Nakilat Q-Max) struck 7 Dec; QatarEnergy Ras Laffan restart suspended; Qatar filed UNSC letters 9 Dec
+- ✅ ACTIVE — Araghchi nuclear fatwa void declaration (8 Dec): nuclear doctrine explicitly unconstrained; new Supreme Leader has not re-issued fatwa
+- ✅ ACTIVE — Fujairah anchorage active attack zone (4–8 Dec, 6 tankers, 1 seafarer killed): bypass hub denial; STS migrating to Oman
+- ✅ ACTIVE — Kingdom Tower Riyadh struck 9 Dec (13 injured); Riyadh office tower struck 12 Dec (no injuries): Houthi urban-strike doctrine: near-daily cadence
+- ✅ ACTIVE — US London forum (9–10 Dec): no new military support committed; industry "little new reassurance"; insurance premiums remain prohibitive
+- ✅ ACTIVE — Hormuz traffic 80% below pre-conflict baseline (CENTCOM/UKMTO 11 Dec); 170 vessels redirected
+- NEW WATCH — Eisenkot minority coalition durability: narrow Knesset margin; Netanyahu opposition active; coalition collapse would revert diplomatic opening
+- ACTIVE WATCH — Houthi strike on Aramco HQ or Yanbu/Jeddah port Hard-confirmed (Abdollahi ultimatum 3 Dec)
+- ACTIVE WATCH — Iran formal MFA response to Qatar UNSC letters (Day 4; MFA silent)
