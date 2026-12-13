@@ -11979,3 +11979,75 @@ Recalibration notes:
 - NEW WATCH — Eisenkot minority coalition durability: narrow Knesset margin; Netanyahu opposition active; coalition collapse would revert diplomatic opening
 - ACTIVE WATCH — Houthi strike on Aramco HQ or Yanbu/Jeddah port Hard-confirmed (Abdollahi ultimatum 3 Dec)
 - ACTIVE WATCH — Iran formal MFA response to Qatar UNSC letters (Day 4; MFA silent)
+
+## Day 289 · 13 December 2026
+
+### T+1 Scoring from Day 288 predictions (gate EOD 13 Dec 2026)
+
+| Prediction | P | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel or ISR incident EOD 13 Dec) | 0.80 | HIT — UKMTO Warning 240-26 (11 Dec, reported 12 Dec): tanker struck port-side 15 nm NE Khasab; structural Hormuz cadence continues | ✅ Hit |
+| P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 13 Dec) | 0.75 | HIT — 133 airstrikes on Sanaa in 24h (10 Dec); Saada detention facility strike 55 killed (11 Dec); continued coalition strikes 12 Dec on Sanaa, Hudaydah, Taiz | ✅ Hit |
+| P(Houthi kinetic strike on Saudi territory confirmed EOD 13 Dec) | 0.80 | HIT — Houthis claim 5 simultaneous operations 12 Dec: Jeddah port, E-W pipeline pumping station 9, Riyadh financial district, Gasco facility, Ramin Island; Saudi coalition intercepts 2 ballistic missiles + drones 12–13 Dec | ✅ Hit |
+| P(Iran issues formal MFA Hard-tier response to Qatar UNSC letters EOD 13 Dec) | 0.12 | MISS (correct non-call) — Iran MFA silent Day 5; unnamed source via Tasnim rejected accusations (Tier 5 only); not Hard-tier | ✅ Miss (correct) |
+| P(Jazan restart independently confirmed EOD 13 Dec — Day 18) | 0.03 | MISS (correct non-call) — no restart confirmed; Day 18 offline | ✅ Miss (correct) |
+
+**T+1 summary:** 3 high-probability predictions → all 3 HITS. 2 low-probability non-events → both correct non-calls (MISSES). Calibration: well-calibrated. Key new development not in Day 288 T+1 predictions: Houthis claim East-West pipeline pumping station 9 attack (12 Dec) — **Surprise** (unforecast infrastructure target; affects ≥3 categories: Infrastructure, Alt Routes, Maritime). Classified as Surprise rather than Miss — no prediction was made against it. If confirmed, would be single most consequential infrastructure development since Ras Tanura MDU attack (27 Oct 2026).
+
+**Methodology note (Day 289):** East-West pipeline attack claim is currently Tier 2 source (Reuters) with Houthi attribution only — Saudi Arabia silent, no independent damage confirmation. Per methodology, this is placed on watchlist as "unconfirmed" rather than into brief content as a confirmed event. The 48h confirmation window is the key gate for the next brief's trend assessment.
+
+### T+3 Scoring from Day 286 predictions (gate EOD 13 Dec 2026)
+*(No independently logged Day 286 T+3 predictions in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 282 predictions (gate EOD 13 Dec 2026)
+*(No independently logged Day 282 T+7 predictions in backtest record — not scoreable.)*
+
+---
+
+## Day 289 · 13 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. Houthis claim 5 simultaneous ops on Jeddah port, E-W pipeline, Riyadh financial district (12 Dec); Saudi coalition intercepts ballistic missiles same night; UKMTO tanker struck 11 Dec; Ras Tanura MDU Day 49 (floor 21 Dec); Jazan Day 18; QatarEnergy Ras Laffan mid-2029 restart; Iran MFA silent on Qatar UNSC letters Day 5. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 8% (→ 0pp)
+- B: Frozen attrition — 20% (→ 0pp)
+- C: Re-escalation/Crisis — 72% (→ 0pp)
+
+**T+1 predictions (gate EOD 14 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 14 Dec) = 0.80 — structural Hormuz interdiction cadence; ±7pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 14 Dec) = 0.80 — tit-for-tat acceleration post "airport for airport" doctrine; ±6pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 14 Dec) = 0.82 — 5 ops on 12 Dec; "port for port" doctrine; near-daily cadence at higher tempo; ±6pp
+- P(East-West pipeline pumping station damage independently confirmed EOD 14 Dec) = 0.28 — Saudi Arabia typically silent on strikes; satellite imagery may become available; ±10pp
+- P(Iran MFA formal Hard-tier response to Qatar UNSC letters EOD 14 Dec) = 0.08 — Day 6; Iran pattern = silence + back-channel; ±5pp
+
+**T+3 predictions (gate EOD 16 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 16 Dec) = 0.80 — structural; ±7pp
+- P(East-West pipeline confirmed damaged or Yanbu throughput reduction reported EOD 16 Dec) = 0.35 — 48h–72h window for independent confirmation or denial; ±10pp
+- P(Eisenkot White House meeting date announced EOD 16 Dec) = 0.20 — "at earliest opportunity" agreed 11 Dec; Trump invited Eisenkot; no date set; ±10pp
+- P(Jeddah port Houthi strike confirmed by Saudi authorities EOD 16 Dec) = 0.18 — Saudi Arabia typically silent; independent port monitoring may surface; ±8pp
+
+**T+7 predictions (gate EOD 20 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 20 Dec) = 0.80 — structural; ±7pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 20 Dec) = 0.15 — Day 54/floor 21 Dec; ±6pp
+- P(Jazan restart Hard-confirmed EOD 20 Dec) = 0.04 — Day 25; Farasan constraint; ±4pp
+- P(East-West pipeline confirmed operational/repaired EOD 20 Dec) = 0.22 — Saudi Aramco has strong incentive to restore; pumping station repair historical precedent is 3 days; ±8pp
+- P(Eisenkot-Iran back-channel confirmed by third-party EOD 20 Dec) = 0.15 — Oman mediation channel structural; Eisenkot economic pressure doctrine; ±7pp
+- P(Houthi strike on Aramco HQ or Ras Tanura Hard-confirmed EOD 20 Dec) = 0.30 — "port for port" doctrine; Abdollahi ultimatum active; ±8pp
+- P(Eisenkot White House meeting occurs EOD 20 Dec) = 0.12 — no date set; logistics and scheduling; ±7pp
+
+**Threat-5 triggers (Day 289 status):**
+- ✅ ACTIVE — Ras Tanura MDU offline Day 49 (Oct 27 2026); no restart; floor 21 Dec
+- ✅ ACTIVE — Jazan refinery (400 kb/d) offline Day 18 (Nov 25 2026); no restart; Farasan grid constraint
+- ✅ ACTIVE — Abdollahi infrastructure ultimatum (3 Dec): all Gulf energy infrastructure declared retaliation target
+- ✅ ACTIVE — IRGC EW/ISR denial operationalised: MQM-170 downed over Qeshm 11 Dec; third REMUS 600 seized 11 Dec
+- ✅ ACTIVE — LNG tanker Umm Salal struck 7 Dec; QatarEnergy Ras Laffan restart mid-2029; Qatar filed UNSC letters 9 Dec; Iran MFA silent Day 5
+- ✅ ACTIVE — Araghchi nuclear fatwa void declaration (8 Dec): nuclear doctrine explicitly unconstrained; not rescinded
+- ✅ ACTIVE — Fujairah anchorage active attack zone (4–8 Dec, 6 tankers, 1 seafarer killed): bypass hub denial; STS migrating to Sohar
+- ✅ ACTIVE — Houthi urban-strike doctrine active: Kingdom Tower 9 Dec (13 injured); Riyadh office tower 12 Dec (intercepted); 2 ballistic missiles + drones intercepted 12–13 Dec; "airport for airport, port for port" doctrine declared
+- ✅ ACTIVE — Hormuz traffic 80–96% below baseline (IRGCN/UKMTO); UKMTO tanker struck 11 Dec (Warning 240-26)
+- ✅ ACTIVE — US London forum (9–10 Dec): no new military support committed; industry "little new reassurance"
+- 🟡 UNCONFIRMED WATCH — East-West pipeline pumping station 9 Houthi attack (12 Dec): claimed fire; Saudi Arabia silent; 48h gate
+- 🟡 UNCONFIRMED WATCH — Jeddah port Houthi strike (12 Dec): claimed damage; Saudi Arabia silent; 48h gate
+- ACTIVE WATCH — Eisenkot coalition durability: narrow Knesset margin; Netanyahu opposition active; White House meeting TBD
