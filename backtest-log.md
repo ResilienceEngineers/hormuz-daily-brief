@@ -12196,3 +12196,59 @@ Recalibration notes:
 - 🟡 DIPLOMATIC GATE — Eisenkot–Trump Mar-a-Lago summit confirmed week of 20 Dec (AP/Axios/AJ): first Hard diplomatic observable; watch for joint Iran framework statement
 - 🟡 UNCONFIRMED WATCH — East-West pipeline PS-9 (12 Dec): Day 3 unconfirmed; SAR imagery pending EOD 17 Dec
 - 🟡 UNCONFIRMED WATCH — Jeddah port physical damage: evacuation warning renewed 14 Dec; no confirmed damage; 48h gate
+
+## Day 292 · 16 December 2026 — Backtest entry
+
+### T+1 Scoring from Day 291 predictions (gate EOD 16 Dec 2026)
+
+| Prediction | P(stated) | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 16 Dec) = 0.55 | 0.55 | ✅ HIT — UKMTO issued Warnings 241–245 on 14 Dec (5 in one day); Warning 245-26 LNG tanker engine-room fire (17:00 UTC 14 Dec); Warning 243 dhow 2 crew missing; all Hard-tier confirmed | HIT |
+| P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 16 Dec) = 0.80 | 0.80 | ✅ HIT — Saudi coalition confirmed 54 airstrikes in Taiz, Marib, al-Jawf, Hajjah, Lahj, Abyan, Shabwa (New Arab / ABC, 15 Dec) | HIT |
+| P(Houthi kinetic strike on Saudi territory confirmed EOD 16 Dec) = 0.80 | 0.80 | ✅ HIT — Saudi coalition confirmed ballistic missile intercepted over Riyadh 15 Dec; Houthis claim 6 attacks including Jeddah port, Jubail petrochemical, Riyadh power station (New Arab, ABC, 15 Dec) | HIT |
+| P(East-West pipeline PS-9 throughput reduction independently confirmed EOD 16 Dec) = 0.20 | 0.20 | ✅ CORRECT NON-CALL — Saudi silence Day 4 maintained; Bloomberg's "operating normally" reference appears tied to earlier Sep attack, not Dec 12 specific; throughput unconfirmed | CORRECT NON-CALL |
+| P(Jeddah port Houthi physical strike independently confirmed EOD 16 Dec) = 0.15 | 0.15 | ✅ CORRECT NON-CALL — Houthis claim Jeddah damage 12 Dec and again 15 Dec; Saudi Arabia has not confirmed; no independent damage report; Saudi Ports Authority silent | CORRECT NON-CALL |
+
+**T+1 summary (Day 291):** 3 HITs, 2 correct non-calls, 0 misses. All five predictions correctly resolved. 5-UKMTO-warning surge day confirmed the upward vessel-incident cadence trend. Saudi silence pattern on PS-9 and Jeddah remains calibrated prediction baseline.
+
+### T+3 Scoring from Day 288 predictions (gate EOD 15 Dec 2026)
+*(No independently logged Day 288 T+3 predictions in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 284 predictions (gate EOD 15 Dec 2026)
+*(No independently logged Day 284 T+7 predictions in backtest record — not scoreable.)*
+
+---
+
+## Day 292 · 16 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. UKMTO 5-warning surge day (14 Dec, Warnings 241–245); LNG tanker engine-room fire (Warning 245); 2 crew missing (Warning 243); Houthi 6-attack salvo 15 Dec; Eisenkot–Trump summit week of 20 Dec; East-West PS-9 unconfirmed Day 4; Ras Tanura MDU Day 51; Jazan Day 21; IMO 160+ incidents. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated framework — 10% (→ 0pp vs Day 291)
+- B: Frozen attrition — 24% (→ 0pp vs Day 291)
+- C: Re-escalation/Crisis — 66% (→ 0pp vs Day 291)
+
+**T+1 predictions (gate EOD 17 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 17 Dec) = 0.70 — surge cadence (5 warnings in 1 day); structural attack intensity above 1/day average; ±10pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 17 Dec) = 0.80 — structural daily cadence; ±6pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 17 Dec) = 0.80 — 6-attack salvo 15 Dec; "port for port" doctrine; near-daily cadence; ±6pp
+- P(East-West pipeline PS-9 throughput reduction independently confirmed EOD 17 Dec) = 0.25 — Day 5; SAR window; Saudi Energy Ministry may respond before Eisenkot summit; ±10pp
+- P(Jeddah port Houthi physical damage independently confirmed EOD 17 Dec) = 0.15 — 3 claims in 2 weeks, 0 Saudi confirmations; pattern holds; ±7pp
+
+**T+3 predictions (gate EOD 19 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 19 Dec) = 0.80 — structural; ±7pp
+- P(East-West pipeline PS-9 independently confirmed EOD 19 Dec) = 0.35 — Day 7; satellite imagery resolution high probability; ±10pp
+- P(Eisenkot–Trump summit specific date formally announced EOD 19 Dec) = 0.80 — 5+ sources confirm week of 20 Dec; White House pre-summit announcement likely; ±8pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 19 Dec) = 0.12 — Day 53; original floor 21 Dec; possible early restart; ±8pp
+
+**T+7 predictions (gate EOD 23 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 23 Dec) = 0.85 — structural; ±6pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 23 Dec) = 0.22 — Day 57; floor passed; no Aramco statement; ±8pp
+- P(Jazan restart Hard-confirmed EOD 23 Dec) = 0.05 — Day 27; multiple-outage category; Aramco CEO "within days" claim (30 Nov) not confirmed; ±4pp
+- P(Eisenkot–Trump summit occurs EOD 23 Dec) = 0.90 — 5 Hard sources confirm week of 20-21 Dec; ±5pp
+- P(Joint Iran framework statement from Eisenkot–Trump summit EOD 23 Dec) = 0.18 — summit very likely; joint statement requires both sides; Eisenkot posture (nuclear focus, no regime change) may lower bar vs Netanyahu; ±10pp
+- P(Trump announces post-New-Year Iran strike plan EOD 23 Dec) = 0.22 — summit context; Trump "resume after new year"; Eisenkot convergence on nuclear threat; ±8pp
+- P(East-West pipeline confirmed operational/repaired EOD 23 Dec) = 0.40 — Saudi Aramco has strong incentive; rapid repair precedent (5-7 days); Day 11 of Dec-12 attack; ±10pp
+- P(Jeddah port Houthi strike Hard-confirmed EOD 23 Dec) = 0.20 — 3+ claims, 0 confirmations; doctrine active; Houthis adding Jubail and Aramco Riyadh refinery to target set; ±8pp
