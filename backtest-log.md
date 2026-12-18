@@ -12307,3 +12307,57 @@ Recalibration notes:
 - P(Ras Tanura MDU restart Hard-confirmed EOD 24 Dec) = 0.25 — floor 21 Dec passed; Day 58; ±8pp
 - P(Jeddah port Houthi strike Hard-confirmed EOD 24 Dec) = 0.20 — 3+ claims, 0 confirmations; Houthi doctrine expanding (Lilac sunk); ±8pp
 - P(Second tanker sunk in Bab al-Mandeb/Gulf of Aden EOD 24 Dec) = 0.30 — Lilac sinking demonstrated capability and intent; Houthi hold entire Yemeni Red Sea coast; ±10pp
+
+## Day 294 · 18 December 2026 — Backtest entry
+
+### T+1 Scoring from Day 293 predictions (gate EOD 18 Dec 2026)
+
+| Prediction | P(stated) | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 18 Dec) = 0.70 | 0.70 | ✅ HIT — UKMTO Warnings 252-26, 253-26, 254-26 on 17 Dec (Hormuz ×2, N.Arabian Gulf ×1); IRGC mine-strike claims 17–18 Dec; Al Jazeera 8-tanker 24h tally 18 Dec; Lilac Update 001 04:33 18 Dec | HIT |
+| P(Saudi coalition kinetic strike on Houthi targets EOD 18 Dec) = 0.80 | 0.80 | ✅ HIT — Coalition strikes Sanaa Daris/Bani al-Harith + Ras Isa 17 Dec (The National); Bajil district strikes 18 Dec per Houthi-affiliated media | HIT |
+| P(Houthi kinetic strike on Saudi territory EOD 18 Dec) = 0.80 | 0.80 | ✅ HIT — Jazan power plant Saudi Energy Ministry confirmed 17 Dec; 2 ballistic missiles toward eastern Saudi intercepted; cruise missile toward Riyadh intercepted; Saudi 11th Brigade Samtah targeted | HIT |
+| P(Formal Houthi claim for Lilac sinking published EOD 18 Dec) = 0.65 | 0.65 | ❌ MISS — No formal Houthi claim as of 06:00 18 Dec; UKMTO Update 001 revised status to "on fire" (not sunk); 48h window without claim reduces likelihood significantly | MISS |
+| P(IRGC Corsair USV seizure claim confirmed CENTCOM EOD 18 Dec) = 0.20 | 0.20 | ✅ CORRECT NON-CALL — CENTCOM has not confirmed; pattern holds; not corroborated by US sources | CORRECT NON-CALL |
+
+**T+1 summary (Day 293):** 3 HITs, 1 MISS, 1 correct non-call. Miss on Houthi Lilac claim is calibration-relevant: Houthis deviated from typical 24–48h claim pattern, possibly because vessel origin/ownership ambiguity (Saudi-linked but Dominica-flagged) requires internal deliberation before formal attribution. Adjust future Houthi-claim timing priors: P(claim within 48h) should be 0.55 not 0.65 when vessel nationality is non-Saudi and ownership link is indirect.
+
+### T+3 Scoring from Day 291 predictions (gate EOD 18 Dec 2026)
+*(No independently logged Day 291 T+3 predictions in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 287 predictions (gate EOD 18 Dec 2026)
+*(No independently logged Day 287 T+7 predictions in backtest record — not scoreable.)*
+
+---
+
+## Day 294 · 18 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. IRGC "new maritime management phase" declared 17 Dec; mine footage released 18 Dec; 5 UKMTO warnings 17 Dec (record daily); Al Jazeera 8-tanker 24h tally; Eisenkot–Trump summit locked 22 Dec; East-West PS-9 unconfirmed Day 6; Ras Tanura MDU Day 53. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / HEU framework — 10% (→ 0pp vs Day 293)
+- B: Frozen attrition — 22% (↓ −2pp vs Day 293)
+- C: Re-escalation/Crisis — 68% (↑ +2pp vs Day 293)
+
+**T+1 predictions (gate EOD 19 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 19 Dec) = 0.75 — 9 warnings in 48h (16–17 Dec); IRGC mine-phase active; Bab al-Mandeb confirmed combat zone; structural above 1/day; ±8pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 19 Dec) = 0.80 — structural daily cadence; ±6pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 19 Dec) = 0.80 — structural; near-daily cadence; ±6pp
+- P(East-West pipeline PS-9 operational status confirmed/denied by SAR or Yanbu AIS EOD 19 Dec) = 0.45 — Day 7; SAR orbital cycle gate; Yanbu AIS loading check approaching; ±10pp
+- P(Formal Houthi claim for Lilac attack published EOD 19 Dec) = 0.45 — Day 3 without claim; Houthi deliberation on Saudi-linked/Dominica-flagged ambiguity; claim window remains open; ±12pp
+
+**T+3 predictions (gate EOD 21 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 21 Dec) = 0.80 — structural; ±7pp
+- P(IRGC mine-strike on internationally recognised Hormuz lane confirmed by CENTCOM EOD 21 Dec) = 0.15 — CENTCOM maintained consistent denial; ground truth ambiguous; ±8pp
+- P(East-West pipeline PS-9 independently confirmed EOD 21 Dec) = 0.55 — Day 9; multiple SAR orbital cycles; ±10pp
+- P(Second tanker sunk in Bab al-Mandeb/Gulf of Aden EOD 21 Dec) = 0.30 — Lilac on fire; Houthi doctrine active; ±10pp
+
+**T+7 predictions (gate EOD 25 Dec 2026):**
+- P(Eisenkot–Trump summit produces joint Iran statement EOD 25 Dec) = 0.25 — summit 22 Dec; joint statement requires both sides to agree public framing; Bessent maximalism reduces negotiating space; ±10pp
+- P(UKMTO/Hard vessel incident EOD 25 Dec) = 0.85 — structural; ±6pp
+- P(East-West pipeline confirmed operational/repaired EOD 25 Dec) = 0.50 — Day 13; Sep precedent = 5 days; Yanbu AIS normal; Saudi incentive strong; ±10pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 25 Dec) = 0.25 — Day 59; floor passed; ±8pp
+- P(Trump announces post-New-Year Iran strike plan EOD 25 Dec) = 0.25 — summit 22 Dec; condition met (new Israeli government); Eisenkot HEU-focus may moderate timeline; ±10pp
+- P(Second tanker sunk in Bab al-Mandeb/Gulf of Aden EOD 25 Dec) = 0.35 — Houthi demonstrated capability and intent; Saudi-linked blockade doctrine operational; ±10pp
