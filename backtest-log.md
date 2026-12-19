@@ -12361,3 +12361,57 @@ Recalibration notes:
 - P(Ras Tanura MDU restart Hard-confirmed EOD 25 Dec) = 0.25 — Day 59; floor passed; ±8pp
 - P(Trump announces post-New-Year Iran strike plan EOD 25 Dec) = 0.25 — summit 22 Dec; condition met (new Israeli government); Eisenkot HEU-focus may moderate timeline; ±10pp
 - P(Second tanker sunk in Bab al-Mandeb/Gulf of Aden EOD 25 Dec) = 0.35 — Houthi demonstrated capability and intent; Saudi-linked blockade doctrine operational; ±10pp
+
+## Day 295 · 19 December 2026 — Backtest entry
+
+### T+1 Scoring from Day 294 predictions (gate EOD 19 Dec 2026)
+
+| Prediction | P(stated) | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 19 Dec) = 0.75 | 0.75 | ✅ HIT — UKMTO weekly confirms 12 incidents 10–16 Dec; tanker struck off Oman/Hormuz 18 Dec (Trend.az/UKMTO); Fujairah debris advisory 18 Dec | HIT |
+| P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 19 Dec) = 0.80 | 0.80 | ✅ HIT — Coalition strikes Yemen 17–18 Dec sustained; structural cadence confirmed | HIT |
+| P(Houthi kinetic strike on Saudi territory confirmed EOD 19 Dec) = 0.80 | 0.80 | ✅ HIT — Al-Madaya Jazan electricity distribution station hit 18 Dec, Saudi Energy Ministry confirmed fire; 2nd Jazan power attack in 3 days; Houthi claims 5 Saudi attacks 18 Dec (MEE) | HIT |
+| P(East-West pipeline PS-9 operational status confirmed/denied EOD 19 Dec) = 0.45 | 0.45 | ❌ MISS — Saudi maintains silence on Dec 12 PS-9 claim; Wikipedia 10–16 Dec window documents Houthi claim but no Saudi confirmation or denial; status unresolved Day 7 | MISS |
+| P(Formal Houthi claim for Lilac attack published EOD 19 Dec) = 0.45 | 0.45 | ❌ MISS — No Houthi claim published as of 06:00 19 Dec; Lilac on fire afloat (AP 18 Dec); Day 3 without claim; deliberate ambiguity pattern holds | MISS |
+
+**T+1 summary (Day 294):** 3 HITs, 2 MISSes. Both misses are calibration-relevant: Houthi silence on Lilac now Day 3 — pattern suggests deliberate non-claim on Saudi-linked/indirectly-flagged targets (Dominica-flagged, Bakri Group); extend deliberation window prior to 72h. East-West PS-9 Saudi silence Day 7 is unusual given precedent of 5-day repair and announcement cycle; raises probability that the attack caused no meaningful throughput loss (consistent with Dec 7 5.8 mb/d operating status).
+
+### T+3 Scoring from Day 292 predictions (gate EOD 19 Dec 2026)
+*(No independently logged Day 292 T+3 predictions in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 288 predictions (gate EOD 19 Dec 2026)
+*(No independently logged Day 288 T+7 predictions in backtest record — not scoreable.)*
+
+---
+
+## Day 295 · 19 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. Hormuz 80% below pre-war (UKMTO weekly); Bab al-Mandeb 23% decline since Houthi blockade; 12 maritime incidents in 7-day window to 16 Dec; Houthi second Jazan power strike in 3 days (18 Dec, confirmed); Berlin 8-nation maritime security talks signal systemic concern; Trump "finish the job" statement + Eisenkot summit 22 Dec; East-West PS-9 unresolved Day 7; Ras Tanura MDU Day 54. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / HEU framework — 10% (→ 0pp vs Day 294)
+- B: Frozen attrition — 22% (→ 0pp vs Day 294)
+- C: Re-escalation/Crisis — 68% (→ 0pp vs Day 294)
+
+**T+1 predictions (gate EOD 20 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 20 Dec) = 0.75 — structural above 1/day cadence; Hormuz IRGC phase active; ±8pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 20 Dec) = 0.80 — structural daily cadence; ±6pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 20 Dec) = 0.80 — structural; near-daily cadence; second consecutive Jazan power attack confirms sustained targeting; ±6pp
+- P(East-West pipeline PS-9 Saudi confirmed/denied EOD 20 Dec) = 0.35 — Day 8; Saudi extended silence pattern suggests minimal throughput impact; probability of meaningful confirmation declining; ±10pp
+- P(Formal Houthi claim for Lilac attack published EOD 20 Dec) = 0.35 — Day 4; claim window closing; Houthi strategic ambiguity on Bakri/Dominica-flagged vessel; ±10pp
+
+**T+3 predictions (gate EOD 22 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 22 Dec) = 0.80 — structural; ±7pp
+- P(Eisenkot–Trump summit produces public Iran statement EOD 22 Dec) = 0.65 — summit confirmed 22 Dec; Trump said he will "decide path forward" at meeting; some form of statement likely; ±12pp
+- P(East-West pipeline PS-9 independently confirmed EOD 22 Dec) = 0.35 — Day 10; extended silence increasingly consistent with no throughput loss; ±10pp
+- P(Second tanker sunk in Bab al-Mandeb/Gulf of Aden EOD 22 Dec) = 0.25 — Lilac on fire but afloat; Houthi doctrine not yet formally claimed; ±10pp
+
+**T+7 predictions (gate EOD 26 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 26 Dec) = 0.85 — structural; ±6pp
+- P(Eisenkot–Trump summit produces joint strike authorization statement EOD 26 Dec) = 0.20 — summit 22 Dec; joint statement requires public framing; Eisenkot's cautious line on resumed operations reduces probability vs Netanyahu baseline; ±10pp
+- P(Houthi formal claim for Lilac sinking published EOD 26 Dec) = 0.30 — Day 10; claim window nearly closed; pattern of strategic silence on Bakri-linked cargo may become permanent non-claim; ±10pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 26 Dec) = 0.25 — Day 60; floor passed; ±8pp
+- P(East-West pipeline PS-9 confirmed operational/repaired EOD 26 Dec) = 0.50 — 5-day repair precedent; Dec 7 5.8 mb/d operating; Saudi silence = likely minor damage or no throughput loss; ±12pp
+- P(Second tanker sunk in Bab al-Mandeb/Gulf of Aden EOD 26 Dec) = 0.30 — Houthi demonstrated capability and intent; Saudi-linked blockade doctrine operational; ±10pp
