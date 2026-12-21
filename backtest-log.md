@@ -12467,3 +12467,55 @@ Recalibration notes:
 - P(Ras Tanura MDU restart Hard-confirmed EOD 27 Dec) = 0.20 — Day 62 (Oct 27 strike); no Aramco statement; ±8pp
 - P(East-West pipeline PS-9 confirmed operational EOD 27 Dec) = 0.65 — Day 15; extended Saudi silence + normal Yanbu AIS = no throughput loss; functionally resolved; ±10pp
 - P(Second tanker sunk in Bab al-Mandeb/Gulf of Aden EOD 27 Dec) = 0.35 — Houthi demonstrated capability (Lilac); doctrine ambiguous but operational; Jeddah threat escalation suggests expanded maritime targeting; ±10pp
+
+## Day 297 · 21 December 2026 — T+1 Scoring from Day 296 predictions (gate EOD 21 Dec 2026)
+
+| Prediction | P(stated) | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 21 Dec) = 0.75 | 0.75 | ✅ HIT — UKMTO confirmed 2 projectile strikes in Hormuz 21 Dec (bulk carrier + tanker); fires reported/extinguished | HIT |
+| P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 21 Dec) = 0.80 | 0.80 | ✅ HIT — Saudi coalition confirmed 146 airstrikes across Yemen in 24h (Saree, Khaleeji Times); strikes on Ras Isa 19 Dec; ongoing air campaign confirmed | HIT |
+| P(Houthi kinetic strike on Saudi territory confirmed EOD 21 Dec) = 0.80 | 0.80 | ✅ HIT — Houthi confirmed strikes Jazan pier 21 Dec (coalition confirmed); Jeddah Khazeen Gas 20 Dec (coalition confirmed); Riyadh emergency alert 21 Dec | HIT |
+| P(Houthi kinetic strike on Jeddah/Saudi Red Sea port confirmed EOD 21 Dec) = 0.35 | 0.35 | ✅ HIT — Khazeen Gas Jeddah confirmed coalition 20 Dec; Houthi claims Jeddah port 21 Dec; pattern: threat 19 Dec → strike 20 Dec → within 24h as predicted | HIT |
+| P(East-West pipeline PS-9 Saudi confirmed/denied EOD 21 Dec) = 0.20 | 0.20 | ❌ MISS — Saudi maintains silence; Yanbu AIS normal; fresh Houthi pump-station claim (Riyadh region) 21 Dec adds new layer but no Saudi Hard confirmation | MISS |
+
+**T+1 summary (Day 296):** 4 HITs, 1 MISS. Jeddah strike prediction hit within 24h of threat (Jazan pattern confirmed). Pipeline silence continues; Houthi fresh claim 21 Dec resets watch window rather than resolving prior claim. Calibration note: Jeddah-threat-to-strike lag now confirmed ≤24h (vs 72h used for Jazan prediction); update forward probability on Jazan-pattern doctrine.
+
+### T+3 Scoring from Day 294 predictions (gate EOD 21 Dec 2026)
+*(No independently logged Day 294 T+3 predictions in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 290 predictions (gate EOD 21 Dec 2026)
+*(No independently logged Day 290 T+7 predictions in backtest record — not scoreable.)*
+
+---
+
+## Day 297 · 21 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. Two UKMTO-confirmed projectile strikes Hormuz 21 Dec; IRGC 4-tanker/2-mine claims unconfirmed; Houthi Jeddah Khazeen Gas confirmed 20 Dec; Jazan pier 21 Dec; Riyadh emergency alert issued/cleared 21 Dec; IMF PortWatch 1 transit/day vs 85 baseline; Brent $90.50; Eisenkot–Trump summit 22 Dec. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 10% (→ 0pp vs Day 296)
+- B: Frozen attrition — 20% (→ 0pp vs Day 296)
+- C: Re-escalation/Crisis — 70% (→ 0pp vs Day 296)
+
+**T+1 predictions (gate EOD 22 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 22 Dec) = 0.80 — structural above-1/day cadence; IRGC mine campaign adds secondary risk layer; ±7pp
+- P(Saudi coalition kinetic strike on Houthi targets confirmed EOD 22 Dec) = 0.85 — maximum-pace air campaign; 146 strikes/24h cadence; ±5pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 22 Dec) = 0.80 — structural; Riyadh alert cadence 21 Dec; Jeddah and Jazan active; ±6pp
+- P(Eisenkot–Trump summit produces public Iran statement EOD 22 Dec) = 0.70 — summit confirmed 22 Dec 16:00 ET; Trump confirmed "I would say yes" on Iran; some form of statement likely; ±10pp
+- P(East-West pipeline pump-station claim Saudi confirmed/denied EOD 22 Dec) = 0.20 — fresh Houthi claim 21 Dec; Saudi silent pattern; ±10pp
+
+**T+3 predictions (gate EOD 24 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 24 Dec) = 0.85 — structural; ±6pp
+- P(Eisenkot–Trump produces joint strike authorization or Iran nuclear framework EOD 24 Dec) = 0.65 — summit 22 Dec; some public output expected; content uncertain; ±12pp
+- P(Houthi formal strike on Yanbu/Saudi Red Sea export confirmed EOD 24 Dec) = 0.35 — Houthi claims Yanbu/E-W in target set; prior threat-to-strike lag ≤24–48h; Jeddah confirmed; ±12pp
+- P(IRGC mine strike Hard-confirmed by CENTCOM or UKMTO EOD 24 Dec) = 0.30 — IRGC claiming mine detonations 21 Dec; two tankers UKMTO-confirmed via projectile; mine confirmation would be escalation threshold; ±12pp
+
+**T+7 predictions (gate EOD 28 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 28 Dec) = 0.90 — structural; ±5pp
+- P(Houthi formal strike on Yanbu/Saudi pipeline confirmed EOD 28 Dec) = 0.45 — Houthi doctrine extended; prior pump-station claim 21 Dec; pattern of multiple claims then confirmation; ±12pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 28 Dec) = 0.15 — Day 64 offline; no Aramco statement; Houthi drone interceptions 25 Nov; ±8pp
+- P(Eisenkot–Trump produces post-new-year strike framework publicly confirmed EOD 28 Dec) = 0.35 — summit 22 Dec; return visit expected; Trump "new year operations" signaling; ±12pp
+- P(Second tanker sunk Bab al-Mandeb/Gulf of Aden EOD 28 Dec) = 0.35 — Houthi demonstrated capability (Lilac); Jeddah-pattern escalation raises maritime targeting doctrine risk; ±10pp
+- P(IRGC mine strike Hard-confirmed CENTCOM/UKMTO EOD 28 Dec) = 0.35 — IRGC mine footage released 17 Dec; claims 21 Dec; structural mine threat active; ±12pp
