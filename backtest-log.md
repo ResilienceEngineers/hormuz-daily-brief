@@ -12519,3 +12519,56 @@ Recalibration notes:
 - P(Eisenkot–Trump produces post-new-year strike framework publicly confirmed EOD 28 Dec) = 0.35 — summit 22 Dec; return visit expected; Trump "new year operations" signaling; ±12pp
 - P(Second tanker sunk Bab al-Mandeb/Gulf of Aden EOD 28 Dec) = 0.35 — Houthi demonstrated capability (Lilac); Jeddah-pattern escalation raises maritime targeting doctrine risk; ±10pp
 - P(IRGC mine strike Hard-confirmed CENTCOM/UKMTO EOD 28 Dec) = 0.35 — IRGC mine footage released 17 Dec; claims 21 Dec; structural mine threat active; ±12pp
+
+## Day 298 · 22 December 2026
+
+### T+1 Scoring from Day 297 predictions (gate EOD 22 Dec 2026)
+
+| Prediction | P(stated) | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 22 Dec) = 0.80 | 0.80 | ✅ HIT — UKMTO warnings 256-26 + 257-26 confirmed bulk carrier + tanker struck 20 Dec; IRGC claimed Kuwait Patriot strike 22 Dec; ongoing cadence confirmed | HIT |
+| P(Saudi coalition kinetic strike on Houthi targets EOD 22 Dec) = 0.85 | 0.85 | ✅ HIT — ArabNews confirmed coalition struck Houthi gatherings Taiz + intercepted missile/drones targeting Saudi Arabia early 22 Dec | HIT |
+| P(Houthi kinetic strike on Saudi territory EOD 22 Dec) = 0.80 | 0.80 | ✅ HIT — Jazan port hit confirmed 20 Dec (1 killed); Khazeen Gas Jeddah confirmed 20 Dec; Saudi intercepted Houthi ballistic missile 22 Dec | HIT |
+| P(Eisenkot–Trump summit produces public Iran statement EOD 22 Dec) = 0.70 | 0.70 | ⏳ PARTIAL — Summit confirmed occurring 22 Dec 16:00 ET; no joint statement confirmed by 06:01 UTC (pre-meeting); gate extends to EOD 22 Dec ET → score as PENDING; likely HIT (statement expected post-meeting) | PENDING |
+| P(East-West pipeline pump-station claim confirmed/denied EOD 22 Dec) = 0.20 | 0.20 | ❌ MISS — Saudi maintains silence on PS-5 Houthi claim (20 Dec); Yanbu AIS normal; no Saudi confirmation or denial | MISS |
+
+**T+1 summary (Day 297):** 3 confirmed HITs, 1 PENDING (summit output), 1 MISS (Saudi pipeline silence). Kuwait IRGC missile claim was a surprise event not in T+1 prediction set — logged as SURPRISE (theater widening to Kuwait AB not forecast). Calibration note: Saudi silence on pipeline Houthi claims is now a confirmed multi-day pattern (Day 10+ on PS-9, Day 2 on PS-5) — reduce forward probability of Saudi same-day confirmation to ≤0.15.
+
+### T+3 Scoring from Day 295 predictions (gate EOD 22 Dec 2026)
+*(No independently logged Day 295 T+3 predictions in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 291 predictions (gate EOD 22 Dec 2026)
+*(No independently logged Day 291 T+7 predictions in backtest record — not scoreable.)*
+
+---
+
+### Day 298 · 22 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. IRGC claimed ballistic missile strike on US Patriot Ali Al-Salem AB Kuwait 22 Dec; Jazan port 1 killed confirmed 20 Dec; E-W pipeline PS-5 Houthi claim 20 Dec unconfirmed; Eisenkot–Trump summit in progress (statement expected EOD 22 Dec ET); US drone strike Dhi Qar Iraq 22 Dec; Hormuz ~80% below baseline; Brent $90.6. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 8% (↓ −2pp vs Day 297)
+- B: Frozen attrition — 20% (→ 0pp vs Day 297)
+- C: Re-escalation/Crisis — 72% (↑ +2pp vs Day 297)
+
+**T+1 predictions (gate EOD 23 Dec 2026):**
+- P(Eisenkot–Trump joint public statement on Iran confirmed EOD 23 Dec) = 0.80 — summit occurring 22 Dec 16:00 ET; both sides confirm Iran is "main issue"; some form of public statement virtually certain post-meeting; content uncertain; ±8pp
+- P(UKMTO/Hard vessel incident EOD 23 Dec) = 0.80 — structural above-1-per-72h cadence; ±7pp
+- P(IRGC Kuwait Patriot damage independently confirmed EOD 23 Dec) = 0.35 — IRGC claimed; Kuwait confirmed "threats" but not damage; US/NATO damage assessment expected within 24h; ±12pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 23 Dec) = 0.80 — structural; Saudi coalition interception cadence ongoing; ±6pp
+- P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 23 Dec) = 0.20 — Saudi silence pattern; Yanbu AIS normal; ±10pp
+
+**T+3 predictions (gate EOD 25 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 25 Dec) = 0.85 — structural; ±6pp
+- P(Houthi formal strike on Yanbu or E-W pipeline Hard-confirmed EOD 25 Dec) = 0.35 — Yanbu in Houthi stated target set; prior threat-to-strike lag ≤48h; PS-5 claim 20 Dec unconfirmed creates escalation ladder; ±12pp
+- P(US retaliatory strike on IRGC launch site in Iran or Iraq for Kuwait incident EOD 25 Dec) = 0.40 — IRGC Kuwait claim + US Iraq strike 22 Dec = active exchange; Trump confirmed "win regardless"; precedent: US struck Dhi Qar 22 Dec; ±15pp
+- P(Eisenkot–Trump produces post-new-year Iran strike authorization EOD 25 Dec) = 0.45 — summit 22 Dec; second meeting expected "in few weeks"; joint authorization may come via public statement or leak; ±12pp
+
+**T+7 predictions (gate EOD 29 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 29 Dec) = 0.90 — structural; ±5pp
+- P(IRGC formal Hormuz closure declaration EOD 29 Dec) = 0.20 — IRGC stated it will "soon break" US naval blockade; structural escalation risk; ±10pp
+- P(E-W Pipeline confirmed shutdown EOD 29 Dec) = 0.35 — PS-5 claim 20 Dec; Saudi silence pattern; Yanbu in target set; Sep precedent; ±12pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 29 Dec) = 0.12 — Day 72 offline; no Aramco statement; ongoing Houthi targeting; ±7pp
+- P(US post-new-year Iran strike publicly authorized EOD 29 Dec) = 0.35 — Trump "after new year" language; Eisenkot summit 22 Dec; authorization could come publicly before execution; ±12pp
