@@ -12572,3 +12572,61 @@ Recalibration notes:
 - P(E-W Pipeline confirmed shutdown EOD 29 Dec) = 0.35 — PS-5 claim 20 Dec; Saudi silence pattern; Yanbu in target set; Sep precedent; ±12pp
 - P(Ras Tanura MDU restart Hard-confirmed EOD 29 Dec) = 0.12 — Day 72 offline; no Aramco statement; ongoing Houthi targeting; ±7pp
 - P(US post-new-year Iran strike publicly authorized EOD 29 Dec) = 0.35 — Trump "after new year" language; Eisenkot summit 22 Dec; authorization could come publicly before execution; ±12pp
+
+## Day 299 · 23 December 2026
+
+### T+1 Scoring from Day 298 predictions (gate EOD 23 Dec 2026)
+
+| Prediction | P(stated) | Outcome | Score |
+|---|---|---|---|
+| P(Eisenkot–Trump joint public statement on Iran confirmed EOD 23 Dec) = 0.80 | 0.80 | ✅ HIT — Trump publicly stated "no immediate plan" post-summit; AP/Reuters/WaPo/CNBC confirmed public Iran statement; Eisenkot "agreed to tighten coordination on thwarting Iran." Content de-escalatory but public statement confirmed. | HIT |
+| P(UKMTO/Hard vessel incident EOD 23 Dec) = 0.80 | 0.80 | ✅ HIT — UKMTO 263-26 (bulk carrier off Sohar, 22 Dec 1812 UTC confirmed); OPHELIA1 at Basra Oil Terminal (Reuters, 2 security officials + 1 port official); tanker at Jazan terminal (UKMTO delayed report); IRGC claimed 4 tankers on fire 22 Dec. Multiple independent UKMTO confirmations. | HIT |
+| P(IRGC Kuwait Patriot damage independently confirmed EOD 23 Dec) = 0.35 | 0.35 | ❌ MISS — Kuwait confirmed interceptions only; US official told Fox News all drones intercepted and damage claims false (IranWire, Al Jazeera). No independent confirmation of Patriot damage. Consistent with established IRGC claim / US denial pattern. | MISS |
+| P(Houthi kinetic strike on Saudi territory confirmed EOD 23 Dec) = 0.80 | 0.80 | ✅ HIT — Saudi confirmed: tanker struck Jazan oil terminal (UKMTO delayed report); Saudi western-region cruise missile + drone intercepted (The National, 23 Dec); Saudi coalition ongoing exchange confirmed. | HIT |
+| P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 23 Dec) = 0.20 | 0.20 | ❌ MISS — Saudi Ministry silent Day 3; Yanbu AIS normal; no confirmation or denial. Saudi silence-on-pipeline pattern confirmed multi-day. Recalibrate forward P(confirmed same-day) ≤ 0.12. | MISS |
+
+**T+1 summary (Day 298):** 3 confirmed HITs, 2 MISSes. Kuwait Patriot damage denial is structural (US always contests IRGC damage claims within 24h via Fox/official channel — this is now a reliable pattern worth encoding as prior: P(independent damage confirmation) ≤ 0.20 for IRGC Kuwait AB claims). Saudi pipeline silence is confirmed multi-day structural pattern — P(same-day confirmation) updated to ≤ 0.12.
+
+### T+3 Scoring from Day 295 predictions (gate EOD 23 Dec 2026)
+*(No independently logged Day 295 T+3 predictions in backtest record — not scoreable.)*
+
+### T+7 Scoring from Day 292 predictions (gate EOD 23 Dec 2026)
+*(No independently logged Day 292 T+7 predictions in backtest record — not scoreable.)*
+
+---
+
+### Day 299 · 23 December 2026 — New predictions (forward log)
+
+**Trend:** ↑ Worse. IRGC claims 4 tankers on fire Hormuz 22 Dec (mine strikes + STS); UKMTO 263-26 bulk carrier off Sohar confirmed; OPHELIA1 at Basra confirmed; Trump "no immediate plan" but "decision in January" if Iran does not surrender; UN Hormuz mechanism "clear progress" 22 Dec; Saudi intercepts Houthi cruise missile + drone 23 Dec; Brent $93.90 (+3.6%); Brent–WTI +$9.24. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 10% (↑ +2pp vs Day 298)
+- B: Frozen attrition — 25% (↑ +5pp vs Day 298)
+- C: Re-escalation/Crisis — 65% (↓ −7pp vs Day 298)
+
+**T+1 predictions (gate EOD 24 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 24 Dec) = 0.80 — structural above-1-per-72h cadence sustained throughout December; mine threat active; ±7pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 24 Dec) = 0.80 — near-daily exchange cadence; Saudi western-region intercepted 23 Dec confirms ongoing; ±6pp
+- P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 24 Dec) = 0.15 — Day 4 silence; Yanbu AIS normal; Saudi silence pattern structural; ±8pp
+- P(Iranian signal toward "surrender"/UN mechanism compliance EOD 24 Dec) = 0.15 — UN mechanism "clear progress" but Trump ultimatum framing makes formal compliance signal unlikely within 24h; ±8pp
+- P(Trump Iran "decision" escalation signal before 25 Dec) = 0.10 — Trump said "no immediate plan"; January framing; Christmas period operationally quiet for statements; ±6pp
+
+**T+3 predictions (gate EOD 26 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 26 Dec) = 0.85 — structural; ±6pp
+- P(East-West Pipeline PS-5 confirmed shutdown EOD 26 Dec) = 0.20 — Day 6 silence; Sep precedent lag was ~5 days; Yanbu AIS is key early-warning indicator; ±10pp
+- P(IRGC formal Hormuz closure declaration EOD 26 Dec) = 0.15 — IRGCN spokeman "soon break blockade" 22 Dec; structural threat; Christmas period may delay formal declaration; ±8pp
+- P(UN Hormuz mechanism political agreement reached EOD 26 Dec) = 0.08 — "clear progress" is pre-political-agreement; US concurrence not yet signalled; short timeline; ±6pp
+
+**T+7 predictions (gate EOD 30 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 30 Dec) = 0.90 — structural; ±5pp
+- P(Trump Iran "decision" publicly announced EOD 30 Dec) = 0.30 — January framing could mean early January rather than Dec 30; "virtually surrender" trigger uncertain; ±12pp
+- P(East-West Pipeline confirmed sustained shutdown EOD 30 Dec) = 0.25 — PS-5 claim 20 Dec; Sep precedent; Saudi silence pattern; Yanbu AIS key indicator; ±10pp
+- P(Ras Tanura MDU restart Hard-confirmed EOD 30 Dec) = 0.10 — Day 64 offline; no Aramco statement; ongoing Houthi targeting; ±7pp
+- P(Brent above $97 EOD 30 Dec) = 0.35 — four-tanker Hormuz event; January Trump escalation risk; mine threat expansion; North Sea Dated near $100 already; ±12pp
+
+**Calibration notes from Day 299:**
+- Kuwait AB Patriot damage claim pattern: encode as P(independent confirmation) ≤ 0.20 for IRGC-claimed strikes on Kuwait AB. US official denial via Fox/official channel within 24h is now a structural pattern (3/4 events).
+- Saudi pipeline silence: P(same-day Saudi confirmation of Houthi pipeline claims) downgraded to ≤ 0.12 (confirmed multi-day structural pattern on PS-9, PS-5, PS-7, Yanbu ballistic missile).
+- Trump "no immediate plan" framing: reduces P(US strike before 1 Jan) to ≤ 0.08; replaces with conditional January gate. Encode "virtually surrender" trigger language as new threshold.
