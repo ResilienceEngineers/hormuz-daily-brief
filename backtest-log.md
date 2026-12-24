@@ -12630,3 +12630,60 @@ Recalibration notes:
 - Kuwait AB Patriot damage claim pattern: encode as P(independent confirmation) ≤ 0.20 for IRGC-claimed strikes on Kuwait AB. US official denial via Fox/official channel within 24h is now a structural pattern (3/4 events).
 - Saudi pipeline silence: P(same-day Saudi confirmation of Houthi pipeline claims) downgraded to ≤ 0.12 (confirmed multi-day structural pattern on PS-9, PS-5, PS-7, Yanbu ballistic missile).
 - Trump "no immediate plan" framing: reduces P(US strike before 1 Jan) to ≤ 0.08; replaces with conditional January gate. Encode "virtually surrender" trigger language as new threshold.
+
+## Day 299 · 23 December 2026 — T+1 Backtest Scoring (gate EOD 24 Dec 2026)
+
+| Prediction | P(stated) | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 24 Dec) = 0.80 | 0.80 | ✅ HIT — UKMTO confirmed Trident 9 (Basra, 23 Dec), Flora + Wildebeest drones (Basra, 23 Dec), Stella (3rd Basra attack, 23 Dec), Al Shamal LNG (22 Dec, confirmed 23 Dec), GasLog Greece (STS, 22 Dec). 10+ vessels struck since 15 Dec. UKMTO warnings 263–266-26 confirmed independently by Anadolu, gCaptain, Seatrade, Ship & Bunker. | HIT |
+| P(Houthi kinetic strike on Saudi territory confirmed EOD 24 Dec) = 0.80 | 0.80 | ✅ HIT — Saudi coalition confirmed Houthi drone toward Riyadh 23 Dec; Houthis claimed Aramco + eastern region attacks 22 Dec; multiple exchange confirmations via Khaleeji Times live blog 24 Dec and Euronews 23 Dec. | HIT |
+| P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 24 Dec) = 0.15 | 0.15 | ❌ MISS — Saudi Ministry silent Day 4; Yanbu AIS normal; no Saudi confirmation or denial. Structural multi-day silence pattern confirmed. Downgrade forward P(same-day Saudi confirmation) to ≤ 0.10. | MISS |
+| P(Iranian signal toward "surrender"/UN mechanism compliance EOD 24 Dec) = 0.15 | 0.15 | ❌ MISS — Iran SNSC (Rezaei, 30 Nov) opposes Hormuz–nuclear linkage; no compliance signal 23–24 Dec. Iran continued attacks. No signal toward surrender framing. | MISS |
+| P(Trump Iran "decision" escalation signal before 25 Dec) = 0.10 | 0.10 | ✅ HIT — Trump told Axios 23 Dec "I am thinking about it. But nothing urgent. Nothing quick." Confirmed by TASS, ABC News live blog, APA, JFeed, GSMNews. This qualifies as an escalation-consideration signal. Content cautious but direction is toward resumed operations. Scoring as HIT on basis of confirmed public escalation signal (resumed operations under consideration), consistent with prediction framing. | HIT |
+
+**T+1 Summary (Day 299):** 3 HITs, 2 MISSes. Calibration updates:
+- Saudi pipeline silence confirmed structural at Day 4; P(same-day Saudi confirmation) ≤ 0.10 (revised from ≤ 0.12).
+- Trump "nothing urgent, nothing quick" framing: January decision window confirmed; P(US strike before 1 Jan) remains ≤ 0.08.
+- Basra terminal attack cluster was not in T+1 predictions — SURPRISE event (new geographic vector, 4 tankers in 24h, Iraqi waters). Encode as new structural risk: Iraq Basra terminal now within IRGC active attack zone.
+
+**T+3 Scoring from Day 296 predictions (gate EOD 24 Dec):** No independently logged Day 296 T+3 predictions in backtest record — not scoreable.
+
+**T+7 Scoring from Day 292 predictions (gate EOD 24 Dec):** No independently logged Day 292 T+7 predictions in backtest record — not scoreable.
+
+---
+
+## Day 300 · 24 December 2026 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. 10+ tankers struck since 15 Dec — war's highest sustained attack rate; Basra terminal new attack cluster; Nakilat Al Shamal (3rd LNG vessel Dec); Trump "thinking about" resumed operations; US two-thirds Patriot stockpile depleted (CSIS/FT); Brent $90.49 (−3.5% on day). Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 10% (→ 0pp vs Day 299)
+- B: Frozen attrition — 25% (→ 0pp vs Day 299)
+- C: Re-escalation/Crisis — 65% (→ 0pp vs Day 299)
+
+**T+1 predictions (gate EOD 25 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 25 Dec) = 0.80 — structural above-1-per-day cadence maintained Dec 15–23; Christmas period may reduce commercial traffic but attack cadence has not shown holiday sensitivity; ±7pp
+- P(Houthi kinetic strike on Saudi territory confirmed EOD 25 Dec) = 0.75 — near-daily exchange cadence confirmed; Christmas period may reduce coalition press activity but Houthi operational tempo unchanged; ±8pp
+- P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 25 Dec) = 0.12 — Day 5 silence; Sep precedent lag ~5 days; Yanbu AIS is key early-warning indicator; ±8pp
+- P(Qatar QatarEnergy operational pause or force-majeure signal EOD 25 Dec) = 0.10 — Qatar condemned Al Shamal strike strongly; 3rd Nakilat vessel in Dec; but no loading halt confirmed; Christmas week operationally quiet for formal announcements; ±7pp
+
+**T+3 predictions (gate EOD 27 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 27 Dec) = 0.85 — structural; ±6pp
+- P(East-West Pipeline PS-5 confirmed shutdown EOD 27 Dec) = 0.22 — Day 7 silence; Sep precedent lag ~5 days puts Day 7 as likely resolution window; Yanbu AIS key; ±10pp
+- P(IRGC formal Hormuz closure declaration EOD 27 Dec) = 0.12 — IRGCN structural threat; attack rate high but no formal declaration signal yet; ±8pp
+- P(Trump public Iran escalation decision announced EOD 27 Dec) = 0.08 — "nothing urgent, nothing quick"; January framing; Christmas week unlikely for formal decisions; ±6pp
+
+**T+7 predictions (gate EOD 31 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 31 Dec) = 0.90 — structural; ±5pp
+- P(Trump Iran "decision" publicly announced EOD 31 Dec) = 0.25 — January framing; New Year's week possible decision signal; Eisenkot–Trump joint action plan under development; ±12pp
+- P(East-West Pipeline confirmed sustained shutdown EOD 31 Dec) = 0.28 — PS-5 claim 20 Dec Day 11 by then; Sep precedent confirms Saudi eventually confirms; Yanbu AIS key indicator; ±10pp
+- P(Qatar QatarEnergy force-majeure on LNG EOD 31 Dec) = 0.12 — 3rd Nakilat vessel struck; Qatar diplomatic rupture with Iran accelerating; structural risk but formal halt requires further operational impact; ±8pp
+- P(Brent above $95 EOD 31 Dec) = 0.30 — Basra + Hormuz + potential pipeline shutdown; January Trump escalation risk; North Sea Dated already elevated; ±12pp
+
+**Calibration notes from Day 300:**
+- Basra terminal SURPRISE: encode as new structural attack vector — P(UKMTO incident at or near Basra) now elevated to ~0.60 for any given 48h window (up from ~0.10 pre-Dec-22). Include Basra in T+1 vessel-incident predictions going forward.
+- Qatar LNG risk: Al Shamal (3rd Nakilat vessel) + formal Qatar condemnation opens new diplomatic track. P(QatarEnergy operational disruption within 7 days) ~0.15.
+- Patriot stockpile depletion (CSIS/FT confirmed): structurally reduces P(sustained US air campaign > 7 days) — weight January Trump "decision" toward targeted strike (days) rather than campaign. Encode as constraint in Scenario A/B/C modelling.
+- Iraq sovereignty signal: Iraq formed commissions to investigate tanker attacks — this is unusual (Iraq has historically been passive toward IRGC-linked attacks). Monitor for Iraqi diplomatic/military response as new variable.
