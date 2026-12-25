@@ -12687,3 +12687,61 @@ Recalibration notes:
 - Qatar LNG risk: Al Shamal (3rd Nakilat vessel) + formal Qatar condemnation opens new diplomatic track. P(QatarEnergy operational disruption within 7 days) ~0.15.
 - Patriot stockpile depletion (CSIS/FT confirmed): structurally reduces P(sustained US air campaign > 7 days) — weight January Trump "decision" toward targeted strike (days) rather than campaign. Encode as constraint in Scenario A/B/C modelling.
 - Iraq sovereignty signal: Iraq formed commissions to investigate tanker attacks — this is unusual (Iraq has historically been passive toward IRGC-linked attacks). Monitor for Iraqi diplomatic/military response as new variable.
+
+## Day 301 · 25 December 2026
+
+### T+1 Scoring from Day 300 predictions (gate EOD 25 Dec 2026)
+
+| Prediction | P | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 25 Dec) = 0.80 | 0.80 | ✅ HIT — MT AL TARF struck off Oman/Shinas (UKMTO confirmed, India MEA, ABC News 24 Dec); outbound tanker UKMTO Warning 267-26 (1634 UTC 24 Dec, 19 nm NE Khasab); Basra new strike 24 Dec; attack cadence sustained. | HIT |
+| P(Houthi kinetic strike on Saudi territory confirmed EOD 25 Dec) = 0.75 | 0.75 | ✅ HIT — Saudi coalition intercepted Houthi drone/debris 24–25 Dec; Kuwait air defenses engaged hostile drones 25 Dec; Jazan port struck 21 Dec confirmed by Saudi energy ministry (1 killed, 2 injured). Khaleeji Times live blog 25 Dec confirms continued exchange cadence. | HIT |
+| P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 25 Dec) = 0.12 | 0.12 | ❌ MISS — Saudi Ministry silent Day 5; Yanbu AIS normal per available data; no Saudi confirmation or denial found. Silence pattern consistent with Sep 2026 precedent — downgrade P(Day 5 confirmation) structurally. Gate extended to Day 7 (EOD 27 Dec). | MISS |
+| P(Qatar QatarEnergy operational pause or FM signal EOD 25 Dec) = 0.10 | 0.10 | ❌ MISS — UAE condemned Iranian strike on Al Shamal LNG tanker (Gulf News 25 Dec) but QatarEnergy issued no FM signal or operational pause. Christmas week likely suppresses formal announcements. | MISS |
+
+**T+1 Summary (Day 300→301):** 2 HITs, 2 MISSes.
+- Saudi pipeline silence now Day 5; structural silence window confirmed extending past Sep precedent Day 5 trigger. P(same-day Saudi confirmation) ≤ 0.08 (revised from ≤ 0.10).
+- MT AL TARF (2 Indian crew missing) is first confirmed crew fatality/missing-persons event of December surge — raises diplomatic pressure on India to respond.
+- Kuwait Christmas Day interception: 5th Gulf-state intercept cluster since 20 Dec — IRGC geographic widening confirmed as structural pattern.
+
+**T+3 Scoring from Day 298 predictions (gate EOD 25 Dec 2026):** No independently logged Day 298 T+3 predictions in backtest record — not scoreable.
+
+**T+7 Scoring from Day 294 predictions (gate EOD 25 Dec 2026):** No independently logged Day 294 T+7 predictions in backtest record — not scoreable.
+
+---
+
+### Day 301 · 25 December 2026 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. MT AL TARF struck (2 Indian crew missing); 3 Basra tankers 24 Dec (exports disputed); Trump Christmas Eve "won't be around very long"; Eisenkot red lines agreed; Kuwait air defenses 25 Dec; Macron–Pezeshkian call. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 10% (→ 0pp vs Day 300)
+- B: Frozen attrition — 25% (→ 0pp vs Day 300)
+- C: Re-escalation/Crisis — 65% (→ 0pp vs Day 300)
+
+**T+1 predictions (gate EOD 26 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 26 Dec) = 0.80 — structural above-1-per-day cadence maintained Dec 15–25; Christmas Day may reduce commercial traffic but attack cadence has shown no holiday sensitivity; ±7pp
+- P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 26 Dec) = 0.15 — Day 6 silence; Sep 2026 precedent confirms Saudi eventually acknowledges ~5–7 days; Yanbu AIS key; ±8pp
+- P(Iraq Basra export halt confirmed via AIS EOD 26 Dec) = 0.35 — oil ministry and security official contradictory statements 24 Dec; AIS loading data is key; Christmas may delay confirmation; ±12pp
+- P(Iraqi committee findings naming attack origin publicly EOD 26 Dec) = 0.20 — al-Zaidi's 24-hour mandate; committee arrived Basra; found attacks from outside Iraq but have not named source; ±10pp
+
+**T+3 predictions (gate EOD 28 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 28 Dec) = 0.85 — structural; ±6pp
+- P(East-West Pipeline PS-5 confirmed shutdown EOD 28 Dec) = 0.28 — Day 8 silence; Sep precedent Day 7 resolution window; ±10pp
+- P(Trump public Iran escalation decision or strike order announced EOD 28 Dec) = 0.08 — "no immediate plan" still standing; Christmas week unlikely for formal decisions; ±6pp
+- P(Iraq Basra export halt confirmed sustained EOD 28 Dec) = 0.40 — 3-tanker cluster + prior attacks make sustained halt increasingly likely if no IRGC restraint signal; ±12pp
+
+**T+7 predictions (gate EOD 1 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 1 Jan) = 0.90 — structural; ±5pp
+- P(Trump Iran "decision" publicly announced EOD 1 Jan) = 0.30 — W1 gate date; New Year's window; Eisenkot red lines agreed; ±12pp
+- P(East-West Pipeline confirmed sustained shutdown EOD 1 Jan) = 0.32 — Day 12 by then; Saudi silence structural; ±10pp
+- P(Qatar QatarEnergy force-majeure on LNG EOD 1 Jan) = 0.14 — 3rd Nakilat vessel struck Dec; Qatar diplomatic rupture accelerating; ±8pp
+- P(Brent above $95 EOD 1 Jan) = 0.35 — Basra + Hormuz + potential pipeline shutdown + January Trump escalation risk; thin Christmas-week liquidity; ±12pp
+
+**Calibration notes from Day 301:**
+- MT AL TARF crew casualties (2 missing): First confirmed crew missing-persons event of December surge. P(India bilateral pressure on Iran or public condemnation) rises — monitor India MEA statements. New variable if India restricts crew supply to Gulf routes.
+- Iraq sovereignty signal upgrading: PM al-Zaidi sending team to Iran to establish motive is unprecedented in 10 months of war. This is a new diplomatic variable — monitor committee findings for any Iraqi-IRGC dialogue signal.
+- Trump rhetorical escalation gradient: "nothing urgent" (20 Dec) → "thinking about it" (23 Dec Axios) → "at the end of the line" (23 Dec farm bill) → "won't be around very long" (24 Dec Christmas Eve). Gradient is steepening. If January 1–7 produces another rhetorical step-up, raise P(resumed operations Jan) from current ~0.25 to ~0.35.
+- Kuwait Christmas Day interception: 5th Gulf-state cluster since 20 Dec; confirms IRGC geographic widening is structural, not episodic. Add Kuwait base exposure to T+3/T+7 predictions going forward.
