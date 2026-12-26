@@ -12745,3 +12745,63 @@ Recalibration notes:
 - Iraq sovereignty signal upgrading: PM al-Zaidi sending team to Iran to establish motive is unprecedented in 10 months of war. This is a new diplomatic variable — monitor committee findings for any Iraqi-IRGC dialogue signal.
 - Trump rhetorical escalation gradient: "nothing urgent" (20 Dec) → "thinking about it" (23 Dec Axios) → "at the end of the line" (23 Dec farm bill) → "won't be around very long" (24 Dec Christmas Eve). Gradient is steepening. If January 1–7 produces another rhetorical step-up, raise P(resumed operations Jan) from current ~0.25 to ~0.35.
 - Kuwait Christmas Day interception: 5th Gulf-state cluster since 20 Dec; confirms IRGC geographic widening is structural, not episodic. Add Kuwait base exposure to T+3/T+7 predictions going forward.
+
+## Day 302 · 26 December 2026
+
+### T+1 Scoring from Day 301 predictions (gate EOD 26 Dec 2026)
+
+| Prediction | P | Outcome | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 26 Dec) = 0.80 | 0.80 | ✅ HIT — IRGC/Iranian Army claim ≥14 tankers hit mines 24–26 Dec; UKMTO warnings accumulating (267-26 Khasab 24 Dec confirmed); vessel fires confirmed by multiple Tier 2–3 sources (APA, ANI, Shafaq, Gulf News live 26 Dec); US denies mine narrative but not fires. | HIT |
+| P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 26 Dec) = 0.15 | 0.15 | ❌ MISS — Saudi Ministry silent Day 6; no Yanbu AIS anomaly confirmed; structural silence now exceeds Sep 2026 precedent window. Gate extended to EOD 27 Dec (Day 7). | MISS |
+| P(Iraq Basra export halt confirmed via AIS EOD 26 Dec) = 0.35 | 0.35 | ⚠️ PARTIAL — Oil ministry says exports continue (Middle East Eye 25 Dec); security official confirmed halt 23 Dec; Iraqi government confirmed $700M+ cost; Iraqi protest scheduled 26 Dec. AIS loading data not independently published. Treat as disputed — not full hit, not full miss. Score: PARTIAL. | PARTIAL |
+| P(Iraqi committee findings naming attack origin publicly EOD 26 Dec) = 0.20 | 0.20 | ❌ MISS — Committee confirmed attacks from outside Iraq but did not publicly name source. Al-Zaidi delegation dispatched to Iran to investigate. No public attribution as of 06:00 UTC 26 Dec. | MISS |
+
+**T+1 Summary (Day 301→302):** 1 HIT, 2 MISSes, 1 PARTIAL.
+- Saudi pipeline structural silence now exceeds Sep 2026 precedent window (Day 6 vs ~Day 5–7 trigger). Day 7 is hard gate.
+- Basra partial: exports disputed, structural disruption confirmed, AIS verification pending. P(sustained halt confirmed EOD 28 Dec) raised to 0.45.
+- Iraqi attribution non-event: committee's "from outside Iraq" finding is a threshold met, but source-naming politically blocked. Delegation to Iran is a new variable — if delegation returns with any IRGC acknowledgment, that is a qualitative signal shift.
+
+**T+3 Scoring from Day 299 predictions (gate EOD 26 Dec 2026):** No independently logged Day 299 T+3 predictions in backtest record — not scoreable.
+
+**T+7 Scoring from Day 295 predictions (gate EOD 26 Dec 2026):** No independently logged Day 295 T+7 predictions in backtest record — not scoreable.
+
+---
+
+### Day 302 · 26 December 2026 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. IRGC/Iranian Army claim 14+ tankers hit mines 24–26 Dec (US disputes mechanism, not fires); Araghchi rules out ceasefire talks (TASS 26 Dec); Kataeb Hezbollah claims Kuwait US base 25 Dec; Petroline silent Day 6; Basra exports disputed. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 8% (↓2pp vs Day 301)
+- B: Frozen attrition — 22% (↓3pp vs Day 301)
+- C: Re-escalation/Crisis — 70% (↑5pp vs Day 301)
+
+**T+1 predictions (gate EOD 27 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 27 Dec) = 0.80 — structural above-1-per-day cadence maintained Dec 15–26; IRGC mine campaign adds new attack vector beyond drone/projectile; ±7pp
+- P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 27 Dec) = 0.28 — Day 7: Sep 2026 precedent hard gate; Saudi cannot sustain silence beyond this without market reaction; Yanbu AIS loading gap is key; ±10pp
+- P(UKMTO warning explicitly confirming mine causation EOD 27 Dec) = 0.15 — US disputes mine narrative; UKMTO has not corroborated mine causation; structural resistance to this confirmation; ±8pp
+- P(Iraq Basra export halt sustained/confirmed by independent AIS EOD 27 Dec) = 0.45 — 13 tankers hit in 15 days; exports disputed; structural disruption risk rising; ±12pp
+
+**T+3 predictions (gate EOD 29 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 29 Dec) = 0.85 — structural; ±6pp
+- P(East-West Pipeline PS-5 confirmed shutdown EOD 29 Dec) = 0.35 — Day 9 silence; Sep precedent now exceeded; Yanbu loading anomaly increasingly likely; ±10pp
+- P(Trump public Iran escalation decision or strike order announced EOD 29 Dec) = 0.10 — New Year window approaching; "control everything" framing hardening; ±7pp
+- P(Qatar QatarEnergy FM on LNG EOD 29 Dec) = 0.15 — Nakilat vessel history; Christmas week suppressing; ±8pp
+
+**T+7 predictions (gate EOD 2 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 2 Jan) = 0.90 — structural; ±5pp
+- P(Trump Iran escalation decision publicly announced EOD 2 Jan) = 0.32 — New Year's window; Eisenkot red lines; rhetorical gradient at steepest point in war; ±12pp
+- P(East-West Pipeline confirmed sustained shutdown EOD 2 Jan) = 0.38 — Day 13 by then; structural silence; ±10pp
+- P(Qatar QatarEnergy FM on LNG EOD 2 Jan) = 0.18 — 3rd+ Nakilat vessel struck Dec; Qatar diplomatic rupture; ±9pp
+- P(Brent above $95 EOD 2 Jan) = 0.40 — Basra + Hormuz + Petroline ambiguity + January Trump escalation risk; thin Christmas-week liquidity amplifying; ±12pp
+- P(Iraq naming IRGC publicly for Basra attacks EOD 2 Jan) = 0.22 — delegation returns from Iran; committee finding "from outside Iraq" on record; political calculation shifting; ±10pp
+
+**Calibration notes from Day 302:**
+- Mine-narrative escalation: IRGC/Iranian Army dual-command statements (parallel, same day) may indicate either coordination breakdown or deliberate escalatory theatre. If UKMTO confirms mine causation, this becomes the primary escalation signal — treat as a regime-change event for insurance markets.
+- Araghchi TASS statement: corroborated by 5 independent Tier 2–3 sources within hours. This is not a Soft-tier one-off — it is an on-record policy statement in a formal interview with a named foreign outlet. Weight accordingly.
+- Kuwait strike claim (Kataeb Hezbollah): if any US casualty confirmed, the January escalation window collapses to immediate. This is the highest-urgency unconfirmed variable in the brief.
+- Iraq delegation to Iran: unprecedented in 10 months of war. If delegation returns with IRGC acknowledgment or compensation offer, that is a qualitative signal shift in Iraq–Iran relations — could either reduce Basra attack cadence or accelerate Iraqi alignment with US.
+- Structural note: Araghchi statement "Hormuz reopening depends on end of war" is the clearest articulation of Iranian leverage doctrine to date. Supply chains should model Hormuz non-availability as war-duration-linked, not event-linked.
