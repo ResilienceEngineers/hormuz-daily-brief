@@ -12805,3 +12805,66 @@ Recalibration notes:
 - Kuwait strike claim (Kataeb Hezbollah): if any US casualty confirmed, the January escalation window collapses to immediate. This is the highest-urgency unconfirmed variable in the brief.
 - Iraq delegation to Iran: unprecedented in 10 months of war. If delegation returns with IRGC acknowledgment or compensation offer, that is a qualitative signal shift in Iraq–Iran relations — could either reduce Basra attack cadence or accelerate Iraqi alignment with US.
 - Structural note: Araghchi statement "Hormuz reopening depends on end of war" is the clearest articulation of Iranian leverage doctrine to date. Supply chains should model Hormuz non-availability as war-duration-linked, not event-linked.
+
+## Day 303 · 27 December 2026
+
+### T+1 Scoring from Day 302 predictions (gate EOD 27 Dec 2026)
+
+| Prediction | P | Score | Notes |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 27 Dec) = 0.80 | 0.80 | ✅ HIT | UKMTO confirmed tanker struck 66nm NE Al Jubail 25 Dec; Iranian Navy claimed additional mine strikes 26 Dec (6 outlets); 37 UKMTO December incidents confirmed. Structural above-1/day cadence maintained. |
+| P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 27 Dec) = 0.28 | 0.28 | ❌ MISS | Saudi Ministry silent Day 7 — now exceeds Sep 2026 precedent window. No Yanbu AIS gap independently confirmed. Gate extended to EOD 29 Dec (Day 9). |
+| P(UKMTO warning explicitly confirming mine causation EOD 27 Dec) = 0.15 | 0.15 | ❌ MISS | UKMTO advisories continue citing "unknown projectiles." Mine causation structurally resistant to UKMTO confirmation — US disputes mechanism. |
+| P(Iraq Basra export halt sustained/confirmed by independent AIS EOD 27 Dec) = 0.45 | 0.45 | ⚠️ PARTIAL | Oil Ministry asserts exports continuing (Reuters 23 Dec); SOMO offering $29–33/bbl discount (structural disruption confirmed); no independent AIS sustained halt confirmation. Score: PARTIAL. |
+
+**T+1 Summary (Day 302→303):** 1 HIT, 2 MISSes, 1 PARTIAL.
+- Saudi Petroline silence now Day 7 — hard gate exceeded. Yanbu AIS gap remains key unconfirmed variable. P(confirmed offline EOD 29 Dec) raised to 0.38.
+- Basra: disputed exports + SOMO deep discount = structural disruption confirmed without formal halt. PARTIAL sustained.
+- Kuwait: no US casualties confirmed (W4 trigger not met). Gate extended to EOD 30 Dec.
+- Iraqi delegation arrived Tehran 26 Dec — W5 trigger activated. Outcome gate EOD 31 Dec.
+
+### T+3 Scoring from Day 300 predictions (gate EOD 27 Dec 2026)
+No independently logged Day 300 T+3 predictions in backtest record — not scoreable.
+
+### T+7 Scoring from Day 296 predictions (gate EOD 27 Dec 2026)
+No independently logged Day 296 T+7 predictions in backtest record — not scoreable.
+
+---
+
+### Day 303 · 27 December 2026 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. Iranian Navy 6+ mine claims 25–26 Dec (unconfirmed UKMTO); UKMTO Al Jubail tanker 25 Dec confirmed; Araghchi no-talks TASS 26 Dec; Iraqi delegation in Tehran; Petroline silent Day 7. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 7% (↓1pp vs Day 302)
+- B: Frozen attrition — 20% (↓2pp vs Day 302)
+- C: Re-escalation/Crisis — 73% (↑3pp vs Day 302)
+
+**T+1 predictions (gate EOD 28 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 28 Dec) = 0.80 — structural; 37 Dec incidents; attack cadence 2–3/day; ±7pp
+- P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 28 Dec) = 0.30 — Day 8 silence; Sep precedent hard-exceeded; Yanbu AIS gap is key; ±10pp
+- P(Iraqi delegation returns with any IRGC signal EOD 28 Dec) = 0.20 — delegation arrived 26 Dec; talks ongoing; rapid outcome possible; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 28 Dec) = 0.12 — structural resistance; US disputes mechanism; ±6pp
+
+**T+3 predictions (gate EOD 30 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 30 Dec) = 0.85 — structural; ±6pp
+- P(East-West Pipeline PS-5 confirmed shutdown EOD 30 Dec) = 0.38 — Day 10 silence; Sep precedent exceeded; Yanbu AIS threshold; ±10pp
+- P(Trump public Iran escalation decision or strike order EOD 30 Dec) = 0.12 — New Year window approaching; ±8pp
+- P(Iraqi delegation outcome published EOD 30 Dec) = 0.45 — delegation in Tehran; talks on "causes and motives"; ±12pp
+
+**T+7 predictions (gate EOD 3 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 3 Jan) = 0.90 — structural; ±5pp
+- P(Trump Iran escalation decision publicly announced EOD 3 Jan) = 0.35 — New Year's window; Eisenkot red lines; rhetorical gradient at peak; ±12pp
+- P(East-West Pipeline confirmed sustained shutdown EOD 3 Jan) = 0.40 — Day 14 by then; structural; ±10pp
+- P(Brent above $95 EOD 3 Jan) = 0.42 — Basra + Hormuz + Petroline ambiguity + January Trump escalation; thin holiday-week liquidity; ±12pp
+- P(Iraq naming IRGC publicly for Basra attacks EOD 3 Jan) = 0.25 — delegation returns; "from outside Iraq" on record; political calculation; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 3 Jan) = 0.18 — extended window; mine claims sustained; ±8pp
+
+**Calibration notes from Day 303:**
+- Araghchi TASS no-talks statement: on-record policy statement, 5+ Tier 2–3 corroborations. Treat as structural suppressor of Scenario A for minimum 14 days or until observable policy reversal.
+- Iraqi delegation composition (Amiri/Badr/PMF/NSA) is paradoxically the strongest possible back-channel to IRGC command — Amiri fought alongside IRGC. If delegation returns with pause signal, that is a qualitative regime change for Basra cadence assessment.
+- Petroline Day 7 silence: September 2026 precedent was acknowledgment at Day 5–7. Day 7 exceeded without acknowledgment. Two hypotheses: (1) attack caused damage being repaired under operational security; (2) attack was unsuccessful and Saudi silence is designed not to validate Houthi claim. Distinguish by Yanbu loading AIS data — if loading continues at pre-attack rate, hypothesis (2) is correct.
+- Kuwait attack: no US casualty is structurally de-escalatory for the January window. Maintains frozen tension without triggering immediate retaliation authorization.
+- Geographic spread of UKMTO incidents (Al Jubail, 300 miles west of Hormuz) is a new data point requiring structural reassessment of "Hormuz corridor" framing — the attack zone is now the entire Persian Gulf, not just the strait.
