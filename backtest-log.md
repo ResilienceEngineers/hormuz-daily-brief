@@ -12868,3 +12868,64 @@ No independently logged Day 296 T+7 predictions in backtest record — not score
 - Petroline Day 7 silence: September 2026 precedent was acknowledgment at Day 5–7. Day 7 exceeded without acknowledgment. Two hypotheses: (1) attack caused damage being repaired under operational security; (2) attack was unsuccessful and Saudi silence is designed not to validate Houthi claim. Distinguish by Yanbu loading AIS data — if loading continues at pre-attack rate, hypothesis (2) is correct.
 - Kuwait attack: no US casualty is structurally de-escalatory for the January window. Maintains frozen tension without triggering immediate retaliation authorization.
 - Geographic spread of UKMTO incidents (Al Jubail, 300 miles west of Hormuz) is a new data point requiring structural reassessment of "Hormuz corridor" framing — the attack zone is now the entire Persian Gulf, not just the strait.
+
+## Day 304 · 28 December 2026
+
+### T+1 Scoring from Day 303 predictions (gate EOD 28 Dec 2026)
+
+| Prediction | P | Score | Notes |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 28 Dec) = 0.80 | 0.80 | ✅ HIT | UKMTO confirmed tanker struck 18nm NE Khasab 27 Dec at 19:02 GMT; Iranian Army claims 3 more mine hits 27–28 Dec; JMIC 251 total, 16 vessels struck since 1 Dec. Structural above-1/day cadence maintained. |
+| P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 28 Dec) = 0.30 | 0.30 | ❌ MISS | Saudi Ministry silent Day 8 — Sep precedent (Day 5–7) now hard-exceeded. No Yanbu AIS gap independently confirmed. Gate extended to EOD 29 Dec (Day 9). |
+| P(Iraqi delegation returns with any IRGC signal EOD 28 Dec) = 0.20 | 0.20 | ⚠️ PARTIAL | Delegation returned 26 Dec; Iran denied targeting tankers to AFP (channel open); "little progress on disarming factions." Denial = signal, not pause. No IRGC acknowledgment = W5 gate extended to EOD 31 Dec. |
+| P(UKMTO mine causation explicitly confirmed EOD 28 Dec) = 0.12 | 0.12 | ❌ MISS | UKMTO advisories maintain "unidentified projectile" language. JMIC explicitly states Iranian mine claims "not confirmed by any official." Structural resistance holds. |
+
+**T+1 Summary (Day 303→304):** 1 HIT, 2 MISSes, 1 PARTIAL.
+- Petroline Day 8 silence: now beyond any historical precedent in this war. Two hypotheses remain live. Distinguish via Yanbu AIS.
+- Basra: Iraq–Iran back-channel yields denial without pause. Structural non-pause until 72h attack-free window.
+- Kuwait: 4 days without US casualty confirmation = consistent with no-casualty outcome. W4 gate EOD 30 Dec.
+
+### T+3 Scoring from Day 301 predictions (gate EOD 28 Dec 2026)
+No independently logged Day 301 T+3 predictions in backtest record — not scoreable.
+
+### T+7 Scoring from Day 297 predictions (gate EOD 28 Dec 2026)
+No independently logged Day 297 T+7 predictions in backtest record — not scoreable.
+
+---
+
+### Day 304 · 28 December 2026 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. UKMTO Khasab tanker confirmed 27 Dec; Iranian Army 3 more mine claims 28 Dec; JMIC 251 incidents / 16 vessels struck Dec; Iraqi delegation null result; Araghchi no-talks structural; Petroline Day 8 silence. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 7% (unchanged vs Day 303)
+- B: Frozen attrition — 20% (unchanged vs Day 303)
+- C: Re-escalation/Crisis — 73% (unchanged vs Day 303)
+
+**T+1 predictions (gate EOD 29 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 29 Dec) = 0.82 — structural; 16 Dec strikes; attack cadence 2–3/day; ±6pp
+- P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 29 Dec) = 0.32 — Day 9 silence; Sep precedent hard-exceeded; Yanbu AIS threshold; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 29 Dec) = 0.12 — structural resistance; ±6pp
+- P(Brent above $95 intraday EOD 29 Dec) = 0.28 — market reopening to mine-surge + PS-5 ambiguity; thin holiday liquidity amplifies; ±12pp
+
+**T+3 predictions (gate EOD 31 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 31 Dec) = 0.87 — structural; ±5pp
+- P(East-West Pipeline PS-5 confirmed shutdown EOD 31 Dec) = 0.42 — Day 11 by then; Yanbu AIS key; ±10pp
+- P(Trump public Iran escalation decision or strike order EOD 31 Dec) = 0.15 — New Year window peak; ±8pp
+- P(Basra attack cadence continues (≥1 more attack) EOD 31 Dec) = 0.78 — Iran denial, no pause signal; structural; ±8pp
+
+**T+7 predictions (gate EOD 4 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 4 Jan) = 0.90 — structural; ±5pp
+- P(Trump Iran escalation decision publicly announced EOD 4 Jan) = 0.35 — New Year's window; ±12pp
+- P(East-West Pipeline confirmed sustained shutdown EOD 4 Jan) = 0.40 — Day 15; ±10pp
+- P(Brent above $95 EOD 4 Jan) = 0.42 — Basra + Hormuz + Petroline ambiguity + January Trump escalation; thin holiday liquidity; ±12pp
+- P(Iraq naming IRGC publicly for Basra attacks EOD 4 Jan) = 0.22 — delegation null result; al-Sadr public warning; political calculation; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 4 Jan) = 0.20 — extended window; mine claims sustained; ±8pp
+
+**Calibration notes from Day 304:**
+- Iraqi delegation null result (Iran denial, no faction progress) is structurally consistent with Iran using Basra attacks as deliberate leverage — not proxy action. This distinction matters: if Iran is directing the attacks, only an Iranian decision reversal stops them. The Amiri/Badr back-channel is the strongest possible Iran-side interlocutor; if even Amiri cannot extract a pause, the structural suppressor on Basra de-escalation should be rated HIGH confidence.
+- Iranian Army + IRGC-N parallel mine-claim statements on same day (27 Dec) is a command-coordination signal. Either both forces are executing coordinated information operations OR both are executing coordinated mine-laying operations. From a supply-chain standpoint, the distinction is irrelevant — both create functional exclusion zones.
+- Brent at $90.86–$94 on 28 Dec open: market is not fully pricing in the mine-claim surge or PS-5 ambiguity. This is consistent with market belief that: (1) mine claims are largely unconfirmed information operations, and (2) Petroline/Yanbu remains functional. If either of those beliefs is revised by hard evidence, $95–$100 is the immediate target range.
+- T+1 Miss rate Day 302→303: 2/4 (50%). Structural prediction (vessel incident) hits reliably. Event-specific predictions (Saudi silence break, mine confirmation) consistently miss — consistent with the methodological observation that Saudi OPSEC and UKMTO language resistance are structural suppressors of confirmation, not of events.
