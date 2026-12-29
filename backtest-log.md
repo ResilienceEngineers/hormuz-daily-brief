@@ -12929,3 +12929,65 @@ No independently logged Day 297 T+7 predictions in backtest record — not score
 - Iranian Army + IRGC-N parallel mine-claim statements on same day (27 Dec) is a command-coordination signal. Either both forces are executing coordinated information operations OR both are executing coordinated mine-laying operations. From a supply-chain standpoint, the distinction is irrelevant — both create functional exclusion zones.
 - Brent at $90.86–$94 on 28 Dec open: market is not fully pricing in the mine-claim surge or PS-5 ambiguity. This is consistent with market belief that: (1) mine claims are largely unconfirmed information operations, and (2) Petroline/Yanbu remains functional. If either of those beliefs is revised by hard evidence, $95–$100 is the immediate target range.
 - T+1 Miss rate Day 302→303: 2/4 (50%). Structural prediction (vessel incident) hits reliably. Event-specific predictions (Saudi silence break, mine confirmation) consistently miss — consistent with the methodological observation that Saudi OPSEC and UKMTO language resistance are structural suppressors of confirmation, not of events.
+
+## Day 305 · 29 December 2026
+
+### T+1 Scoring from Day 304 predictions (gate EOD 29 Dec 2026)
+
+| Prediction | P | Score | Notes |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 29 Dec) = 0.82 | 0.82 | ✅ HIT | UKMTO confirmed TWO tanker strikes 29 Dec: 1010 GMT 9nm E Kumzar (1 injured) and 1818 GMT 7nm N Khasab. IRGC claims 3 additional mine hits overnight. CENTCOM confirmed 3rd mine-drone interdiction 28 Dec. Structural cadence maintained. |
+| P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 29 Dec) = 0.32 | 0.32 | ❌ MISS | Saudi Ministry silent Day 9 — no confirmation or denial. No independent Yanbu AIS gap confirmed in current reporting. Pipeline Wikipedia status "Operational" (reflects pre-Dec-20 state). Gate extended to EOD 2 Jan. |
+| P(UKMTO mine causation explicitly confirmed EOD 29 Dec) = 0.12 | 0.12 | ❌ MISS | UKMTO maintains "unknown projectile" language through both 29 Dec strikes. IRGC claims mines but zero official confirmation. Structural resistance holds. |
+| P(Brent above $95 intraday EOD 29 Dec) = 0.28 | 0.28 | ❌ MISS | Brent trading ~$88.89–$91.24 range on 29 Dec, well below $95 threshold. Market discounting unconfirmed mine claims and PS-5 ambiguity. Holiday thin-liquidity amplification did not materialize to $95+. |
+
+**T+1 Summary (Day 304→305):** 1 HIT, 3 MISSes.
+- Structural vessel-incident prediction (0.82) hits reliably — 100% hit rate on structural cadence predictions.
+- Event-specific confirmation predictions (mine causation, Saudi Ministry break, Brent $95) consistently miss — structural suppressors (UKMTO language discipline, Saudi OPSEC, market discounting of unconfirmed claims) are themselves structural and predictable.
+- **Surprise event (unpredicted):** Iran's public rejection of Trump's Vance/Bessent WhatsApp-channel direct-talks overture (confirmed 28 Dec) — a material Scenario A suppressor not in any prior watchlist item. This is a methodology gap: the US diplomatic-outreach track was not being monitored as a watchlist item.
+
+### T+3 Scoring from Day 302 predictions (gate EOD 29 Dec 2026)
+No independently logged Day 302 T+3 predictions in backtest record — not scoreable.
+
+### T+7 Scoring from Day 298 predictions (gate EOD 29 Dec 2026)
+No independently logged Day 298 T+7 predictions in backtest record — not scoreable.
+
+---
+
+### Day 305 · 29 December 2026 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. Two UKMTO strikes 29 Dec; CENTCOM 3rd mine-drone interdiction 28 Dec; Iran publicly rejects US direct-talks overture; IRGC 3 additional mine claims overnight. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 6% (↓1pp vs Day 304)
+- B: Frozen attrition — 18% (↓2pp vs Day 304)
+- C: Re-escalation/Crisis — 76% (↑3pp vs Day 304)
+
+**T+1 predictions (gate EOD 30 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 30 Dec) = 0.83 — structural; ±6pp
+- P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 30 Dec) = 0.30 — Day 10 silence; Yanbu AIS threshold; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 30 Dec) = 0.12 — structural resistance holds; ±6pp
+- P(Brent above $95 intraday EOD 30 Dec) = 0.22 — market discounting unconfirmed claims; thin holiday liquidity; ±12pp
+
+**T+3 predictions (gate EOD 1 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 1 Jan) = 0.85 — structural; ±5pp
+- P(Trump New Year's public escalation signal EOD 1 Jan) = 0.30 — New Year's window; Iran rejection as catalyst; ±12pp
+- P(East-West Pipeline PS-5 confirmed shutdown EOD 1 Jan) = 0.35 — Day 12; Yanbu AIS key; ±10pp
+- P(Basra attack cadence continues ≥1 attack EOD 1 Jan) = 0.80 — Iran denial, no pause; structural; ±8pp
+
+**T+7 predictions (gate EOD 5 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 5 Jan) = 0.90 — structural; ±5pp
+- P(Trump Iran escalation decision publicly announced EOD 5 Jan) = 0.38 — post-New Year window; Iran rejection raised stakes; ±12pp
+- P(East-West Pipeline confirmed sustained shutdown EOD 5 Jan) = 0.35 — Day 16; ±10pp
+- P(Brent above $95 EOD 5 Jan) = 0.40 — Basra + Hormuz + Petroline ambiguity + Trump window; ±12pp
+- P(Iraq naming IRGC publicly for Basra attacks EOD 5 Jan) = 0.25 — delegation null result; structural pressure; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 5 Jan) = 0.20 — extended window; mine claims sustained; CENTCOM interdictions corroborate; ±8pp
+- P(Iran reversing public rejection of US talks overture EOD 5 Jan) = 0.08 — 28 Dec public naming of channel raises domestic reversal cost; ±6pp
+
+**Calibration notes from Day 305:**
+- **Methodology gap identified:** US diplomatic-outreach track (Vance/Bessent WhatsApp channel, Dec 5) was not in any watchlist item and surfaced as a surprise event. Add "US-to-Iran diplomatic channel status" as a standing W-item in future briefs.
+- **Market discounting pattern confirmed:** Brent at ~$89–91 despite IRGC 6+ mine claims in 48h and two UKMTO confirmed strikes. Market is structurally discounting unconfirmed mine claims. The gap between kinetic reality (~$89 market) and confirmed-mine scenario ($100+) represents a potential sharp repricing risk if UKMTO explicitly confirms mine causation. The $95 threshold remains achievable only on mine confirmation or Trump escalation signal.
+- **Iran public rejection significance:** Iran's choice to publicly name the Vance/Bessent WhatsApp channel and characterize it as "propaganda" is a deliberate escalation of rhetorical posture. This is consistent with IRGC institutional interest in maintaining war-footing (mine operations, Basra leverage) against Iranian moderate-diplomatic faction. Watch for intra-Iranian signaling on whether Araghchi's "diplomatic way" statement (Tucker Carlson 8 Dec) represents a minority faction or is coordinated with the FM spokesperson's public rejection.
+- **Mine-drone interdiction rate:** 3 CENTCOM interdictions in ~30 days. If IRGC launches 1–2 drones per week and CENTCOM is interdicting ~1/week, the net mine-deployment rate is nonzero. CENTCOM's statement that "vast majority" of attacks are unsuccessful is not equivalent to zero mines deployed.
