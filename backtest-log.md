@@ -12991,3 +12991,65 @@ No independently logged Day 298 T+7 predictions in backtest record — not score
 - **Market discounting pattern confirmed:** Brent at ~$89–91 despite IRGC 6+ mine claims in 48h and two UKMTO confirmed strikes. Market is structurally discounting unconfirmed mine claims. The gap between kinetic reality (~$89 market) and confirmed-mine scenario ($100+) represents a potential sharp repricing risk if UKMTO explicitly confirms mine causation. The $95 threshold remains achievable only on mine confirmation or Trump escalation signal.
 - **Iran public rejection significance:** Iran's choice to publicly name the Vance/Bessent WhatsApp channel and characterize it as "propaganda" is a deliberate escalation of rhetorical posture. This is consistent with IRGC institutional interest in maintaining war-footing (mine operations, Basra leverage) against Iranian moderate-diplomatic faction. Watch for intra-Iranian signaling on whether Araghchi's "diplomatic way" statement (Tucker Carlson 8 Dec) represents a minority faction or is coordinated with the FM spokesperson's public rejection.
 - **Mine-drone interdiction rate:** 3 CENTCOM interdictions in ~30 days. If IRGC launches 1–2 drones per week and CENTCOM is interdicting ~1/week, the net mine-deployment rate is nonzero. CENTCOM's statement that "vast majority" of attacks are unsuccessful is not equivalent to zero mines deployed.
+
+## Day 306 · 30 December 2026
+
+### T+1 Scoring from Day 305 predictions (gate EOD 30 Dec 2026)
+
+| Prediction | P | Score | Notes |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 30 Dec) = 0.83 | 0.83 | ✅ HIT | UKMTO 279-26 (inbound Hormuz tanker, 29 Dec 20:30 UTC) + UKMTO 280-26 (Hormuz, 30 Dec 01:46 UTC) + UKMTO tanker struck at Jazan Aramco refinery (30 Dec, Reuters). Three UKMTO advisories in 36h. Structural cadence prediction confirmed. |
+| P(East-West Pipeline PS-5 Saudi confirmed/denied EOD 30 Dec) = 0.30 | 0.30 | ❌ MISS | Saudi Ministry silent through Day 10+ on PS-5 claim (Dec 20). New Houthi claim on Aramco pumping station E of Yanbu (29 Dec) also unconfirmed by Saudi. Petroline confirmed restored Dec 7 at 5.8M bpd (Bloomberg) — existing PS-5 claim remains in ambiguous suspended status. Gate extended to EOD 2 Jan. |
+| P(UKMTO mine causation explicitly confirmed EOD 30 Dec) = 0.12 | 0.12 | ❌ MISS | UKMTO maintains "unknown projectile" language through UKMTO 279-26, 280-26, and Jazan advisory. No mine causation confirmed. Structural resistance holds. |
+| P(Brent above $95 intraday EOD 30 Dec) = 0.22 | 0.22 | ❌ MISS | Reuters (30 Dec): "Oil prices dipped in early trading following data showing rise in US crude stockpiles, while market shrugged off fresh Houthi strikes." Market structurally discounting unconfirmed kinetic claims. |
+
+**T+1 Summary (Day 305→306):** 1 HIT, 3 MISSes. Pattern holds: structural cadence predictions (vessel incident) are reliable; event-specific confirmation predictions consistently miss due to structural suppressors (UKMTO language discipline, Saudi OPSEC, market discounting). Notably, the Jazan tanker strike (UKMTO-confirmed) is a NEW location type — Saudi Aramco refinery berth in Red Sea — not anticipated in prior predictions.
+
+**Surprise event (unpredicted):** Houthi formal evacuation demand covering all 7 Saudi Red Sea ports (29 Dec) — the widest geographic threat declaration of the conflict. MV Ocean Freedom Indian seafarer fatality (confirmed 29 Dec, 1 day late from 28 Dec event) — predicted structural but specific-vessel fatality not flagged. These represent a new geographic layer: the simultaneous Hormuz + Red Sea Saudi port threat, which the prior Day 305 watchlist did not fully anticipate.
+
+### T+3 Scoring from Day 303 predictions (gate EOD 30 Dec 2026)
+No independently logged Day 303 T+3 predictions in backtest record — not scoreable.
+
+### T+7 Scoring from Day 299 predictions (gate EOD 30 Dec 2026)
+No independently logged Day 299 T+7 predictions in backtest record — not scoreable.
+
+---
+
+### Day 306 · 30 December 2026 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. UKMTO triple advisory in 36h (279-26, 280-26, Jazan); MV Ocean Freedom fatality confirmed; Houthi 7-port Saudi Red Sea evacuation demand; KB Basra attacks confirmed by ISW-CTP; Trump escalation signal (Soft); Iran FM hardening preconditions. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 5% (↓1pp vs Day 305)
+- B: Frozen attrition — 17% (↓1pp vs Day 305)
+- C: Re-escalation/Crisis — 78% (↑2pp vs Day 305)
+
+**T+1 predictions (gate EOD 31 Dec 2026):**
+- P(UKMTO/Hard vessel incident EOD 31 Dec) = 0.84 — structural; ±6pp
+- P(Nujaba Dec 30 statement constitutes explicit defiance of PM Zaydi disarmament order) = 0.72 — ISW-CTP flagged statement due; KB confirmation raises precedent; ±10pp
+- P(Saudi Ministry confirming or denying Yanbu pumping station strike EOD 31 Dec) = 0.28 — Day 2 of new claim; Saudi OPSEC pattern; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 31 Dec) = 0.12 — structural resistance; ±6pp
+- P(Brent above $95 intraday EOD 31 Dec) = 0.20 — market discounting; thin year-end liquidity; ±12pp
+
+**T+3 predictions (gate EOD 2 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 2 Jan) = 0.86 — structural; ±5pp
+- P(Yanbu loading halt ≥48h confirmed EOD 2 Jan) = 0.22 — Houthi pumping-station claim + 7-port threat; Saudi OPSEC delays confirmation; ±10pp
+- P(Iran answer to US direct-talks letter EOD 2 Jan) = 0.30 — New Year's window; Iran FM set public preconditions; ±12pp
+- P(Trump military escalation announcement EOD 2 Jan) = 0.25 — New Year's decision window; Iran refusal; ±12pp
+
+**T+7 predictions (gate EOD 5 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 5 Jan) = 0.90 — structural; ±5pp
+- P(Trump Iran escalation decision publicly announced EOD 5 Jan) = 0.38 — post-New Year window; Iran rejection raised stakes; ±12pp
+- P(Yanbu confirmed loading halt ≥48h EOD 5 Jan) = 0.30 — Houthi port threat + pump station claim; Saudi OPSEC; ±10pp
+- P(Brent above $95 EOD 5 Jan) = 0.42 — Jazan + Yanbu + Basra + Hormuz compound exposure; Trump window; ±12pp
+- P(Iraq naming IRGC publicly for Basra attacks EOD 5 Jan) = 0.30 — KB detention + ISW-CTP confirmation raises political pressure on Zaydi; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 5 Jan) = 0.20 — extended window; mine claims sustained; ±8pp
+- P(Iran reversing public rejection of US talks overture EOD 5 Jan) = 0.07 — FM public precondition statement 30 Dec further hardens reversal cost; ±6pp
+
+**Calibration notes from Day 306:**
+- **New geographic risk layer identified:** Houthi formal evacuation demand covering all 7 Saudi Red Sea ports (29 Dec) + UKMTO-confirmed Jazan refinery tanker strike (30 Dec) represent a qualitative escalation not captured in prior watchlist framing. The Saudi Red Sea port complex was implicitly treated as safer than Hormuz — this is no longer valid. Add "Saudi Red Sea port attack" as an explicit Scenario C confirmation trigger alongside Yanbu loading halt.
+- **KB Basra confirmation closes attribution loop:** ISW-CTP's detained-member confirmation of Kataib Hezbollah conducting Basra tanker attacks is a Hard-tier attribution — the first explicit non-Iran-state actor confirmation in this series. This reduces the probability that Iran can credibly claim restraint or ignorance. Watch for whether Zaydi uses this to accelerate disarmament pressure or whether Nujaba's statement signals the militia network is decoupled from Tehran's diplomatic interest.
+- **Ocean Freedom fatality and Indian posture:** 16 Indian seafarers dead in conflict; India's formal condemnation and Operation Sankalp escort presence may now be under review. A formal Indian diplomatic escalation toward Iran or a realignment of Operation Sankalp rules of engagement would be a material new signal for the brief's military category.
+- **Market discounting durability:** Brent at ~$89–91 through three consecutive days of multi-UKMTO incidents and confirmed Jazan refinery strike. The market is pricing Houthi operational claims as noise, not signal. This is rational given Saudi Ministry silence (no confirmation), but creates a sharp repricing risk if Yanbu loading AIS gap materializes. The $95 threshold is reachable on Yanbu disruption or mine confirmation alone.
