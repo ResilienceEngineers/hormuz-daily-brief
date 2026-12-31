@@ -13053,3 +13053,65 @@ No independently logged Day 299 T+7 predictions in backtest record — not score
 - **KB Basra confirmation closes attribution loop:** ISW-CTP's detained-member confirmation of Kataib Hezbollah conducting Basra tanker attacks is a Hard-tier attribution — the first explicit non-Iran-state actor confirmation in this series. This reduces the probability that Iran can credibly claim restraint or ignorance. Watch for whether Zaydi uses this to accelerate disarmament pressure or whether Nujaba's statement signals the militia network is decoupled from Tehran's diplomatic interest.
 - **Ocean Freedom fatality and Indian posture:** 16 Indian seafarers dead in conflict; India's formal condemnation and Operation Sankalp escort presence may now be under review. A formal Indian diplomatic escalation toward Iran or a realignment of Operation Sankalp rules of engagement would be a material new signal for the brief's military category.
 - **Market discounting durability:** Brent at ~$89–91 through three consecutive days of multi-UKMTO incidents and confirmed Jazan refinery strike. The market is pricing Houthi operational claims as noise, not signal. This is rational given Saudi Ministry silence (no confirmation), but creates a sharp repricing risk if Yanbu loading AIS gap materializes. The $95 threshold is reachable on Yanbu disruption or mine confirmation alone.
+
+## Day 307 · 31 December 2026
+
+### T+1 Scoring from Day 306 predictions (gate EOD 31 Dec 2026)
+
+| Prediction | P | Result | Notes |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 31 Dec) = 0.84 | 0.84 | ✅ HIT | UKMTO: vehicle carrier struck near Fujairah (fire onboard, 30 Dec); Iran IRIB mine claim 30 Dec; attack cadence sustained |
+| P(Nujaba Dec 30 defiance statement) = 0.72 | 0.72 | ❌ MISS | KB Hezbollah announced "easing tensions" with Baghdad (WaPo, 30 Dec) without disarmament pledge — deferral, not defiance. No Nujaba explicit defiance logged. |
+| P(Saudi Ministry confirming/denying Yanbu pumping station EOD 31 Dec) = 0.28 | 0.28 | ❌ MISS | Saudi Ministry silent Day 2+; no confirmation or denial issued |
+| P(UKMTO mine causation explicitly confirmed EOD 31 Dec) = 0.12 | 0.12 | ❌ MISS | UKMTO maintains "unknown projectile" language through all December warnings; Iran IRIB claim not corroborated by UKMTO |
+| P(Brent above $95 intraday EOD 31 Dec) = 0.20 | 0.20 | ❌ MISS | Brent rose 3.66% to ~$87.40 on Houthi Riyadh action; still well below $95 threshold |
+
+**T+1 Summary (Day 306→307):** 1 HIT, 4 MISSes. Pattern holds: structural cadence predictions (vessel incident) reliable at ~0.84+; event-specific confirmation predictions (Saudi OPSEC, UKMTO language discipline, Brent $95 threshold) consistently miss. New major surprise: Houthi AFP-confirmed explosion in Riyadh (Majdoul Tower, 31 Dec) — most geographically penetrating Houthi strike in current reporting cycle. Trump mulling new Iran strikes (Axios/NYT) also not explicitly in Day 306 watchlist. KB "easing" framing suppressed defiance prediction.
+
+### T+3 Scoring from Day 303 predictions (gate EOD 31 Dec 2026)
+No independently logged Day 303 T+3 predictions in backtest record — not scoreable.
+
+### T+7 Scoring from Day 299 predictions (gate EOD 31 Dec 2026)
+No independently logged Day 299 T+7 predictions in backtest record — not scoreable.
+
+---
+
+### Day 307 · 31 December 2026 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. Houthi AFP-confirmed Riyadh strike (Majdoul Tower, 31 Dec); vehicle carrier struck near Fujairah; Iran IRIB mine claim (unconfirmed); Trump mulling new Iran strikes (Axios/NYT); KB Hezbollah defers disarmament; Brent +3.66% to $87.40. Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Negotiated / nuclear framework — 5% (→ unchanged vs Day 306)
+- B: Frozen attrition — 15% (↓2pp vs Day 306)
+- C: Re-escalation/Crisis — 80% (↑2pp vs Day 306)
+
+**T+1 predictions (gate EOD 1 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 1 Jan) = 0.84 — structural cadence; ±6pp
+- P(Trump Iran strike authorization publicly announced EOD 1 Jan) = 0.22 — Axios/NYT deliberation signal; New Year's window; Iran intransigence; Vance-Israel NSA meeting; ±12pp
+- P(Saudi Ministry confirming or denying Yanbu PS-4 strike EOD 1 Jan) = 0.22 — Day 3 of claim; Saudi OPSEC pattern; ±10pp
+- P(UKMTO mine causation explicitly confirmed EOD 1 Jan) = 0.12 — structural resistance holds; ±6pp
+- P(Brent above $95 intraday EOD 1 Jan) = 0.22 — Riyadh action + Trump deliberation raises market sensitivity; thin New Year's liquidity; ±12pp
+- P(Houthi kinetic action on Jeddah or Yanbu port area EOD 1 Jan) = 0.35 — 7-port threat active; Jazan precedent set 30 Dec; Riyadh escalation signals operational confidence; ±12pp
+
+**T+3 predictions (gate EOD 3 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 3 Jan) = 0.86 — structural; ±5pp
+- P(Trump Iran strike authorization EOD 3 Jan) = 0.32 — decision window extends through 5 Jan; Iran rejection + Houthi Riyadh action raise stakes; ±12pp
+- P(Yanbu loading halt ≥48h confirmed EOD 3 Jan) = 0.28 — Houthi PS-4 claim + 7-port threat + Jazan precedent; Saudi OPSEC delays confirmation; ±10pp
+- P(Iran answer to US direct-talks letter EOD 3 Jan) = 0.20 — Iran FM preconditions publicly unretracted; New Year's window closing; ±10pp
+
+**T+7 predictions (gate EOD 7 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 7 Jan) = 0.90 — structural; ±5pp
+- P(Trump Iran escalation decision publicly announced EOD 7 Jan) = 0.42 — post-New Year window; Iran rejection; Houthi Riyadh action provides political trigger; ±12pp
+- P(Yanbu confirmed loading halt ≥48h EOD 7 Jan) = 0.35 — Houthi port threat + pump station claim; Saudi OPSEC; ±10pp
+- P(Brent above $95 EOD 7 Jan) = 0.45 — Jazan + Yanbu + Riyadh + Hormuz compound exposure; Trump window; ±12pp
+- P(Houthi kinetic action on Jeddah or Yanbu port EOD 7 Jan) = 0.50 — 7-port threat active; Jazan executed; Riyadh escalation pattern; ±12pp
+- P(UKMTO mine causation explicitly confirmed EOD 7 Jan) = 0.22 — extended window; mine claims sustained; ±8pp
+- P(KB Hezbollah formal disarmament pledge EOD 7 Jan) = 0.18 — "easing tensions" framing opens path; Tehran dual-track strategy (arms + diplomacy) may require concession; ±10pp
+
+**Calibration notes from Day 307:**
+- **Riyadh strike is a new geographic category:** AFP-confirmed explosion in Riyadh (Majdoul Tower, 31 Dec) is the first Houthi strike confirmed inside the Saudi capital in this reporting cycle. This eliminates the assumption that Houthi operational reach is geographically bounded by western Saudi provinces. Add "Houthi strike on Riyadh" as an explicit Scenario C confirmation trigger.
+- **Market discounting durability weakening:** Brent +3.66% on Riyadh action alone (even without Yanbu/Jazan confirmation) — the biggest single-day gain in December. The market's structural discount is narrowing. If a second Riyadh strike or Yanbu halt occurs, the $95 threshold becomes reachable in a single session.
+- **KB "easing" is not Scenario B confirmation:** The Washington Post reporting of "steps to ease tensions" is a Soft-tier diplomatic signal that must be held against Reuters Hard-tier confirmation that Tehran simultaneously stepped up arms/cash to KB. The dual-track (easing rhetoric + material reinforcement) reduces the operational weight of the "easing" signal for Scenario B assessment.
+- **Trump deliberation signal (Axios/NYT corroborated):** Two independent Tier 2 outlets reporting the same Trump deliberation on the same day raises this above a single-source Soft signal. It does not constitute a decision. But it narrows the gap between Scenario B and C meaningfully and justifies the 2pp shift in scenario probabilities.
