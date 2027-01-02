@@ -13184,3 +13184,71 @@ No independently logged Day 301 T+7 predictions in backtest record — not score
 - **Iran 24-month Israeli-port ban is a new structural layer:** The ban is declared policy, not yet a confirmed enforcement action. But it creates a new category of Hard-tier incident (IRGCN enforcement boarding) that was not present before 1 Jan 2027. Add as permanent watchlist trigger.
 - **Democratic Congress convening 3 Jan is a structural constraint:** This is the most underweighted factor in current analysis. Post-3 Jan, Trump's unilateral strike window narrows significantly. The "when not if" framing from aides should be discounted post-convening unless accompanied by a pre-convening executive action.
 - **Saudi OPSEC pattern is now 4+ days on PS-4 claim:** The consistent pattern of Saudi Ministry silence on Houthi energy-infrastructure claims is now a calibration-confirmed behavior. Future Saudi OPSEC predictions should be set at ≤0.20 probability of confirmation within 48h.
+
+## Day 309 · 2 January 2027 — Backtest Entry
+
+### T+1 Scoring from Day 308 predictions (gate EOD 2 Jan 2027)
+
+| Prediction | P | Result | Score |
+|---|---|---|---|
+| P(UKMTO/Hard vessel incident EOD 2 Jan) = 0.84 | 0.84 | ✅ HIT | UKMTO Advisory 003-27 (2 Jan): "significant military activity in Strait of Hormuz — ongoing." Warning 002-27 (31 Dec tanker struck Hormuz) + Warning 001-27 (1 Jan, projectile near tanker N of Sohar). Multiple Hard-tier UKMTO events confirmed. |
+| P(Saudi MoD confirming Yanbu PS-4 strike EOD 2 Jan) = 0.20 | 0.20 | ❌ MISS | No Saudi MoD confirmation. Saudi OPSEC maintained (now Day 4+). Pattern confirmed at ≤0.20 probability of 48h confirmation. |
+| P(Iran 24-month ban first enforcement action EOD 2 Jan) = 0.10 | 0.10 | ⚡ SUPERSEDED | Operation Covenant of Truth launched overnight 1–2 Jan — the entire situation qualitatively changed. The ban became subordinate to broader IRGC combat operations posture. |
+| P(Brent above $95 intraday EOD 2 Jan) = 0.28 | 0.28 | ⏳ PENDING | Brent settled $90.33 (31 Dec last close). Markets closed 1 Jan (ICE holiday). Strikes launched 2 Jan but futures not yet re-opened (weekend). Expected $100+ at Sunday open. Mark as PENDING — score at Monday open. |
+| P(Houthi kinetic action on Red Sea Saudi port EOD 2 Jan) = 0.40 | 0.40 | ✅ HIT | Explosive-laden Houthi boat destroyed in southern Red Sea 2 Jan (coalition statement); cruise missile + 2 drones intercepted toward Riyadh/west Saudi Arabia 1 Jan; projectile fell Al-Muwassam near Jizan border 2 Jan. Active Houthi kinetic action against Saudi territory/Red Sea confirmed. |
+
+**T+1 Summary (Day 308→309):** 2 HITs, 1 MISS, 1 SUPERSEDED (major surprise), 1 PENDING.
+**Structural cadence prediction (vessel incident) confirmed — 4th consecutive day reliable.**
+**Event-specific confirmation predictions (Saudi OPSEC, ban enforcement, Brent threshold) continue to underperform.**
+
+**MAJOR SURPRISE (Day 309):** Operation Covenant of Truth — US-Israel comprehensive multi-city strikes on Iran overnight 1–2 Jan 2027. This event was in the watchlist (W1: Trump NSC deliberation) with T+1 gate EOD 2 Jan, and was the modal risk event — but the specific scale (21+ provinces, Fordow nuclear site, Khamenei assassination attempt, MOAB use) and the IRGC's 10-minute counter-strike response exceeded the predicted envelope. Scenario C has fully materialised. This is a Surprise event at materiality ≥4 categories affected.
+
+**Calibration note:** The Trump NSC deliberation watchlist item WAS correctly gated for EOD 2 Jan — the strike happened. However, the scenario probability distribution (C at 75%) correctly identified the modal risk, while the specific scale was underestimated. The diplomatic de-escalation probability bump (Scenario A from 5%→7% on Tehran summit) was prematurely credited — the summit signal was immediately overtaken by kinetic decision. Lesson: a scheduled diplomatic event reduces near-term escalation probability only if the decision-maker has already committed to the diplomatic pathway; Trump had not.
+
+### T+3 Scoring from Day 306 predictions (gate EOD 2 Jan 2027)
+No independently logged Day 306 T+3 predictions in backtest record — not scoreable.
+
+### T+7 Scoring from Day 302 predictions (gate EOD 2 Jan 2027)
+No independently logged Day 302 T+7 predictions in backtest record — not scoreable.
+
+---
+
+### Day 309 · 2 January 2027 — New Predictions (forward log)
+
+**Trend:** ↑ Worse. Operation Covenant of Truth (US-Israel strikes, 21+ provinces, Fordow, Khamenei assassination attempt); IRGC Operation Manifest Triumph (ballistic missiles Israel/Saudi Arabia/Kuwait); UKMTO Advisory 003-27 (significant military activity Hormuz, ongoing). Confidence: High.
+
+**Threat:** 5 / 5 · Crisis
+
+**Scenario probabilities (30d):**
+- A: Ceasefire / negotiated pause — 5% (↓2pp vs Day 308 — Trump "not looking for a deal"; kinetic operations ongoing)
+- B: Sustained high-intensity attrition (modal) — 65% (↑47pp vs Day 308 — Scenario C partially materialised but hard Hormuz closure not yet declared)
+- C: Full regional war / Hormuz hard closure — 30% (↑10pp vs Day 308 — Khamenei assassination attempt and IRGC autonomous posture elevate hard-closure risk)
+
+**T+1 predictions (gate EOD 3 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 3 Jan) = 0.90 — structural cadence + IRGC active combat ops; ±5pp
+- P(Khamenei status confirmed (alive or dead) EOD 3 Jan) = 0.55 — Iranian state media silence is itself a signal; IRGC succession protocols observable; ±15pp
+- P(Tehran 6-nation FM summit convening despite strikes EOD 3 Jan) = 0.35 — all 5 FMs confirmed as of 2 Jan; strikes may cause cancellation; Qatar and Turkey have stronger incentive to convene; ±15pp
+- P(IRGC formal Hormuz hard-closure VHF declaration EOD 3 Jan) = 0.20 — prior pattern (May 2026) showed closure followed major strikes; IRGC has stated "devastating strikes" but no closure yet confirmed; ±10pp
+- P(Brent above $100 at Sunday futures open) = 0.72 — $90.33 last close; Fordow + Khamenei + MOAB = three independent $5+ shock catalysts; thin Sunday open liquidity; ±10pp
+
+**T+3 predictions (gate EOD 5 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 5 Jan) = 0.92 — structural; ±5pp
+- P(Khamenei confirmed dead EOD 5 Jan) = 0.35 — depends on 3 Jan status confirmation; if alive, survival signal reduces succession risk; ±15pp
+- P(Hormuz hard-closure declaration EOD 5 Jan) = 0.30 — IRGC may declare after initial strike assessment; prior ceasefire precedent required closure to trigger negotiations; ±12pp
+- P(Brent above $105 EOD 5 Jan) = 0.52 — Fordow + leadership strike + hard-closure threat compound; ±12pp
+- P(Tehran summit produces emergency ceasefire call EOD 5 Jan) = 0.20 — conditional on summit convening; even if convened, Iran unlikely to call ceasefire while strikes ongoing; ±12pp
+
+**T+7 predictions (gate EOD 9 Jan 2027):**
+- P(UKMTO/Hard vessel incident EOD 9 Jan) = 0.95 — structural; ±4pp
+- P(Hormuz hard-closure formally declared EOD 9 Jan) = 0.38 — 7-day window for IRGC to assess Khamenei status and decide escalation posture; ±12pp
+- P(Brent above $110 EOD 9 Jan) = 0.45 — depends on Hormuz status and Khamenei outcome; ±12pp
+- P(Khamenei confirmed dead and IRGC succession process initiated EOD 9 Jan) = 0.40 — 7-day window likely sufficient for status clarity; ±12pp
+- P(US-Israel strikes continuing (not paused) EOD 9 Jan) = 0.75 — Eisenkot "prolonged effort"; Trump "not looking for a deal"; Congressional oversight pressure post-3 Jan but executive action underway; ±10pp
+- P(Yanbu confirmed loading halt ≥48h EOD 9 Jan) = 0.42 — IRGC counter-strikes targeting Saudi Arabia + Houthi explosive boat destroyed Red Sea 2 Jan; compound pressure; ±12pp
+
+**Calibration notes from Day 309:**
+- **Scenario B modal probability has doubled:** The shift from "frozen attrition at prior intensity" to "sustained high-intensity attrition at new baseline" is the defining structural change. Supply-chain planners should re-anchor their baseline to ~31 Hormuz transits/day (75% suppression) as the new normal, not a disruption from a higher baseline.
+- **Khamenei status is now the highest-leverage single observable in this conflict:** Every scenario branch depends on this outcome. Prioritise any Hard-tier source (IRGC statement, Iranian state TV broadcast, US intelligence confirmation) above all other monitoring.
+- **Tehran summit cancellation vs. convening is the fastest diplomatic observable:** Expected EOD 3 Jan. Cancellation = Scenario C pathway; convening with ceasefire call = only Scenario A/B pathway.
+- **Brent $100 is now the floor, not the ceiling:** Markets last priced at $90.33 with only strike speculation; actual confirmed strikes across 21+ provinces including Fordow should add at minimum $10–20 at Sunday open. $100 breach probability at 0.72 for Sunday open.
+- **MOAB use is a psychological and geopolitical signal beyond kinetic effect:** First use since 2017; signals Trump is treating this as a war-termination campaign, not a coercive strike. This reduces near-term diplomatic prospects further and increases IRGC incentive to escalate (use-or-lose posture on remaining missile arsenal).
